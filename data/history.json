@@ -1,0 +1,43 @@
+{
+  "updated_at": "2026-12-01T14:21:58.042739+08:00",
+  "dates": [
+    "2026-12-01"
+  ],
+  "keyword_streaks": {
+    "楊謹華": 1,
+    "白冰冰": 1,
+    "明晟": 1,
+    "火箭 對 湖人": 1,
+    "交大": 1,
+    "林廷奕 基隆": 1,
+    "补贴": 1,
+    "新莊": 1,
+    "彭婉如": 1,
+    "骨灰": 1,
+    "國王 對 鵜鶘": 1,
+    "公鹿 對 馬刺": 1,
+    "王耀慶": 1,
+    "龜記": 1,
+    "田曉雯": 1
+  },
+  "daily_emotion_counts": {
+    "2026-12-01": {
+      "romance": 1,
+      "gossip": 4,
+      "lifestyle": 0,
+      "craving": 1,
+      "smart_money": 2,
+      "work_vent": 1,
+      "safety": 4,
+      "empower": 5,
+      "empathy": 1,
+      "fandom": 4
+    }
+  },
+  "archive_index": [
+    {
+      "date": "2026-12-01",
+      "file": "data/archive/2026-12-01.json"
+    }
+  ]
+}

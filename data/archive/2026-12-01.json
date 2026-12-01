@@ -1,0 +1,1302 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T14:21:58.042739+08:00",
+  "next_update_hint": "2026-12-02 14:21 +08:00",
+  "source": {
+    "primary": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+    "mode": "google_trends_ds0",
+    "total_scanned": 179,
+    "ai_enriched": false
+  },
+  "summary_metrics": {
+    "top_count": 15,
+    "total_volume": 51500,
+    "avg_female_score": 76.3,
+    "top_emotion": "獨立清醒",
+    "top_category": "社會時事"
+  },
+  "categories": [
+    {
+      "id": "social",
+      "name": "社會時事",
+      "color": "#FF6B6B",
+      "emoji": "📰",
+      "count": 5,
+      "pct": 33.3
+    },
+    {
+      "id": "sport",
+      "name": "運動休閒",
+      "color": "#3DDC97",
+      "emoji": "🏅",
+      "count": 4,
+      "pct": 26.7
+    },
+    {
+      "id": "ent",
+      "name": "娛樂追星",
+      "color": "#C77DFF",
+      "emoji": "🎬",
+      "count": 3,
+      "pct": 20.0
+    },
+    {
+      "id": "finance",
+      "name": "理財職場",
+      "color": "#FFB454",
+      "emoji": "💰",
+      "count": 2,
+      "pct": 13.3
+    },
+    {
+      "id": "life",
+      "name": "美食生活",
+      "color": "#FF85A1",
+      "emoji": "🍰",
+      "count": 1,
+      "pct": 6.7
+    }
+  ],
+  "emotion_tags": [
+    {
+      "id": "romance",
+      "name": "嗑糖心動",
+      "emoji": "💘",
+      "color": "#FF6B9D",
+      "desc": "戀愛緋聞、明星夫妻、浪漫甜寵、婚訊懷孕、高顏值男神女神互動",
+      "hook_style": "「這對真的太甜／太震撼了！女孩們你們相信愛情嗎？」",
+      "audience_appeal": 96,
+      "count": 1,
+      "primary_count": 1,
+      "avg_female_score": 98.0,
+      "topics": [
+        {
+          "rank": 1,
+          "keyword": "楊謹華",
+          "female_score": 98,
+          "composite_score": 99.9,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "gossip",
+      "name": "吃瓜解氣",
+      "emoji": "🔥",
+      "color": "#FF7A45",
+      "desc": "翻車公審、外遇渣男八卦、大快人心反轉、奧客爭議、名嘴爆料與網友炎上",
+      "hook_style": "「這件事真的越看越氣，但最後反轉超解氣！你站哪一邊？」",
+      "audience_appeal": 98,
+      "count": 4,
+      "primary_count": 0,
+      "avg_female_score": 84.2,
+      "topics": [
+        {
+          "rank": 2,
+          "keyword": "白冰冰",
+          "female_score": 96,
+          "composite_score": 96.0,
+          "is_primary": false
+        },
+        {
+          "rank": 6,
+          "keyword": "林廷奕 基隆",
+          "female_score": 73,
+          "composite_score": 88.3,
+          "is_primary": false
+        },
+        {
+          "rank": 10,
+          "keyword": "骨灰",
+          "female_score": 74,
+          "composite_score": 81.8,
+          "is_primary": false
+        },
+        {
+          "rank": 13,
+          "keyword": "王耀慶",
+          "female_score": 94,
+          "composite_score": 73.9,
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "質感儀式感",
+      "emoji": "✨",
+      "color": "#B388FF",
+      "desc": "跨年活動、展覽市集、生活美學、居家佈置、季節限定與旅遊打卡清單",
+      "hook_style": "「年底一定要排進行程！把日常過成喜歡的樣子✨」",
+      "audience_appeal": 92,
+      "count": 0,
+      "primary_count": 0,
+      "avg_female_score": 0,
+      "topics": []
+    },
+    {
+      "id": "craving",
+      "name": "療癒解饞",
+      "emoji": "🍰",
+      "color": "#FFB86C",
+      "desc": "手搖聯名、排隊甜點、超商新品、質感餐廳與下班微醺舒壓美食",
+      "hook_style": "「減肥永遠是明天的事！這個新品我直接先衝了🤤」",
+      "audience_appeal": 94,
+      "count": 1,
+      "primary_count": 1,
+      "avg_female_score": 97.0,
+      "topics": [
+        {
+          "rank": 14,
+          "keyword": "龜記",
+          "female_score": 97,
+          "composite_score": 72.4,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "smart_money",
+      "name": "精打細算",
+      "emoji": "💰",
+      "color": "#FFD34E",
+      "desc": "省錢攻略、抽獎補助、福袋優惠、理財存股、ETF、退休金與荷包守護",
+      "hook_style": "「女生一定要懂的錢包守則！這波補助／理財資訊先存起來💰」",
+      "audience_appeal": 90,
+      "count": 2,
+      "primary_count": 2,
+      "avg_female_score": 82.0,
+      "topics": [
+        {
+          "rank": 3,
+          "keyword": "明晟",
+          "female_score": 82,
+          "composite_score": 94.7,
+          "is_primary": true
+        },
+        {
+          "rank": 7,
+          "keyword": "补贴",
+          "female_score": 82,
+          "composite_score": 83.2,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "work_vent",
+      "name": "職場共鳴",
+      "emoji": "😤",
+      "color": "#FF9F43",
+      "desc": "社畜厭世、通勤崩潰、低薪過勞、職場人際、求學壓力與生活吐槽",
+      "hook_style": "「看到這個直接血壓飆高…上班族女孩是不是超有感？」",
+      "audience_appeal": 89,
+      "count": 1,
+      "primary_count": 1,
+      "avg_female_score": 80.0,
+      "topics": [
+        {
+          "rank": 5,
+          "keyword": "交大",
+          "female_score": 80,
+          "composite_score": 89.5,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "安全感焦慮",
+      "emoji": "🛡️",
+      "color": "#FF5E5B",
+      "desc": "工安意外、天災地震颱風、治安警示、個資外洩、食安與健康養生警訊",
+      "hook_style": "「女生出門在外真的要多注意！這件事提醒了我們什麼？」",
+      "audience_appeal": 88,
+      "count": 4,
+      "primary_count": 3,
+      "avg_female_score": 77.2,
+      "topics": [
+        {
+          "rank": 6,
+          "keyword": "林廷奕 基隆",
+          "female_score": 73,
+          "composite_score": 88.3,
+          "is_primary": true
+        },
+        {
+          "rank": 8,
+          "keyword": "新莊",
+          "female_score": 80,
+          "composite_score": 83.1,
+          "is_primary": true
+        },
+        {
+          "rank": 9,
+          "keyword": "彭婉如",
+          "female_score": 82,
+          "composite_score": 82.6,
+          "is_primary": false
+        },
+        {
+          "rank": 10,
+          "keyword": "骨灰",
+          "female_score": 74,
+          "composite_score": 81.8,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "empower",
+      "name": "獨立清醒",
+      "emoji": "👑",
+      "color": "#E056FD",
+      "desc": "女性覺醒、婚姻清醒觀、拒絕精神內耗、大女主成長與人生選擇權",
+      "hook_style": "「長大後才懂，真正高級的底氣從來都是自己給的👑」",
+      "audience_appeal": 91,
+      "count": 5,
+      "primary_count": 3,
+      "avg_female_score": 86.2,
+      "topics": [
+        {
+          "rank": 1,
+          "keyword": "楊謹華",
+          "female_score": 98,
+          "composite_score": 99.9,
+          "is_primary": false
+        },
+        {
+          "rank": 2,
+          "keyword": "白冰冰",
+          "female_score": 96,
+          "composite_score": 96.0,
+          "is_primary": false
+        },
+        {
+          "rank": 9,
+          "keyword": "彭婉如",
+          "female_score": 82,
+          "composite_score": 82.6,
+          "is_primary": true
+        },
+        {
+          "rank": 13,
+          "keyword": "王耀慶",
+          "female_score": 94,
+          "composite_score": 73.9,
+          "is_primary": true
+        },
+        {
+          "rank": 15,
+          "keyword": "田曉雯",
+          "female_score": 61,
+          "composite_score": 69.1,
+          "is_primary": true
+        }
+      ]
+    },
+    {
+      "id": "empathy",
+      "name": "破防共情",
+      "emoji": "🥹",
+      "color": "#54A0FF",
+      "desc": "暖心善舉、毛孩萌寵、懷舊青春回憶殺、親情友情與社會溫柔瞬間",
+      "hook_style": "「滑到這則直接眼眶泛紅🥹 原來溫柔一直都在」",
+      "audience_appeal": 87,
+      "count": 1,
+      "primary_count": 0,
+      "avg_female_score": 74.0,
+      "topics": [
+        {
+          "rank": 10,
+          "keyword": "骨灰",
+          "female_score": 74,
+          "composite_score": 81.8,
+          "is_primary": false
+        }
+      ]
+    },
+    {
+      "id": "fandom",
+      "name": "追星入坑",
+      "emoji": "🤩",
+      "color": "#2ED573",
+      "desc": "演唱會搶票、韓劇台劇熱播、偶像回歸、二次元動漫聯名與話題大作",
+      "hook_style": "「這波卡司／聯名誰頂得住啊！姐妹們搶票鬧鐘設好了嗎🤩」",
+      "audience_appeal": 93,
+      "count": 4,
+      "primary_count": 4,
+      "avg_female_score": 60.2,
+      "topics": [
+        {
+          "rank": 2,
+          "keyword": "白冰冰",
+          "female_score": 96,
+          "composite_score": 96.0,
+          "is_primary": true
+        },
+        {
+          "rank": 4,
+          "keyword": "火箭 對 湖人",
+          "female_score": 53,
+          "composite_score": 90.8,
+          "is_primary": true
+        },
+        {
+          "rank": 11,
+          "keyword": "國王 對 鵜鶘",
+          "female_score": 46,
+          "composite_score": 81.3,
+          "is_primary": true
+        },
+        {
+          "rank": 12,
+          "keyword": "公鹿 對 馬刺",
+          "female_score": 46,
+          "composite_score": 76.7,
+          "is_primary": true
+        }
+      ]
+    }
+  ],
+  "top15": [
+    {
+      "rank": 1,
+      "raw_rank": 1,
+      "keyword": "楊謹華",
+      "volume": 10000,
+      "growth_pct": 1000,
+      "composite_score": 99.9,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "ent",
+      "category_name": "娛樂追星",
+      "category_color": "#C77DFF",
+      "category_emoji": "🎬",
+      "emotions": [
+        {
+          "id": "romance",
+          "name": "嗑糖心動",
+          "emoji": "💘",
+          "color": "#FF6B9D",
+          "strength": 100,
+          "matched": [
+            "老公",
+            "懷孕",
+            "浪漫"
+          ]
+        },
+        {
+          "id": "empower",
+          "name": "獨立清醒",
+          "emoji": "👑",
+          "color": "#E056FD",
+          "strength": 100,
+          "matched": [
+            "回應",
+            "楊謹華"
+          ]
+        }
+      ],
+      "primary_emotion_id": "romance",
+      "female_score": 98,
+      "summary": "49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了",
+      "content_angle": "從「楊謹華」延伸聊現代女生的親密關係期待與感情安全感，極易引發留言區 tag 閨蜜討論。",
+      "hooks": [
+        "【提問互動型】今天滑到「楊謹華」（尤其是「楊謹華老公」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】💘 關於「楊謹華」這件事，其實最戳中女生的根本不是表面新聞，而是那種「嗑糖心動」的感覺…",
+        "【時事切角型】看到「49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "楊謹華老公",
+        "楊謹華懷孕",
+        "曾智希",
+        "楊謹華 懷孕"
+      ],
+      "news": [
+        {
+          "title": "49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了",
+          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQR2t0dVZNQUNsaExTVkotYktUWlhpbk9iOVZwYmp0WDVibHNUTW9OSmNCV01iRHdyVWNSeG5FV0V6dUdRUTFWdS0zRFcwczJmdnZfU2szSWR0OTN6QXpMTXpZTGdaZjJubEJReHZsSlZEYWZaYV9Wa2M4R2o4b0xuQy03TlZvVzFLalFsU1I0Mi01djNQRklWaFlXQm9JUnpLWll5UzB6NG84RzItdlhFTl9wbkZKNlJGYXprSmFKOVhpdmRGNDQ0NEE0Z0lpNVhncUlhOFowS1RLZE5MRFd2TGFyTEdlLS1TY25WOXR4cmtOZGdSSVd2MmRVN2dRT3pUdGZlRjgtemFtamdodDNPY0ZORWk0RjlyeWZzVS1oUkpiQzFDNlpyM0VuQVE4dWU0UlNuR2diNWpTOU9YNUVONVpPeG1haWI3SjhjNXhPYzZVazM3ajk3b1BhYTgxbWtPbF8xZ2NtWWJrRFBZTzh0ajJDWGQyTHNsR1g3WmJuVnE2YmlSVWc?oc=5",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "楊謹華孕肚藏不住！夫妻相愛逾10年 「同年同醫院、同一人接生」命定緣分超浪漫| 影視",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCNTQ4WjNqZ1d6c3YzYnRNZDBUenZIZUJYRmxDQmxYamtzLXMtcTEwZkYyX3d1a2tNX1Y2eEY4WEdQdHRMa1dLM2Z6SVZZRVpDRjB1c0JGUUVpSm5xa1E?oc=5",
+          "source": "太報 TaiSounds"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T07:50:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%A5%8A%E8%AC%B9%E8%8F%AF",
+      "threads_search_url": "https://www.threads.net/search?q=%E6%A5%8A%E8%AC%B9%E8%8F%AF"
+    },
+    {
+      "rank": 2,
+      "raw_rank": 2,
+      "keyword": "白冰冰",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 96.0,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "ent",
+      "category_name": "娛樂追星",
+      "category_color": "#C77DFF",
+      "category_emoji": "🎬",
+      "emotions": [
+        {
+          "id": "fandom",
+          "name": "追星入坑",
+          "emoji": "🤩",
+          "color": "#2ED573",
+          "strength": 100,
+          "matched": [
+            "台劇",
+            "白冰冰"
+          ]
+        },
+        {
+          "id": "gossip",
+          "name": "吃瓜解氣",
+          "emoji": "🔥",
+          "color": "#FF7A45",
+          "strength": 100,
+          "matched": [
+            "澄清",
+            "熱議"
+          ]
+        },
+        {
+          "id": "empower",
+          "name": "獨立清醒",
+          "emoji": "👑",
+          "color": "#E056FD",
+          "strength": 98,
+          "matched": [
+            "白冰冰"
+          ]
+        }
+      ],
+      "primary_emotion_id": "fandom",
+      "female_score": 96,
+      "summary": "阿部寬也曾拍過台劇！ 白冰冰自傳改編《菅芒花的春天》 未播先轟動| 童年懷舊鄉野談| Oops",
+      "content_angle": "盤點「白冰冰」亮點與必追攻略，號召同好在留言區報到交換入坑心得。",
+      "hooks": [
+        "【提問互動型】今天滑到「白冰冰」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🤩 關於「白冰冰」這件事，其實最戳中女生的根本不是表面新聞，而是那種「追星入坑」的感覺…",
+        "【時事切角型】看到「阿部寬也曾拍過台劇！ 白冰冰自傳改編《菅芒花的春天》 未播先轟動| …」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "阿部寬也曾拍過台劇！ 白冰冰自傳改編《菅芒花的春天》 未播先轟動| 童年懷舊鄉野談| Oops",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PVXFENTVmUTZWcGN2NURzRUhZbThXMmQ0SXVfQk1QMkZLUDlVWHhKRTZsdURHT3lTMkZQWWRCekhMcE1jYW1GZDZSeW93MVVxb1FN?oc=5",
+          "source": "UDN"
+        },
+        {
+          "title": "白冰冰「鳥與牛屎文」引熱議！網點名蔡康永 她急發聲澄清",
+          "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNemRlVzZldnZwYThvWnRjN1RaUkpZYnE2dUlyTEJzNW4yV0dsMVo1WmdHQVk0amFoUEFDVl9CQmZuZWVSUUJMeUxic1VaSlhuUXkwQ1pXQnRybm9CNW95cFd4RmZoLTExWExtblNJc3Z2WVFYZk50YTl4QkJnRmpCQjItUEhBazdhcVBDVDltUUJwV2NhcGlHQkowSVM0eTl2RlJnRGtSeHhYaHF6UU4tWlV0cUNVZ3RSNFZGZmtFVVdNcExoWXhqWHZDbTNFOVdTaUREeXhVMjhiZG1FaG1wRTU4dGtQeGRYSElkdGI4bzdZUlJYaFdXV3hfazR3dnpOQlJ4QVJDN1AtVFVlOXBsTUZWQU9KRDBqTmFuZVJ3Zm13anRRVDhxWnRMbHRaaE5sOXplYUZGcF9qN1d4STlRb3JMYVN0ajhBNWV5cHlFMnVwOXpiWWN1RkVPeENuQ0c1VGE1cmxEbHhlVUtE?oc=5",
+          "source": "Yahoo新聞"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T17:40:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%99%BD%E5%86%B0%E5%86%B0",
+      "threads_search_url": "https://www.threads.net/search?q=%E7%99%BD%E5%86%B0%E5%86%B0"
+    },
+    {
+      "rank": 3,
+      "raw_rank": 3,
+      "keyword": "明晟",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 94.7,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "finance",
+      "category_name": "理財職場",
+      "category_color": "#FFB454",
+      "category_emoji": "💰",
+      "emotions": [
+        {
+          "id": "smart_money",
+          "name": "精打細算",
+          "emoji": "💰",
+          "color": "#FFD34E",
+          "strength": 100,
+          "matched": [
+            "台股",
+            "明晟",
+            "MSCI"
+          ]
+        }
+      ],
+      "primary_emotion_id": "smart_money",
+      "female_score": 82,
+      "summary": "〈MSCI調整〉三大指數同步調升台股權重 11/30盤後生效",
+      "content_angle": "把「明晟」轉成 3 點白話懶人包：跟荷包有什麼關係？女生現在該注意什麼？",
+      "hooks": [
+        "【提問互動型】今天滑到「明晟」（尤其是「msci 調整 名單」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】💰 關於「明晟」這件事，其實最戳中女生的根本不是表面新聞，而是那種「精打細算」的感覺…",
+        "【時事切角型】看到「〈MSCI調整〉三大指數同步調升台股權重 11/30盤後生效」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "msci 調整 名單"
+      ],
+      "news": [
+        {
+          "title": "〈MSCI調整〉三大指數同步調升台股權重 11/30盤後生效",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZT2VDRGxDREsxWVJjTnFkX0J2NU1ZQ0pFbllOemkxV1VLdUdqNDB0LTFzY3FFcWkyOURuUWZ5bjM5ZkIzcHQ0UHk3bkJva1E?oc=5",
+          "source": "鉅亨網"
+        },
+        {
+          "title": "台股狂飆1830點還沒完！MSCI盤後大洗牌 這3檔PCB股身分升級、4檔遭踢出",
+          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQMF81YWRLZGg3cXFvdTdTa0dvd1cxREJ3c2s1MDd6eWxZMzNnTUxPQnRzTDRTQnM3Q3hoUk9icjJrZmpuTjhvU1lSWHFhbTV5Z2ZMMVk3TW1ubFBhU3Y3c09kVlRDdW9XaWJkay1tRERHenQyX1Zta0JPSXF0NnFkdnI2REpmZENqam5aUmFFV0R4dWx4ZEZzSFUyaUxxYVBiWndPdFM5c3I3bHduUUZfRzN4b09lTFhLLU55Rng0TVFSOWFkUHRWSC1RLTRkQ01CaW9nRGRScE82eU91Q3VzRDlZaHlJbkJwRzNSX0tFNUs3cHRKbVBIOFdjU0drdVV5a0dQNGs5Zk9oZWk5SUQxWTV3X2I5QXp4T3BKWk5yNnJkVHlsUmRoNFNNMVplWEpweFpKSmViaGMxMFFfOHBNQ0x6Tk5iZHNWU1ozZFVuMDJYbEFLb0lLMnBWN1pRSGhOcTJxTGp6UHlsZXZLRFFzMk9tT0l0Y2x1UGFVU0RMVHZZX0FIVnQ2VnVJWHFmNTlS?oc=5",
+          "source": "Yahoo股市"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T19:30:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%98%8E%E6%99%9F",
+      "threads_search_url": "https://www.threads.net/search?q=%E6%98%8E%E6%99%9F"
+    },
+    {
+      "rank": 4,
+      "raw_rank": 6,
+      "keyword": "火箭 對 湖人",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 90.8,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "sport",
+      "category_name": "運動休閒",
+      "category_color": "#3DDC97",
+      "category_emoji": "🏅",
+      "emotions": [
+        {
+          "id": "fandom",
+          "name": "追星入坑",
+          "emoji": "🤩",
+          "color": "#2ED573",
+          "strength": 100,
+          "matched": [
+            "NBA",
+            "湖人"
+          ]
+        }
+      ],
+      "primary_emotion_id": "fandom",
+      "female_score": 53,
+      "summary": "NBA》湖人背靠背強碰火箭！新賽季首度交手陣容大洗牌 籃板與外線火力成勝負關鍵",
+      "content_angle": "盤點「火箭 對 湖人」亮點與必追攻略，號召同好在留言區報到交換入坑心得。",
+      "hooks": [
+        "【提問互動型】今天滑到「火箭 對 湖人」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🤩 關於「火箭 對 湖人」這件事，其實最戳中女生的根本不是表面新聞，而是那種「追星入坑」的感覺…",
+        "【時事切角型】看到「NBA》湖人背靠背強碰火箭！新賽季首度交手陣容大洗牌 籃板與外線火力…」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "NBA》湖人背靠背強碰火箭！新賽季首度交手陣容大洗牌 籃板與外線火力成勝負關鍵",
+          "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQV3NhYmhZcHhUVXlab3JhZk1uNjBTWXNUSWFNTEtBTVpoWklNcmdGYmFaMENrUWFSVVU1T0k0VU8xNUdpLXBHcWl6VENHZHNZYzVTUnduanZBWkgwOUpfVUE3clE3RTNEUk5FTURobHdxcEZ3VkRUcmJfZ05KZ0dPa0E0RWljejBUS25UemJkUWJkY3BVQ1Nqc25NZmVaYVl0aDlELVg1eDkwTmUzSWRLSXN5eDFneGtyNGJzem9zSzV1WFRXWTVuajhkVG01ZlN5b2FfOS1GbXMzaktPblBoeGZ5WmFaakxrRDZLRER1OENQX2FhSmI4Q0FDejFMMFJNQTJfZU1DS3RreHRtTmlzekhZUlpmRUoyQk9vWF92ZlpNRENmVUtGOERMdVlpOU1rU0d2NXdqMUxYRzdxMDgxSFludWpTRkxCaGd6UTdianBwMGFhVkFPM3hac1c1dGhhWFU3TnVJQTRlNW1ZSl9oMkFQeUptb1FlYkVmTU1RQlEybTRkYm1QNW1oV1V0Z0NEc2dfUnlLTFZLNjZHMWthZ2JQaGNsZmc4TUdadGNzSGVHeTFldkhBdm1qelMzSE52bXp2aU1QMVZpUmlrZFVGYTBCblpYN2kwX2lraHo0akVNb2U2enRXSmFUUDZQWmMw?oc=5",
+          "source": "Yahoo運動"
+        },
+        {
+          "title": "火箭對湖人｜辛根轟27分領軍退湖人 火箭豪取四連勝升上西岸次席",
+          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNdTgyMGJiQUdiNEpxSEo2c3pCMXhKLXMzR2p2SklkcFIyRHpBbzhPS2pYRG0zeFp4Tjh5TUJFTkc2UG1nVWNuVzFmM1o4WG1iSk1lcXZhV0ZFY2YzUm9tZE94QV9QWFNOalhLU3pqZGhIeDVyU3ljT09BVmI0bGJseDBmdFQ2YWY4TDE4bXlUR0piSEU1VkJXWjllY243ZWx2b3hPZGpERXhfZUxYNGJHMzhhM0F1RlBwbkFxYW1MM2RIU2hqX19qUWlBWXJKa0lUZjEwajVtSW9WZXYwN3RsNkp1NWgyOW5fVUtuLXV4VnFQTkVHNGEwb3RTYV9nRE8ydUJlQThwQ0ZfWnpZaHhWZWtKVUhkV2w3eDBPaVZ5aHBVMVhJNFdwZHljUEc3V2pLU3ZYdkNuVk1Da3owMWV0b0lUUFFaUWtJTXhFNDh6MDBDUVlSSVVHY1pOdFRTeEhwWWNCYmlXemZoYWloNjdSLXJ5RENvZUdqSURXQm82OFNNQjJVZGFYUWNzLS1mT09QTWlsQ1hvdENzQlBoeEF5Q2lEUGx3WEo4?oc=5",
+          "source": "星島頭條"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T07:40:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
+      "threads_search_url": "https://www.threads.net/search?q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA"
+    },
+    {
+      "rank": 5,
+      "raw_rank": 4,
+      "keyword": "交大",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 89.5,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "social",
+      "category_name": "社會時事",
+      "category_color": "#FF6B6B",
+      "category_emoji": "📰",
+      "emotions": [
+        {
+          "id": "work_vent",
+          "name": "職場共鳴",
+          "emoji": "😤",
+          "color": "#FF9F43",
+          "strength": 100,
+          "matched": [
+            "大學",
+            "交大",
+            "學生"
+          ]
+        }
+      ],
+      "primary_emotion_id": "work_vent",
+      "female_score": 80,
+      "summary": "不滿考試成績爆情緒！陽明交大學生撕考卷、砸講台 3教官合力制伏",
+      "content_angle": "用社畜真實日常共鳴「交大」，丟出二選一投票或提問，讓上班族姐妹湧入取暖。",
+      "hooks": [
+        "【提問互動型】今天滑到「交大」（尤其是「陽明交大」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】😤 關於「交大」這件事，其實最戳中女生的根本不是表面新聞，而是那種「職場共鳴」的感覺…",
+        "【時事切角型】看到「不滿考試成績爆情緒！陽明交大學生撕考卷、砸講台 3教官合力制伏」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "陽明交大"
+      ],
+      "news": [
+        {
+          "title": "不滿考試成績爆情緒！陽明交大學生撕考卷、砸講台 3教官合力制伏",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMQ2hmUFk4TXV3N2RfS0czNFFHRkRKN1BHWTZTdDlzUXNNOVRZLUxWTWtQUDZPNk1DV1ZROTZabGs4a3dxRk80V0FranRPckEtRVBpaFJsNEQtWTg?oc=5",
+          "source": "鏡週刊Mirror Media"
+        },
+        {
+          "title": "陽明交大打造智慧醫療跨域共創平台2026醫療科技展「創新扎根・共創未來醫療」七家新創12/4日發表前瞻技術- 生活新聞",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNm9yN1NZTFdWRXJBZFVMdDJ1OTBHWmpVNHBwU3J5a3VPeGd1T055UlF2cUJOSmg1QlVGVENNOGU5aHg2bHBXYzVsdVdQYUN5RkRNbEIySkNUYXlUUVpDdzRBRmhNVDRrYWNsd0VNcE5oQkJyZ0x0eUtvREpkSFRlWFNDNER6dUFYczF4YlBB?oc=5",
+          "source": "PChome Online 新聞"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T18:40:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E4%BA%A4%E5%A4%A7",
+      "threads_search_url": "https://www.threads.net/search?q=%E4%BA%A4%E5%A4%A7"
+    },
+    {
+      "rank": 6,
+      "raw_rank": 5,
+      "keyword": "林廷奕 基隆",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 88.3,
+      "flames": 5,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "social",
+      "category_name": "社會時事",
+      "category_color": "#FF6B6B",
+      "category_emoji": "📰",
+      "emotions": [
+        {
+          "id": "safety",
+          "name": "安全感焦慮",
+          "emoji": "🛡️",
+          "color": "#FF5E5B",
+          "strength": 90,
+          "matched": [
+            "身亡"
+          ]
+        },
+        {
+          "id": "gossip",
+          "name": "吃瓜解氣",
+          "emoji": "🔥",
+          "color": "#FF7A45",
+          "strength": 72,
+          "matched": []
+        }
+      ],
+      "primary_emotion_id": "safety",
+      "female_score": 73,
+      "summary": "快訊／選後噩耗！基隆無黨籍議員候選人林廷奕與愛女陳屍住處 疑因敗選想不開",
+      "content_angle": "整理「林廷奕 基隆」關鍵事實與自保提醒，用「轉傳給妳在乎的人」提高分享率。",
+      "hooks": [
+        "【提問互動型】今天滑到「林廷奕 基隆」（尤其是「基隆市議員」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🛡️ 關於「林廷奕 基隆」這件事，其實最戳中女生的根本不是表面新聞，而是那種「安全感焦慮」的感覺…",
+        "【時事切角型】看到「快訊／選後噩耗！基隆無黨籍議員候選人林廷奕與愛女陳屍住處 疑因敗選想…」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "基隆市議員",
+        "基隆議員",
+        "基隆市議員候選人",
+        "基隆市信義區議員候選人",
+        "基隆",
+        "基隆市議員開票結果"
+      ],
+      "news": [
+        {
+          "title": "快訊／選後噩耗！基隆無黨籍議員候選人林廷奕與愛女陳屍住處 疑因敗選想不開",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83amVuaHR1aG90TGNxcnB3czhYcW9EbDR1N2VKTUI3OHZJS2E4T3ZxVVdGU0xMQlBfQVozNlhOVy1GdkNRVjcycE41OA?oc=5",
+          "source": "FTNN新聞"
+        },
+        {
+          "title": "快訊／他剛落選就在住處身亡！",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13bmZlOFZELVdLNEpVVjFYekphTUxKMEJwUW52NEQyc0FTT1hVZWFIT3V6RF84UXBPNXp1bVI5SGhfSkVzZjR1TGJFb2dvY0J2bGFIWXRB?oc=5",
+          "source": "東森新聞"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T12:50:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9E%97%E5%BB%B7%E5%A5%95%20%E5%9F%BA%E9%9A%86",
+      "threads_search_url": "https://www.threads.net/search?q=%E6%9E%97%E5%BB%B7%E5%A5%95%20%E5%9F%BA%E9%9A%86"
+    },
+    {
+      "rank": 7,
+      "raw_rank": 7,
+      "keyword": "补贴",
+      "volume": 2000,
+      "growth_pct": 600,
+      "composite_score": 83.2,
+      "flames": 4,
+      "trend": "flat",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "finance",
+      "category_name": "理財職場",
+      "category_color": "#FFB454",
+      "category_emoji": "💰",
+      "emotions": [
+        {
+          "id": "smart_money",
+          "name": "精打細算",
+          "emoji": "💰",
+          "color": "#FFD34E",
+          "strength": 100,
+          "matched": [
+            "補助",
+            "补贴"
+          ]
+        }
+      ],
+      "primary_emotion_id": "smart_money",
+      "female_score": 82,
+      "summary": "桃園租金補貼服務升級！舊戶免重新申請 新諮詢專線12月上線",
+      "content_angle": "把「补贴」轉成 3 點白話懶人包：跟荷包有什麼關係？女生現在該注意什麼？",
+      "hooks": [
+        "【提問互動型】今天滑到「补贴」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】💰 關於「补贴」這件事，其實最戳中女生的根本不是表面新聞，而是那種「精打細算」的感覺…",
+        "【時事切角型】看到「桃園租金補貼服務升級！舊戶免重新申請 新諮詢專線12月上線」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "桃園租金補貼服務升級！舊戶免重新申請 新諮詢專線12月上線",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13MzJFUE93TGVoOXRoLUlPZ2NOeE9hN0lHb0hwdGxVaWFScXNYMnVBMnFJb0Y3R1E2cU1acXBqZ0x4eXlBcGFhM01oLUFLRHFhc0QtbS1EcXEyc2wyRXJv?oc=5",
+          "source": "中時新聞網"
+        },
+        {
+          "title": "2026租屋補助領多少？中央、六都一次看，台北「這身分」月領1.1萬、高雄3寶家庭年加3.6萬！",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwN21udDdSLTRjYnR6dE1qT3o5STUxNEg1M1pOOXpCWDJzckllMEl4Nkw1VnB5c3NWekdiZ0pVektJcTVaWDFiTGotRGxjMG5QR1M5T0gwUzg0M0oyYld5Mnp1dFhIU3htREZ5Z2c3UUQ1THVTbkE?oc=5",
+          "source": "數位時代"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T14:30:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%A1%A5%E8%B4%B4",
+      "threads_search_url": "https://www.threads.net/search?q=%E8%A1%A5%E8%B4%B4"
+    },
+    {
+      "rank": 8,
+      "raw_rank": 12,
+      "keyword": "新莊",
+      "volume": 10000,
+      "growth_pct": 600,
+      "composite_score": 83.1,
+      "flames": 4,
+      "trend": "flat",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "social",
+      "category_name": "社會時事",
+      "category_color": "#FF6B6B",
+      "category_emoji": "📰",
+      "emotions": [
+        {
+          "id": "safety",
+          "name": "安全感焦慮",
+          "emoji": "🛡️",
+          "color": "#FF5E5B",
+          "strength": 100,
+          "matched": [
+            "意外",
+            "倒塌",
+            "工地"
+          ]
+        }
+      ],
+      "primary_emotion_id": "safety",
+      "female_score": 80,
+      "summary": "獨家》慟！新莊舊牆崩塌活埋愛子 包商父徒手挖土天人永隔",
+      "content_angle": "整理「新莊」關鍵事實與自保提醒，用「轉傳給妳在乎的人」提高分享率。",
+      "hooks": [
+        "【提問互動型】今天滑到「新莊」（尤其是「新莊工地意外」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🛡️ 關於「新莊」這件事，其實最戳中女生的根本不是表面新聞，而是那種「安全感焦慮」的感覺…",
+        "【時事切角型】看到「獨家》慟！新莊舊牆崩塌活埋愛子 包商父徒手挖土天人永隔」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "新莊工地意外",
+        "欣庄綻",
+        "新莊路",
+        "新莊工地",
+        "新莊建案",
+        "新莊區",
+        "新莊建案倒塌",
+        "倒塌"
+      ],
+      "news": [
+        {
+          "title": "獨家》慟！新莊舊牆崩塌活埋愛子 包商父徒手挖土天人永隔",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQTC1mVUtsczZJaGlpaDNidDFMZTRrT0RYY1JrX28xYWRoN3YwQnM4M2o2bHJSZDZEWjA4ZzhkRjBQOXdkTjctLU9GaFlHelRhdUlfSFdKVUhyV3JhWUpMWXh1SnR6UTRIM0VSTWpFVWZpUEhMUEp2dWxEazFrWHBEZE9fQW4yQkRfMmszUEttdWNLWDNZNjIwRE8xekxVVXBxSlFXLW1oVElwbjlTOHA5RmpFVlRhTk5NNGpyVlU4ZWk4WUNoVll1aUFwV0JsN0RDaS1NZ0U0NE1zOFRJNkE4WV9oQ2Z5UmlyUFpUcjNPZW1JTUNDMmNVbW50QmNlMnB2bTl0dTRVUTVjMzNYWXd1dUJXSDRVSjMzcGRaOG9aVmhUZXBkbDg0NUR6U25FRDZOWWRmbHdkOXgyUmYzOFNfZVE2aV9HRk0wVXNEekRySW5IVnU1ajFlbkxYYVRYb2J2N21RNDlIcnFoZW5HUks2UGp0OGFZNE0?oc=5",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "新莊工安意外3死慘劇奪命瞬間曝！整片磚牆重壓活埋…驚悚過程全拍下",
+          "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNYlpuejhXVThOQXNhVEZJUHo2dVZGQnJBWFRlOEZ3bzhCWTFFNXhLakZpUGZGVFAtazhib3h2QzZoU2x0bWtOSk0zMmd3NDFPb0R6TEdpTlUwQjRzMkt4a3JNVjdOVkRuSnIyNFRzSkZ6UEtDcnNacFA3elkyQmdCSmpZU05mS1Q5MHh2ZmxNS0FidVZJVUlKa2hvY3dBYU5ES3c0NzdFa195SkZXNFBqU0Y4SUt3M3VEczJEYkE3VHNaOG9vQU1UVXBPVzFpZlBib29KTzZBRU9jaVRBeVAxWUQyWGRJMDZOSjM4eks0REpQejFuNWVXZXlfamJHUXNtM3JSajEzUUNMbXRLSkJuOERlamVlMEY4WVg1UFBSLVp0RmdXeTctaWtNcVFQRWp4N0hkRmluWjVBVUtqZVR4emprMTB5OW5TZTRnYWJmb2VPWEpyMDJybDNzOFNBVDFGNkFiWVE4V1hWcENnSmlQalFzcHZreHc5aG9CWkFnSXhkMkl1bzcwdHFBYkctVU9fc0l6clRpcmJjQTJUMjBLTU01LVlYVl9FTlRtUVZ6c3lZQjA?oc=5",
+          "source": "Yahoo新聞"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T16:10:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%96%B0%E8%8E%8A",
+      "threads_search_url": "https://www.threads.net/search?q=%E6%96%B0%E8%8E%8A"
+    },
+    {
+      "rank": 9,
+      "raw_rank": 9,
+      "keyword": "彭婉如",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 82.6,
+      "flames": 4,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "social",
+      "category_name": "社會時事",
+      "category_color": "#FF6B6B",
+      "category_emoji": "📰",
+      "emotions": [
+        {
+          "id": "empower",
+          "name": "獨立清醒",
+          "emoji": "👑",
+          "color": "#E056FD",
+          "strength": 100,
+          "matched": [
+            "女權",
+            "性別",
+            "彭婉如"
+          ]
+        },
+        {
+          "id": "safety",
+          "name": "安全感焦慮",
+          "emoji": "🛡️",
+          "color": "#FF5E5B",
+          "strength": 94,
+          "matched": [
+            "彭婉如"
+          ]
+        }
+      ],
+      "primary_emotion_id": "empower",
+      "female_score": 82,
+      "summary": "彭婉如逝世30週年民進黨籲各黨推動1/3性別保障改革| 政治",
+      "content_angle": "從「彭婉如」提煉女性自我覺醒與拒絕內耗的金句，打造高收藏、高轉發的大女主觀點文。",
+      "hooks": [
+        "【提問互動型】今天滑到「彭婉如」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】👑 關於「彭婉如」這件事，其實最戳中女生的根本不是表面新聞，而是那種「獨立清醒」的感覺…",
+        "【時事切角型】看到「彭婉如逝世30週年民進黨籲各黨推動1/3性別保障改革| 政治」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "彭婉如逝世30週年民進黨籲各黨推動1/3性別保障改革| 政治",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95Y1Q2clNtQjdyWk1JZG1idWhIWkFJQUl0aXh3SkFpMzFocnJlVVZwTEo1U2ZKM3UzN0xKVG1BT1RpLVlrN2xlZUZNOG1PVXZDZ21PeUc5N2pObTAtbnpF?oc=5",
+          "source": "中央社 CNA"
+        },
+        {
+          "title": "台灣女權日逢彭婉如逝世30週年 民進黨籲各黨推動三分之一性別保障改革",
+          "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOUmR0anVobWxLX015SVFzdkdmRUp4UWs3UzMzR2hwVjd2OTJHYmdTMXR2T1JLWVh0a2hZM0RPU19CNGhLc3JnUVg3S2ptTkdGZndGMlJGM0l1YmZPT0RaZVVpdjcxOWVPWW1OQ0F0VUtyc1h4WFJfVnViUk5pMWo1Rk1ORzJfczN6VlNyQkx4ckk2UmNILThidmZiUEVvSUVhaE90ai02OE84SWxwX3k0TnU3c3RVZGx6QUJWS0xVaHNrRHoyLVFTRVRweldRUExxVy05eWhLSGlqYU1IeHo0NWhkeXNfRk1OWVppa1QwVHBWcFpaOTlNQ0dDT0k5YzhEelZLUnc1Uy03QnhRa1lISDdfanl6bU9lamhTT0VNcGFyMkNqRjRQTWJqXzh3SEpNbnljSlBHZnZFLU1wZmtHUFE4R05yMHlEcHdyWjlGbzRnZEY3a20tc01taUlfNjlBNTVUVVFCMkpNUUI2RWstSHh5aWZaRjNlY2xjVWtGVFBiSHhqSnhEaHZVczhVTlJOVWRzajRTSm55RTZPR2NNclJtSFZsQjdzbFVWZXpwVmQ0bmtYVHhQT2NUcjZUTkF0WHh2RzdpazE?oc=5",
+          "source": "台灣好新聞"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-11-30T17:40:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%BD%AD%E5%A9%89%E5%A6%82",
+      "threads_search_url": "https://www.threads.net/search?q=%E5%BD%AD%E5%A9%89%E5%A6%82"
+    },
+    {
+      "rank": 10,
+      "raw_rank": 10,
+      "keyword": "骨灰",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 81.8,
+      "flames": 4,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "social",
+      "category_name": "社會時事",
+      "category_color": "#FF6B6B",
+      "category_emoji": "📰",
+      "emotions": [
+        {
+          "id": "safety",
+          "name": "安全感焦慮",
+          "emoji": "🛡️",
+          "color": "#FF5E5B",
+          "strength": 94,
+          "matched": [
+            "骨灰"
+          ]
+        },
+        {
+          "id": "empathy",
+          "name": "破防共情",
+          "emoji": "🥹",
+          "color": "#54A0FF",
+          "strength": 84,
+          "matched": [
+            "孝子",
+            "癌逝"
+          ]
+        },
+        {
+          "id": "gossip",
+          "name": "吃瓜解氣",
+          "emoji": "🔥",
+          "color": "#FF7A45",
+          "strength": 72,
+          "matched": []
+        }
+      ],
+      "primary_emotion_id": "safety",
+      "female_score": 74,
+      "summary": "花10萬替癌逝母樹葬！「骨灰變水溝」孝子氣炸 法師喊冤",
+      "content_angle": "整理「骨灰」關鍵事實與自保提醒，用「轉傳給妳在乎的人」提高分享率。",
+      "hooks": [
+        "【提問互動型】今天滑到「骨灰」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🛡️ 關於「骨灰」這件事，其實最戳中女生的根本不是表面新聞，而是那種「安全感焦慮」的感覺…",
+        "【時事切角型】看到「花10萬替癌逝母樹葬！「骨灰變水溝」孝子氣炸 法師喊冤」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "花10萬替癌逝母樹葬！「骨灰變水溝」孝子氣炸 法師喊冤",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RbHFxMGN2STk0djJERHlTeUtqc0NzenR0MDBwa2xCaVBWZDVqRFZYbE02SXZNLUZPWWo3M3NuOUhFODZhVW9ZNXAtM2hCekk?oc=5",
+          "source": "TVBS新聞"
+        },
+        {
+          "title": "內華達州沙漠發現數百具骨灰 前殯儀館負責人被控",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOcy1FcnlWTks0OU1SOVMwRy1HSG8yWDAwQnN6NE42SGN6ZzlSODBReGVUY015ejU5R3dhWUR5TngzSHhzNEN1OTVQbEZvVGZfQlBWMFdzcG5VYUFYNl9makNBZkZKSno3bVRYUXM0elc3UHpuWDhxSHZNcFYxSXJRTXp2Nm1ycGI0cnZQbWtoU0tyb2g1Y1A2RWNERi1yRUlmTXQweE5LUzB6WEtLbWZEMFNnNDdsN3ZleEJjU1dCUERJb0RzRmhMWWEtRjhUMk5TMEVqTTRITUxWQWJBV2JFZk1ZZ3Y5LXZqeW9ibl9MUXdzWXlMeTA2WjRIN1RfbUVwSTA5SnJmNnNtTVVuQ3c5RzVPcDlyWjJaR2ZidjJfSVJ4ZVZlVEt6U0RPTnlDU0ppd09ORGxZX2txbjVQV1A2QVdjSUtZTklSMVNyY1F5czVfM21pRDhheGZrWFVZZUVQVk9GZ2dwbzR3SzhTODc4?oc=5",
+          "source": "巴士的報"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T07:40:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%AA%A8%E7%81%B0",
+      "threads_search_url": "https://www.threads.net/search?q=%E9%AA%A8%E7%81%B0"
+    },
+    {
+      "rank": 11,
+      "raw_rank": 8,
+      "keyword": "國王 對 鵜鶘",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 81.3,
+      "flames": 4,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "sport",
+      "category_name": "運動休閒",
+      "category_color": "#3DDC97",
+      "category_emoji": "🏅",
+      "emotions": [
+        {
+          "id": "fandom",
+          "name": "追星入坑",
+          "emoji": "🤩",
+          "color": "#2ED573",
+          "strength": 88,
+          "matched": [
+            "NBA"
+          ]
+        }
+      ],
+      "primary_emotion_id": "fandom",
+      "female_score": 46,
+      "summary": "NBA運彩分析》12/1 國王贏球氛圍低落難拉抬 鵜鶘盼持續交手優勢攻破爐主補戰績",
+      "content_angle": "盤點「國王 對 鵜鶘」亮點與必追攻略，號召同好在留言區報到交換入坑心得。",
+      "hooks": [
+        "【提問互動型】今天滑到「國王 對 鵜鶘」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🤩 關於「國王 對 鵜鶘」這件事，其實最戳中女生的根本不是表面新聞，而是那種「追星入坑」的感覺…",
+        "【時事切角型】看到「NBA運彩分析》12/1 國王贏球氛圍低落難拉抬 鵜鶘盼持續交手優勢…」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "NBA運彩分析》12/1 國王贏球氛圍低落難拉抬 鵜鶘盼持續交手優勢攻破爐主補戰績",
+          "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPbUh4SDdGT1pEd18zN0NXUVFaamlpNC12X3plS0ZWNjNBVy1kdFZRVUQ4UVJFbks4bUZ0TzdEMmNab2Z0blA4OHJVU205OGFMTEtXUlBfS2VnZUVVdHg3d1FHMy1MdzhkVGxSRkotbzU3N1AtenRiUjdMOGZRdlF6ZnhWTHJBdmg0SWozY3FNWHRZNTg1czNpY290R01rd3BmRjg1NDBkZ1Y4VDhxYW1vZmU3bnVvbnZkMlhUWm1SbGtNb010RmZJU0RrN05tdFRvRkRVWEtVRlFUUGdGbkJGMFlKZlg5R0pmTy1CLXF4NEl2ZGR2OHc1a3l6LVU4TTVSV29EZWJyRXEwLUtycG00Vkd0ekNBRG8tbXZwdDF3c1djbFVka0w0YzFOZmJJWEVBeEwwaXk1MHJ3Mkg4WU5HOXVYOFJEc1FTMDQxTFBiOU9zMjk0dzM3R1BrOGhyZ3VIWmd4M216dUFmQ1ZrektLa1VCQURHVWNKRnc1bk1EX0VQTEdhUV84MkRsQ3E4aTdPYkhMd19XNzhpRnFjbVFOVlA0eVV4Sks1cFg2Qm1KZWhBeUtyTjZhV3pSb1o1V2FNVXozOE5jQk5zZHpOVDJ0UFJVaGk4cGNnbFU3Q2VnZUhPdVY5UmRJ?oc=5",
+          "source": "Yahoo運動"
+        },
+        {
+          "title": "鵜鶘客戰國王：沃特福德正負值全隊唯一為正_籃球新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oc1V3Z3RqWWtpbTI5ODlwVld0LTFkNkRXQlNnTTNjTFJTUDVIckdxc0lQUUZnNHI2a21ISkxtdFZnaFRrMHVUWEd0dWFvNGVyRWc?oc=5",
+          "source": "懂球帝"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T10:50:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%9C%8B%E7%8E%8B%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98",
+      "threads_search_url": "https://www.threads.net/search?q=%E5%9C%8B%E7%8E%8B%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98"
+    },
+    {
+      "rank": 12,
+      "raw_rank": 14,
+      "keyword": "公鹿 對 馬刺",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 76.7,
+      "flames": 4,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "sport",
+      "category_name": "運動休閒",
+      "category_color": "#3DDC97",
+      "category_emoji": "🏅",
+      "emotions": [
+        {
+          "id": "fandom",
+          "name": "追星入坑",
+          "emoji": "🤩",
+          "color": "#2ED573",
+          "strength": 88,
+          "matched": [
+            "NBA"
+          ]
+        }
+      ],
+      "primary_emotion_id": "fandom",
+      "female_score": 46,
+      "summary": "NBA／溫班亞瑪一休兵馬刺就輸 一路落後敗給爐主公鹿",
+      "content_angle": "盤點「公鹿 對 馬刺」亮點與必追攻略，號召同好在留言區報到交換入坑心得。",
+      "hooks": [
+        "【提問互動型】今天滑到「公鹿 對 馬刺」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🤩 關於「公鹿 對 馬刺」這件事，其實最戳中女生的根本不是表面新聞，而是那種「追星入坑」的感覺…",
+        "【時事切角型】看到「NBA／溫班亞瑪一休兵馬刺就輸 一路落後敗給爐主公鹿」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "NBA／溫班亞瑪一休兵馬刺就輸 一路落後敗給爐主公鹿",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOZHBxeEJZTGloYW00SUVqX0FBbXdIaWlKVnJVekdHa1psQzFndjVtUzJ3ZmtfS3BaS1pDZU5kOFN1R05IWV96RnZyN3JuU09HLWlrdGZoWXVRSXZkT0VIZkQxSU1ydlRzNmlfRTBvOXhmeWk2OUhlOFhYcUxVeFU5bWxwaHFrUDJwVXZac3dFakUwZGZRdXcyaG5HOEgtalhQYmpWM2pQdmIweTlkWjBhVnpjMmlZVlc2cHYwV2RWSkc1S1JrNU90VzUwZWg3RzJQUENBX2JqU3Jwd1BBcFdVOWdWTG10REJLYWZtUURYT0dsOWRsd0RLeTJ4a1VLQ0k3QlZoYkREUmNMV3hwOExvUHpvd0NQV1hoY092cjQ5RmpRbDRaVk5Qd0hjR1dRTFE2dTZSREpVU3ZNRHI3amR2ZDRmeW4yNHZL?oc=5",
+          "source": "Yahoo運動"
+        },
+        {
+          "title": "NBA》文班亞馬缺陣 西區龍頭馬刺不敵東區墊底公鹿",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DbU9TSnVZTFZUX0xpa2x6V1VMdzdXSi02dEhpYW1OV2NabGZDOVBCNUFnMHBEWUtrc2piQ3BYWGFHSTdxRnBETGRseDg3c1hTWHYtcXl5ZnNVMzktRkxVMFRMeEVnU3ZQREhSU3J3?oc=5",
+          "source": "中時新聞網"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T08:30:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%85%AC%E9%B9%BF%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA",
+      "threads_search_url": "https://www.threads.net/search?q=%E5%85%AC%E9%B9%BF%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA"
+    },
+    {
+      "rank": 13,
+      "raw_rank": 13,
+      "keyword": "王耀慶",
+      "volume": 1000,
+      "growth_pct": 800,
+      "composite_score": 73.9,
+      "flames": 3,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "ent",
+      "category_name": "娛樂追星",
+      "category_color": "#C77DFF",
+      "category_emoji": "🎬",
+      "emotions": [
+        {
+          "id": "empower",
+          "name": "獨立清醒",
+          "emoji": "👑",
+          "color": "#E056FD",
+          "strength": 100,
+          "matched": [
+            "離婚",
+            "結束",
+            "婚姻"
+          ]
+        },
+        {
+          "id": "gossip",
+          "name": "吃瓜解氣",
+          "emoji": "🔥",
+          "color": "#FF7A45",
+          "strength": 100,
+          "matched": [
+            "離婚",
+            "王耀慶"
+          ]
+        }
+      ],
+      "primary_emotion_id": "empower",
+      "female_score": 94,
+      "summary": "收入全上繳也沒用！52歲王耀慶驚傳離婚 昔「無鑽戒閃娶初戀」內幕曝",
+      "content_angle": "從「王耀慶」提煉女性自我覺醒與拒絕內耗的金句，打造高收藏、高轉發的大女主觀點文。",
+      "hooks": [
+        "【提問互動型】今天滑到「王耀慶」（尤其是「王耀慶傳出結束25年婚姻的最新消息與回應」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】👑 關於「王耀慶」這件事，其實最戳中女生的根本不是表面新聞，而是那種「獨立清醒」的感覺…",
+        "【時事切角型】看到「收入全上繳也沒用！52歲王耀慶驚傳離婚 昔「無鑽戒閃娶初戀」內幕曝」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "王耀慶傳出結束25年婚姻的最新消息與回應"
+      ],
+      "news": [
+        {
+          "title": "收入全上繳也沒用！52歲王耀慶驚傳離婚 昔「無鑽戒閃娶初戀」內幕曝",
+          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOLU1hQXowS2phSzEyVHd2X2xyXzdMNVpiNGhSSzFNamQ2NGdiVXlBTzJwLWhia01WY0VTZFQwaDdtd05yeDNHX0t0QkRwSlA0eVBVRDZzWEQ4WFhQT0ZIakJ6STdGSTJGRTY4TTNrVlVaZWhBYlQ2Ri16UFlnVHFLdnZSTnY0VGFDRHhTckNUYTRlbmFPYnBwdkRxLXBSbWJJRHZTOW1fRnBWVnVMLVhTQlkxRnFYSm1LUnZOb1ZVUXdSOXd5RnU4dGoxY1BoNHJyNDBHWkx6dkwzODFQOEZyWGhFUUZaV3p4TkhYOWE2VjN1eFBINDRBQXFVMmtkOElqbTF3aTRiaW1TS3cyWHl3U1dEMTVUVFZNY2IyWmNkM2NDcmVZU1B4UzR4WWpXejJwRS1DUk1GWkp2X2FGWEZjZ09DbTg2N015R3dBMkMtdS1vLXN3UGo1T3Z0WWFfQjNsQlNyRlhsZ2VrVHoyY2dlQjdRSlA2eldRMXpRS3hseEdwbzVqb1lUYzgzeXh5V1lfY1Y5d2dKR1pyRnRtMFVJ?oc=5",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "赴中發展又回台！他單集片酬30萬 近期回台「72歲仍接演新作品」",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGRm5tVl9OcUlmRzFTckV1VURLV253aGxhZTU5Y3BXSU5QejVGQmJmLWZEZzBOU3plV3VnTnhwYU5mUHpiWDVPU3BXLU1wSHJGaTBsd3QwWWY0Rnc?oc=5",
+          "source": "鏡週刊Mirror Media"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T09:10:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%8E%8B%E8%80%80%E6%85%B6",
+      "threads_search_url": "https://www.threads.net/search?q=%E7%8E%8B%E8%80%80%E6%85%B6"
+    },
+    {
+      "rank": 14,
+      "raw_rank": 11,
+      "keyword": "龜記",
+      "volume": 2000,
+      "growth_pct": 200,
+      "composite_score": 72.4,
+      "flames": 3,
+      "trend": "flat",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "category_emoji": "🍰",
+      "emotions": [
+        {
+          "id": "craving",
+          "name": "療癒解饞",
+          "emoji": "🍰",
+          "color": "#FFB86C",
+          "strength": 100,
+          "matched": [
+            "飲料",
+            "龜記"
+          ]
+        }
+      ],
+      "primary_emotion_id": "craving",
+      "female_score": 97,
+      "summary": "龜記×ZO&FRIENDS聯名12/1開跑！消費滿200元加購雲朵貓ZOA環保杯、飲料提袋",
+      "content_angle": "以「下班犒賞自己」切入「龜記」，分享點單攻略、實測評價或排隊避雷心得。",
+      "hooks": [
+        "【提問互動型】今天滑到「龜記」（尤其是「龜記 zoa」）真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】🍰 關於「龜記」這件事，其實最戳中女生的根本不是表面新聞，而是那種「療癒解饞」的感覺…",
+        "【時事切角型】看到「龜記×ZO&FRIENDS聯名12/1開跑！消費滿200元加購雲朵貓…」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [
+        "龜記 zoa"
+      ],
+      "news": [
+        {
+          "title": "龜記×ZO&FRIENDS聯名12/1開跑！消費滿200元加購雲朵貓ZOA環保杯、飲料提袋",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EN2tpdDRyZ0Y1ejJTcXBvYnBYSW9zSW9BdlBWdjBwejNHWUtnTDhFUV9FS0x3Ujh4SkdTbW81SWhrUHMwSUtLZWVwTnV4Z2tlUGw3Z0NLbF95ckJSUnBTeVVleXpDZ2lxc1JCWXlqa2g?oc=5",
+          "source": "ELLE"
+        },
+        {
+          "title": "龜記「GD愛貓與小雛菊」聯名　環保杯組、提袋周邊明天開搶",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mbTRxUDJQd3hXdzFPdTZvbDdwTUYyYUtCZUNLZ1o5WTBJODJQOGlNWUZ1TFhtUVlhT1Q2eU5nUVhGWGNIZWc5UWx2Q01jYWd3ZVFDUHRHOGVyQdIBT0FVX3lxTE5mdDVNRFhpTDA0VWNGSE82TnYzUGMyQnJaWFhmTEhuWGltMVliUHI2VDJYRFpxbGN1aDZnVng2VE80anFhS3Jvbk1LTzc2YXM?oc=5",
+          "source": "ETtoday旅遊雲"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T08:10:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%BE%9C%E8%A8%98",
+      "threads_search_url": "https://www.threads.net/search?q=%E9%BE%9C%E8%A8%98"
+    },
+    {
+      "rank": 15,
+      "raw_rank": 15,
+      "keyword": "田曉雯",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 69.1,
+      "flames": 3,
+      "trend": "up",
+      "rank_delta": 0,
+      "streak_days": 1,
+      "category_id": "sport",
+      "category_name": "運動休閒",
+      "category_color": "#3DDC97",
+      "category_emoji": "🏅",
+      "emotions": [
+        {
+          "id": "empower",
+          "name": "獨立清醒",
+          "emoji": "👑",
+          "color": "#E056FD",
+          "strength": 100,
+          "matched": [
+            "回應",
+            "聲明",
+            "田曉雯"
+          ]
+        }
+      ],
+      "primary_emotion_id": "empower",
+      "female_score": 61,
+      "summary": "田曉雯藥檢沒過關 亞帕運一金一銀都被取消",
+      "content_angle": "從「田曉雯」提煉女性自我覺醒與拒絕內耗的金句，打造高收藏、高轉發的大女主觀點文。",
+      "hooks": [
+        "【提問互動型】今天滑到「田曉雯」真的停下來看超久…女孩們老實說，如果是妳會怎麼選？👇",
+        "【情緒共鳴型】👑 關於「田曉雯」這件事，其實最戳中女生的根本不是表面新聞，而是那種「獨立清醒」的感覺…",
+        "【時事切角型】看到「田曉雯藥檢沒過關 亞帕運一金一銀都被取消」立刻想到一件事——女生真的要學會看懂背後的訊號💡"
+      ],
+      "related_queries": [],
+      "news": [
+        {
+          "title": "田曉雯藥檢沒過關 亞帕運一金一銀都被取消",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONjRrNVZRMXM5SGN2WUsySjR0ODdkeUFOV0wzRDdEbWt1X0tzanMyWk0xVExfZXlFV1dTcDRoNEFfMDVOTEdBR1lLcHZCQjlPOTFyYVF4d2tVNmpfNnRaTmNlVTBBOHlhX1ZrMVhDWkVlRFJVWU5MUUo4VDVVN2FLcXVpekRLUk5VOURWVDViSHBLa2FtRzJ0czBQVF80cG1RZzg2QWhUb0FKMkp1QnhkUlNPcFo1aGZXYkpETTNmbnBrY29Qa1NubEJHVGlNaF9ubnVzc0NxMHZ6YzNRbHd3LXpXN1pVdEtrQ0VJb21kZXlINXE0ZDE0UndHNFlyV1NRUmJLczdnZEljYlJxMG95cktqTTJidWdiTGotTzJLc1hNZ1J1dnRMRWRjQWNzS2JBRTByZ3F6bTlZVjcyb0VuRi02RVFvZWlZ?oc=5",
+          "source": "Yahoo新聞"
+        },
+        {
+          "title": "亞帕運國手田曉雯藥檢未過「1金1銀遭取消」　運動部3點聲明回應 | 政治 | CTWANT",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWTMwMXNoSjhIbUdBN3pqQU9hbFJZZWo4c2ZRZloxOG9IZDRpSW9YRjFqZTdLbXU0SE1xZVFUN3NST2Y1YjNkdUtiWE1uVW_SAVRBVV95cUxOeFlTRURXVmp6UE1LcHk0MEVDbnZ5VW91Y0pzUGp3MEc3NXA4SUF5VmZoTGwyNEstZzRZZmtXS2lBM1VpVE5JTTdHRjZLY1hjbC1FR00?oc=5",
+          "source": "CTWANT"
+        }
+      ],
+      "picture": null,
+      "started_at": "2026-12-01T12:10:00+08:00",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%94%B0%E6%9B%89%E9%9B%AF",
+      "threads_search_url": "https://www.threads.net/search?q=%E7%94%B0%E6%9B%89%E9%9B%AF"
+    }
+  ]
+}
