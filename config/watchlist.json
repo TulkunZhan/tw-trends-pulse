@@ -1,0 +1,36 @@
+{
+  "region": "TW",
+  "description": "台湾女性向高频对标账号与日常情绪词监控清单（供 instaloader / brightdata / threads-private-api / threads-scraper 调用）",
+  "collectors": {
+    "instaloader_enabled": true,
+    "brightdata_enabled": false,
+    "threads_private_api_enabled": false,
+    "threads_scraper_enabled": false
+  },
+  "instagram_accounts": {
+    "TW": [
+      "dcard.tw",
+      "popdaily",
+      "elle.taiwan"
+    ],
+    "JP": [
+      "ellejapan",
+      "voguejapan"
+    ]
+  },
+  "threads_keywords": {
+    "TW": [
+      "情緒價值",
+      "暈船",
+      "戀愛內耗",
+      "獨居",
+      "社畜"
+    ],
+    "JP": [
+      "恋愛相談",
+      "寂しい",
+      "推し活"
+    ]
+  },
+  "max_posts_per_source": 3
+}

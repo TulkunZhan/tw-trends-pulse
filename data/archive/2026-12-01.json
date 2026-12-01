@@ -2,16 +2,16 @@
   "schema_version": "2.0",
   "region": "TW",
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T15:04:57.096317+08:00",
-  "next_update_hint": "2026-12-02 15:04 +08:00",
-  "total_scanned": 176,
+  "generated_at": "2026-12-01T15:22:36.431174+08:00",
+  "next_update_hint": "2026-12-02 15:22 +08:00",
+  "total_scanned": 178,
   "top15": [
     {
       "rank": 1,
       "keyword": "楊謹華",
       "volume": 10000,
       "growth_pct": 1000,
-      "composite_score": 97.4,
+      "composite_score": 99.9,
       "is_active": true,
       "category_id": "ent",
       "category_name": "娱乐追星",
@@ -26,74 +26,74 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 4.4
-        },
-        {
-          "label": "19:00",
-          "value": 5.1
-        },
-        {
-          "label": "21:00",
-          "value": 4.7
-        },
-        {
-          "label": "23:00",
-          "value": 3.9
-        },
-        {
-          "label": "01:00",
-          "value": 3.8
-        },
-        {
-          "label": "03:00",
           "value": 4.5
         },
         {
+          "label": "19:00",
+          "value": 5.2
+        },
+        {
+          "label": "21:00",
+          "value": 4.9
+        },
+        {
+          "label": "23:00",
+          "value": 4.0
+        },
+        {
+          "label": "01:00",
+          "value": 3.9
+        },
+        {
+          "label": "03:00",
+          "value": 4.7
+        },
+        {
           "label": "05:00",
-          "value": 5.1
+          "value": 5.2
         },
         {
           "label": "07:00",
-          "value": 5.8
+          "value": 6.0
         },
         {
           "label": "09:00",
-          "value": 40.7
+          "value": 45.2
         },
         {
           "label": "11:00",
-          "value": 64.7
+          "value": 68.0
         },
         {
           "label": "13:00",
-          "value": 82.5
+          "value": 85.3
         },
         {
           "label": "15:00",
-          "value": 97.4
+          "value": 99.9
         }
       ],
       "top_posts": [
         {
-          "title": "楊謹華傳懷孕喜訊！密友證實「升格當媽」 赴美待產細節曝光",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY3prYU5lbzNldVNKbmppdXZiMVUwVC1lZjVzclROaThpcVpreDdzbWwzX0hBWmZPaDJRaFp2VldiZ1lUSGM4Y1d6dmRLU0VLZHBiYUJMYkRfUl9hdTFTb0l0V3FwMFJlUXZDYVBBUnd6M1V5b09iMXhJX1diNnFadGVoOE9rcFFfZlFRLTZUZXFWZUJQMWpjaTg2OE5hZmJobkd5eUtXQUxtaDAxbl9IOENJclRJRThpaVptOEMtaExUMHFxd0l2N0ZHc2hQOTY5VDJJUW43M0htTEZfM0JIWndnUlFLbXNBQnBaUGw3Xzgwc2xGNXd3WFpqZEtBWF8tS2J3SUIzdkZPSE13Mm9EOWRHR3lMWnNIMzFBdzVtRmVDbU1QVUo5SUJRZzFCbUxfWUIybDRrQ2VNS2hOR0ctc3FkSXFnbWZkT0JwUFB4UFo0NDF0dUVucEVITWVLZUxpTWI2bWpOUGdPUGlMd1ZCd1pIeWtValU?oc=5",
-          "source": "Yahoo新聞",
+          "title": "48歲楊謹華「小腹凸出」爆懷孕當媽　經紀人鬆口：享受幸福時光",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pNkVyUHVpNTdhQTQ5OEpvNkdERERFcndhY0lhNVlseVE1dTRRQ0h0SnJRUUFTejZrTmFXZGdYVWhUb0tnQ0NCc0930gFfQVVfeXFMT1V4b2FSbzNVYWdsVmtsREFLUnRFcjBLYk1PYWlYY0NGR0k5M0NNeVlCeEROdUhqSUphX21LWUVOVjlVd19hUXQ4U2lGTk85QWhWaDRUWkhtYk92cko2cHM?oc=5",
+          "source": "娛樂星聞",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 11:06"
+          "published_at": "12-01 10:13"
         },
         {
-          "title": "48歲楊謹華爆懷孕！赴美過感恩節「凸肚藏不住」 經紀人回應藏玄機",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MekEyb1FNUWJBRk9GaEJuS0o1WVh0c2lVTXVQQW51a180NXJFOWNTcU5Nc01Fc0FEUGNka2FrbmIwcUpLaWtqUFo2RGdsRl9Qd0J5LVluMA?oc=5",
-          "source": "四季線上4gTV",
+          "title": "楊謹華孕肚藏不住！夫妻相愛逾10年 「同年同醫院、同一人接生」命定緣分超浪漫| 影視",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCNTQ4WjNqZ1d6c3YzYnRNZDBUenZIZUJYRmxDQmxYamtzLXMtcTEwZkYyX3d1a2tNX1Y2eEY4WEdQdHRMa1dLM2Z6SVZZRVpDRjB1c0JGUUVpSm5xa1E?oc=5",
+          "source": "太報 TaiSounds",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 11:58"
+          "published_at": "12-01 14:17"
         },
         {
-          "title": "49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了",
-          "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQR2t0dVZNQUNsaExTVkotYktUWlhpbk9iOVZwYmp0WDVibHNUTW9OSmNCV01iRHdyVWNSeG5FV0V6dUdRUTFWdS0zRFcwczJmdnZfU2szSWR0OTN6QXpMTXpZTGdaZjJubEJReHZsSlZEYWZaYV9Wa2M4R2o4b0xuQy03TlZvVzFLalFsU1I0Mi01djNQRklWaFlXQm9JUnpLWll5UzB6NG84RzItdlhFTl9wbkZKNlJGYXprSmFKOVhpdmRGNDQ0NEE0Z0lpNVhncUlhOFowS1RLZE5MRFd2TGFyTEdlLS1TY25WOXR4cmtOZGdSSVd2MmRVN2dRT3pUdGZlRjgtemFtamdodDNPY0ZORWk0RjlyeWZzVS1oUkpiQzFDNlpyM0VuQVE4dWU0UlNuR2diNWpTOU9YNUVONVpPeG1haWI3SjhjNXhPYzZVazM3ajk3b1BhYTgxbWtPbF8xZ2NtWWJrRFBZTzh0ajJDWGQyTHNsR1g3WmJuVnE2YmlSVWc?oc=5",
-          "source": "Yahoo新聞",
+          "title": "【快訊／楊謹華49歲懷孕成功在美待產！經紀人回應了】 恭喜恭喜！ （#01J）",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOalhWMENfNTltX0U2QlJEUkkwX0pIZWs1T0RrVnhscVotem9pZ1dFUWIxNHZONHp1bmlSbnV5czNhY19xa0xNVXVyNFZRaFhQcVp4eEVjYXV3ZElkbHROQU0tN3BZNkpWNWNnM08yWE50bDZsLTdpZU1jVk9jWkozTTVwdVRBUzJXY1F5ZVplUkJ4aGdNSlhPZG5sMFl1ZmZINmx1TzRneGdWUWpGVDFhM01JNFBRNkhhblVNUUVPcFJZS2JrTERFQlRJNEtlbm04Sm54SUkwbDJCTTRlSDJqVkxYX2JtRERQSEpWUHRRLWdBRDVNUlJOV0FmaEFJYm1kanRyenFSRWl2SVJ6STRTS3BXTnpnTTNUQ0FtSXhzWDdJNV9CcmZUa25WTHRGSWxsaWVoOVBUUEhMdXdJQWF5TktEdG5yR3NXc1JxM1FicDBQUHdGaHpMSTV5OUptd0RSalZMS0doZmVrSEhkc24wQkE4WXhBNEtLTkxPc05oc2ZoLVNLV09uVkx2Mm1Ma0ZKaUE?oc=5",
+          "source": "Facebook",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 12:52"
+          "published_at": "12-01 15:16"
         }
       ],
       "threads_url": "https://www.threads.net/search?q=%E6%A5%8A%E8%AC%B9%E8%8F%AF",
@@ -105,7 +105,7 @@
       "keyword": "白冰冰",
       "volume": 5000,
       "growth_pct": 1000,
-      "composite_score": 93.5,
+      "composite_score": 96.0,
       "is_active": true,
       "category_id": "ent",
       "category_name": "娱乐追星",
@@ -115,51 +115,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 5.6
+          "value": 5.8
         },
         {
           "label": "19:00",
-          "value": 25.3
+          "value": 28.1
         },
         {
           "label": "21:00",
-          "value": 37.6
+          "value": 39.9
         },
         {
           "label": "23:00",
-          "value": 46.9
+          "value": 49.1
         },
         {
           "label": "01:00",
-          "value": 54.7
+          "value": 56.8
         },
         {
           "label": "03:00",
-          "value": 61.5
+          "value": 63.7
         },
         {
           "label": "05:00",
-          "value": 67.8
+          "value": 70.0
         },
         {
           "label": "07:00",
-          "value": 73.6
+          "value": 75.8
         },
         {
           "label": "09:00",
-          "value": 79.0
+          "value": 81.3
         },
         {
           "label": "11:00",
-          "value": 84.1
+          "value": 86.4
         },
         {
           "label": "13:00",
-          "value": 88.9
+          "value": 91.3
         },
         {
           "label": "15:00",
-          "value": 93.5
+          "value": 96.0
         }
       ],
       "top_posts": [
@@ -194,7 +194,7 @@
       "keyword": "明晟",
       "volume": 5000,
       "growth_pct": 1000,
-      "composite_score": 92.2,
+      "composite_score": 93.4,
       "is_active": true,
       "category_id": "finance",
       "category_name": "理财职场",
@@ -206,51 +206,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 4.1
+          "value": 4.2
         },
         {
           "label": "19:00",
-          "value": 5.5
+          "value": 5.6
         },
         {
           "label": "21:00",
-          "value": 27.3
+          "value": 29.6
         },
         {
           "label": "23:00",
-          "value": 39.6
+          "value": 41.3
         },
         {
           "label": "01:00",
-          "value": 49.0
+          "value": 50.5
         },
         {
           "label": "03:00",
-          "value": 57.0
+          "value": 58.4
         },
         {
           "label": "05:00",
-          "value": 64.0
+          "value": 65.4
         },
         {
           "label": "07:00",
-          "value": 70.5
+          "value": 71.7
         },
         {
           "label": "09:00",
-          "value": 76.4
+          "value": 77.7
         },
         {
           "label": "11:00",
-          "value": 82.0
+          "value": 83.2
         },
         {
           "label": "13:00",
-          "value": 87.2
+          "value": 88.4
         },
         {
           "label": "15:00",
-          "value": 92.2
+          "value": 93.4
         }
       ],
       "top_posts": [
@@ -285,7 +285,7 @@
       "keyword": "交大",
       "volume": 5000,
       "growth_pct": 1000,
-      "composite_score": 89.6,
+      "composite_score": 92.1,
       "is_active": true,
       "category_id": "social",
       "category_name": "社会时事",
@@ -297,51 +297,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 4.0
+          "value": 5.5
         },
         {
           "label": "19:00",
-          "value": 15.3
+          "value": 19.1
         },
         {
           "label": "21:00",
-          "value": 31.4
+          "value": 33.8
         },
         {
           "label": "23:00",
-          "value": 41.7
+          "value": 43.9
         },
         {
           "label": "01:00",
-          "value": 49.9
+          "value": 52.1
         },
         {
           "label": "03:00",
-          "value": 57.1
+          "value": 59.3
         },
         {
           "label": "05:00",
-          "value": 63.5
+          "value": 65.8
         },
         {
           "label": "07:00",
-          "value": 69.4
+          "value": 71.7
         },
         {
           "label": "09:00",
-          "value": 74.9
+          "value": 77.3
         },
         {
           "label": "11:00",
-          "value": 80.1
+          "value": 82.5
         },
         {
           "label": "13:00",
-          "value": 85.0
+          "value": 87.4
         },
         {
           "label": "15:00",
-          "value": 89.6
+          "value": 92.1
         }
       ],
       "top_posts": [
@@ -373,163 +373,81 @@
     },
     {
       "rank": 5,
-      "keyword": "火箭 對 湖人",
-      "volume": 5000,
-      "growth_pct": 1000,
-      "composite_score": 88.3,
-      "is_active": true,
-      "category_id": "sport",
-      "category_name": "运动休闲",
-      "category_color": "#3DDC97",
-      "related_queries": [],
-      "started_at": "2026-12-01T07:40:00+08:00",
-      "trend_curve": [
-        {
-          "label": "17:00",
-          "value": 4.0
-        },
-        {
-          "label": "19:00",
-          "value": 4.6
-        },
-        {
-          "label": "21:00",
-          "value": 4.3
-        },
-        {
-          "label": "23:00",
-          "value": 3.5
-        },
-        {
-          "label": "01:00",
-          "value": 3.4
-        },
-        {
-          "label": "03:00",
-          "value": 4.1
-        },
-        {
-          "label": "05:00",
-          "value": 4.6
-        },
-        {
-          "label": "07:00",
-          "value": 5.3
-        },
-        {
-          "label": "09:00",
-          "value": 38.7
-        },
-        {
-          "label": "11:00",
-          "value": 59.5
-        },
-        {
-          "label": "13:00",
-          "value": 75.1
-        },
-        {
-          "label": "15:00",
-          "value": 88.3
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "NBA》湖人背靠背強碰火箭！新賽季首度交手陣容大洗牌 籃板與外線火力成勝負關鍵",
-          "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQV3NhYmhZcHhUVXlab3JhZk1uNjBTWXNUSWFNTEtBTVpoWklNcmdGYmFaMENrUWFSVVU1T0k0VU8xNUdpLXBHcWl6VENHZHNZYzVTUnduanZBWkgwOUpfVUE3clE3RTNEUk5FTURobHdxcEZ3VkRUcmJfZ05KZ0dPa0E0RWljejBUS25UemJkUWJkY3BVQ1Nqc25NZmVaYVl0aDlELVg1eDkwTmUzSWRLSXN5eDFneGtyNGJzem9zSzV1WFRXWTVuajhkVG01ZlN5b2FfOS1GbXMzaktPblBoeGZ5WmFaakxrRDZLRER1OENQX2FhSmI4Q0FDejFMMFJNQTJfZU1DS3RreHRtTmlzekhZUlpmRUoyQk9vWF92ZlpNRENmVUtGOERMdVlpOU1rU0d2NXdqMUxYRzdxMDgxSFludWpTRkxCaGd6UTdianBwMGFhVkFPM3hac1c1dGhhWFU3TnVJQTRlNW1ZSl9oMkFQeUptb1FlYkVmTU1RQlEybTRkYm1QNW1oV1V0Z0NEc2dfUnlLTFZLNjZHMWthZ2JQaGNsZmc4TUdadGNzSGVHeTFldkhBdm1qelMzSE52bXp2aU1QMVZpUmlrZFVGYTBCblpYN2kwX2lraHo0akVNb2U2enRXSmFUUDZQWmMw?oc=5",
-          "source": "Yahoo運動",
-          "platform": "新闻/社媒热议",
-          "published_at": "11-30 17:51"
-        },
-        {
-          "title": "火箭對湖人｜辛根轟27分領軍退湖人 火箭豪取四連勝升上西岸次席",
-          "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNdTgyMGJiQUdiNEpxSEo2c3pCMXhKLXMzR2p2SklkcFIyRHpBbzhPS2pYRG0zeFp4Tjh5TUJFTkc2UG1nVWNuVzFmM1o4WG1iSk1lcXZhV0ZFY2YzUm9tZE94QV9QWFNOalhLU3pqZGhIeDVyU3ljT09BVmI0bGJseDBmdFQ2YWY4TDE4bXlUR0piSEU1VkJXWjllY243ZWx2b3hPZGpERXhfZUxYNGJHMzhhM0F1RlBwbkFxYW1MM2RIU2hqX19qUWlBWXJKa0lUZjEwajVtSW9WZXYwN3RsNkp1NWgyOW5fVUtuLXV4VnFQTkVHNGEwb3RTYV9nRE8ydUJlQThwQ0ZfWnpZaHhWZWtKVUhkV2w3eDBPaVZ5aHBVMVhJNFdwZHljUEc3V2pLU3ZYdkNuVk1Da3owMWV0b0lUUFFaUWtJTXhFNDh6MDBDUVlSSVVHY1pOdFRTeEhwWWNCYmlXemZoYWloNjdSLXJ5RENvZUdqSURXQm82OFNNQjJVZGFYUWNzLS1mT09QTWlsQ1hvdENzQlBoeEF5Q2lEUGx3WEo4?oc=5",
-          "source": "星島頭條",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 12:33"
-        },
-        {
-          "title": "火箭對湖人 110:105 申京27分8助攻、阿門湯普森22分 火箭豐收4連勝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yc3BxTjNvalJheFlqYnFmTVBaWk9WVTllMVNqeXp6VjJJZnIxNVRpcm0zdkFBdWwxUWRZWGc2azBuR21SaFJ6eEJLcDFvejQ?oc=5",
-          "source": "天天上新聞",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 12:15"
-        }
-      ],
-      "threads_url": "https://www.threads.net/search?q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA"
-    },
-    {
-      "rank": 6,
-      "keyword": "基隆市議員",
+      "keyword": "基隆議員",
       "volume": 2000,
       "growth_pct": 1000,
-      "composite_score": 87.2,
+      "composite_score": 90.8,
       "is_active": true,
       "category_id": "social",
       "category_name": "社会时事",
       "category_color": "#FF6B6B",
       "related_queries": [
-        "基隆議員",
+        "基隆市議員",
         "林廷奕基隆",
         "基隆市議員候選人",
-        "林廷奕 基隆",
         "基隆市信義區議員候選人",
-        "基隆林姓議員"
+        "基隆林姓議員",
+        "林廷奕 基隆"
       ],
       "started_at": "2026-12-01T13:20:00+08:00",
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 3.9
+          "value": 4.1
         },
         {
           "label": "19:00",
-          "value": 4.5
+          "value": 4.7
         },
         {
           "label": "21:00",
-          "value": 4.2
+          "value": 4.4
         },
         {
           "label": "23:00",
-          "value": 3.5
+          "value": 3.6
         },
         {
           "label": "01:00",
-          "value": 3.4
+          "value": 3.5
         },
         {
           "label": "03:00",
-          "value": 4.1
+          "value": 4.2
         },
         {
           "label": "05:00",
-          "value": 4.6
+          "value": 4.7
         },
         {
           "label": "07:00",
-          "value": 4.1
+          "value": 4.3
         },
         {
           "label": "09:00",
-          "value": 3.4
+          "value": 3.5
         },
         {
           "label": "11:00",
-          "value": 3.4
+          "value": 3.6
         },
         {
           "label": "13:00",
-          "value": 5.2
+          "value": 15.7
         },
         {
           "label": "15:00",
-          "value": 87.2
+          "value": 90.8
         }
       ],
       "top_posts": [
+        {
+          "title": "基隆議員參選人落敗「陳屍住處」 臉書最後貼文曝光",
+          "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYmgwU1paQjhCQ3g1ZUpLWDYzdEVlUEE0SWpjblZSQTBTaHY4eVNKOWJRLVkyNnBrZnJiNkZKNG5qS0JGQTh4eTZqOW1rRk1MRFU4bGJHSi03ZW5aaFVQaUMtNVNjNzR2SlNhTEN5bnJTdTZCNkEya3VKSEhRb0VGSzhvYW5ZQ1ZpdGp4UDA2Q3hfNExBTG1ZRWg4cnRQNVJHc2NMYUtfaWJveUI1eG43aVRIWVpaNjBZd1NGRGZUUFVQUXI5Z1pQRDd5U2hpNlQwN3Uzd0VzSDdVamNNZl9yc0tuY0xVN2lGTUtzQUpzR1ZBd2VIRmMwSGRzUDg2Y2hOcHpPNTRuVjNyX1h1MVBQZzZQdHd0V2ltUGZNeUJwb0Vtak1jTi1zb3ZETHYwNncwRjJGZnBwczdKbUUxd2lQZWFoQTdoTXFRbWxJVjBzMUxzUQ?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 14:33"
+        },
         {
           "title": "選後傳悲劇 基隆林姓市議員候選人落選 今被發現和10歲女兒陳屍家中",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GT3VhRWRQalcwYVpGSFR0RmplQmw5STJnMlI3ZURMTVBZcFpxR2lqVUFDTk9udy03ZFN3a2IyNHhUQmtzTDRZOUVxSUpsc1Y30gFWQVVfeXFMUFg5cW9keUktd1pQeHEyYUpvOXBUQnFVQURROG5ORjhrcW9kRUJLcDZsOVBHSFhhcEc0ZzdmUk9VTUcyeDBwMklPaThLZW1qWkpzWEkxN3c?oc=5",
@@ -538,41 +456,32 @@
           "published_at": "12-01 12:52"
         },
         {
-          "title": "最新！基隆市議員32席當選名單出爐！國民黨13席、民進黨11席、民眾黨2席",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53Z18xMEpYeEhkck1SQzBDS0NEXzEzTGE1Nk13dVlSdTNWb3hQcXRLRUJGSVVFeFB2S3pURlptbHFEaXZleUhDeWYtenpRdFpYa1JmenZMMVhsanc?oc=5",
-          "source": "Newtalk新聞",
+          "title": "基隆市議員落選人失聯3天今與10歲女兒陳屍租屋處- 社會",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mVWg4UGc1OVlJTWFFRkdCS0hoVHNRNzVWNEo0cjdIVzlock1NQTZQa1cySVNPOGpXX1hjQjZMVVVaV1l0ZDhxR1VJay0tVnczMjhXNzJpeUlzQVYteTY5UTZqTTN3Ri10?oc=5",
+          "source": "自由時報",
           "platform": "新闻/社媒热议",
-          "published_at": "11-28 22:13"
-        },
-        {
-          "title": "基隆市議員候選人與10歲女兒雙亡　臉書最後發文曝光",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TWDQ2R1o2MldGbXNGZlEzNGJsZU9ySnhxTDlHLWJ1clFBZEFRYkExUlNUSXNIRnlqVlRQQ1ZEbTZSSmE0a1lRb9IBTEFVX3lxTE9wWW42R2dra01ac1pfUE53MUxMZVBfWnFCZS04SGN6a0pfQXJCcU5OdzJXTXpySVdrRXhTOVg2UDNXTTJUR2NxVG1HTUk?oc=5",
-          "source": "三立新聞",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 13:21"
+          "published_at": "12-01 13:03"
         }
       ],
-      "threads_url": "https://www.threads.net/search?q=%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1"
+      "threads_url": "https://www.threads.net/search?q=%E5%9F%BA%E9%9A%86%E8%AD%B0%E5%93%A1",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%9F%BA%E9%9A%86%E8%AD%B0%E5%93%A1",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%9F%BA%E9%9A%86%E8%AD%B0%E5%93%A1"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "keyword": "00929 配 息",
-      "volume": 20000,
+      "volume": 5000,
       "growth_pct": 1000,
-      "composite_score": 87.1,
+      "composite_score": 86.9,
       "is_active": true,
       "category_id": "finance",
       "category_name": "理财职场",
       "category_color": "#FFB454",
       "related_queries": [
         "00929 配息",
-        "00919",
-        "00918配息",
         "00918配息公告",
         "00918 配 息 預 估",
-        "00919配息公告"
+        "00919股價"
       ],
       "started_at": "2026-12-01T13:30:00+08:00",
       "trend_curve": [
@@ -598,7 +507,7 @@
         },
         {
           "label": "03:00",
-          "value": 4.1
+          "value": 4.0
         },
         {
           "label": "05:00",
@@ -622,7 +531,7 @@
         },
         {
           "label": "15:00",
-          "value": 87.1
+          "value": 86.9
         }
       ],
       "top_posts": [
@@ -653,11 +562,11 @@
       "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=00929%20%E9%85%8D%20%E6%81%AF"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "keyword": "彭婉如",
       "volume": 2000,
-      "growth_pct": 800,
-      "composite_score": 82.3,
+      "growth_pct": 900,
+      "composite_score": 86.5,
       "is_active": true,
       "category_id": "social",
       "category_name": "社会时事",
@@ -667,51 +576,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 4.9
+          "value": 5.2
         },
         {
           "label": "19:00",
-          "value": 22.3
+          "value": 25.3
         },
         {
           "label": "21:00",
-          "value": 33.1
+          "value": 36.0
         },
         {
           "label": "23:00",
-          "value": 41.3
+          "value": 44.2
         },
         {
           "label": "01:00",
-          "value": 48.1
+          "value": 51.2
         },
         {
           "label": "03:00",
-          "value": 54.2
+          "value": 57.4
         },
         {
           "label": "05:00",
-          "value": 59.7
+          "value": 63.1
         },
         {
           "label": "07:00",
-          "value": 64.8
+          "value": 68.3
         },
         {
           "label": "09:00",
-          "value": 69.5
+          "value": 73.2
         },
         {
           "label": "11:00",
-          "value": 74.0
+          "value": 77.9
         },
         {
           "label": "13:00",
-          "value": 78.2
+          "value": 82.3
         },
         {
           "label": "15:00",
-          "value": 82.3
+          "value": 86.5
         }
       ],
       "top_posts": [
@@ -742,11 +651,11 @@
       "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%BD%AD%E5%A9%89%E5%A6%82"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "keyword": "骨灰",
       "volume": 2000,
       "growth_pct": 1000,
-      "composite_score": 82.1,
+      "composite_score": 85.7,
       "is_active": true,
       "category_id": "social",
       "category_name": "社会时事",
@@ -756,51 +665,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 3.7
+          "value": 3.9
         },
         {
           "label": "19:00",
-          "value": 4.3
+          "value": 4.5
         },
         {
           "label": "21:00",
-          "value": 4.0
+          "value": 4.2
         },
         {
           "label": "23:00",
-          "value": 3.3
+          "value": 3.4
         },
         {
           "label": "01:00",
-          "value": 3.2
+          "value": 3.3
         },
         {
           "label": "03:00",
-          "value": 3.8
+          "value": 4.0
         },
         {
           "label": "05:00",
-          "value": 4.3
+          "value": 4.5
         },
         {
           "label": "07:00",
-          "value": 4.9
+          "value": 5.1
         },
         {
           "label": "09:00",
-          "value": 36.0
+          "value": 40.3
         },
         {
           "label": "11:00",
-          "value": 55.3
+          "value": 59.0
         },
         {
           "label": "13:00",
-          "value": 69.8
+          "value": 73.4
         },
         {
           "label": "15:00",
-          "value": 82.1
+          "value": 85.7
         }
       ],
       "top_posts": [
@@ -831,11 +740,11 @@
       "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%AA%A8%E7%81%B0"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "keyword": "勞動部勞動基金運用局",
       "volume": 2000,
       "growth_pct": 1000,
-      "composite_score": 76.9,
+      "composite_score": 80.5,
       "is_active": true,
       "category_id": "finance",
       "category_name": "理财职场",
@@ -845,6 +754,95 @@
         "勞 退 收益"
       ],
       "started_at": "2026-12-01T11:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "17:00",
+          "value": 3.6
+        },
+        {
+          "label": "19:00",
+          "value": 4.2
+        },
+        {
+          "label": "21:00",
+          "value": 3.9
+        },
+        {
+          "label": "23:00",
+          "value": 3.2
+        },
+        {
+          "label": "01:00",
+          "value": 3.1
+        },
+        {
+          "label": "03:00",
+          "value": 3.7
+        },
+        {
+          "label": "05:00",
+          "value": 4.2
+        },
+        {
+          "label": "07:00",
+          "value": 3.8
+        },
+        {
+          "label": "09:00",
+          "value": 3.1
+        },
+        {
+          "label": "11:00",
+          "value": 11.1
+        },
+        {
+          "label": "13:00",
+          "value": 56.8
+        },
+        {
+          "label": "15:00",
+          "value": 80.5
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "退休金帳面少了1.2萬元！千萬勞工注意，這筆錢真的不見了嗎？",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UT0xQU05rbktwTWU5UXprTGtZU0hsQkVUWEdnUEkyNGw5WWVSY1JxUS1KV20ySW5TSDNwd0VCSzdpcVhVQTdkSndFYldFbEE?oc=5",
+          "source": "TVBS 健康2.0",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 15:04"
+        },
+        {
+          "title": "勞動基金10月大虧2297億元！勞工平均分紅一個月縮水1.2萬元",
+          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPLUxJc2pkVFVMZnJ0bTB1NC1JYjE1c3N6Qm5RdFZOR3BGWU5wRGdLS3ZTdU1xaC1leWlhV2N0UGVsdWZuZFJPVW1IQk1HaU1aYkk3ZUIwMXN2RGtRZVhEd0FCQTZ1QU9GbEtvNVdMZlFhWG0yaWNtQlo2TnNsT1FUTXdpNTdQcVBSOVh3cjl2bGgyVkxlRk5QTC0xRWFKU05yVXNoZ3YycTBNYWFVSmlzSHZMdDIyZk4yTEFLOTdTZ1YyNjZQbHhYcm9rYmFkc0U1Y3JWUnpyaEg2LVVrYXBRQUdLNHl4RkRRaTRtOG9haHpQVEJRSFZjRlFSUmJpRUZaeGpNOHRyenZWTzhSdjZ6RncydmdIaEZ4eS16TFgxNEZ0WVhYSmtpeGlQZ2Z5dktHUVJjS1VxRFpoQTJaTVYxR3ZuV1Y3enZ1Rm5CTWdxYTRnZW1vYzFsVzdOSllxZ2MwQVVEZjRXSWVYUm8xdVhBNkZFakxsam5jMkE?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 10:14"
+        },
+        {
+          "title": "10月股災波及！新制勞退明起請領恐縮水專家籲快辦- 生活",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWXR5bTF1V2tFMWtadnF6T0xZcTk1ZWhVYURXbW5SZFFFVFZ2WFdZWnltY0M0YktIdzdRbElpNTJCdWhDdlNnRG1WTVFsWkZJcmdnbmMxU0c4ZnlnQjBR?oc=5",
+          "source": "工商時報",
+          "platform": "新闻/社媒热议",
+          "published_at": "11-30 17:54"
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80"
+    },
+    {
+      "rank": 10,
+      "keyword": "玉山人壽",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 76.7,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-01T00:00:00+08:00",
       "trend_curve": [
         {
           "label": "17:00",
@@ -860,256 +858,74 @@
         },
         {
           "label": "23:00",
-          "value": 3.1
-        },
-        {
-          "label": "01:00",
-          "value": 3.0
-        },
-        {
-          "label": "03:00",
-          "value": 3.6
-        },
-        {
-          "label": "05:00",
-          "value": 4.0
-        },
-        {
-          "label": "07:00",
-          "value": 3.6
-        },
-        {
-          "label": "09:00",
-          "value": 3.0
-        },
-        {
-          "label": "11:00",
           "value": 4.6
         },
         {
+          "label": "01:00",
+          "value": 23.7
+        },
+        {
+          "label": "03:00",
+          "value": 35.9
+        },
+        {
+          "label": "05:00",
+          "value": 45.1
+        },
+        {
+          "label": "07:00",
+          "value": 52.7
+        },
+        {
+          "label": "09:00",
+          "value": 59.5
+        },
+        {
+          "label": "11:00",
+          "value": 65.7
+        },
+        {
           "label": "13:00",
-          "value": 52.1
+          "value": 71.4
         },
         {
           "label": "15:00",
-          "value": 76.9
+          "value": 76.7
         }
       ],
       "top_posts": [
         {
-          "title": "勞動基金10月大虧2297億元！勞工平均分紅一個月縮水1.2萬元",
-          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPLUxJc2pkVFVMZnJ0bTB1NC1JYjE1c3N6Qm5RdFZOR3BGWU5wRGdLS3ZTdU1xaC1leWlhV2N0UGVsdWZuZFJPVW1IQk1HaU1aYkk3ZUIwMXN2RGtRZVhEd0FCQTZ1QU9GbEtvNVdMZlFhWG0yaWNtQlo2TnNsT1FUTXdpNTdQcVBSOVh3cjl2bGgyVkxlRk5QTC0xRWFKU05yVXNoZ3YycTBNYWFVSmlzSHZMdDIyZk4yTEFLOTdTZ1YyNjZQbHhYcm9rYmFkc0U1Y3JWUnpyaEg2LVVrYXBRQUdLNHl4RkRRaTRtOG9haHpQVEJRSFZjRlFSUmJpRUZaeGpNOHRyenZWTzhSdjZ6RncydmdIaEZ4eS16TFgxNEZ0WVhYSmtpeGlQZ2Z5dktHUVJjS1VxRFpoQTJaTVYxR3ZuV1Y3enZ1Rm5CTWdxYTRnZW1vYzFsVzdOSllxZ2MwQVVEZjRXSWVYUm8xdVhBNkZFakxsam5jMkE?oc=5",
-          "source": "Yahoo股市",
+          "title": "33年老牌人壽走入歷史！今改名 保戶權益曝",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRExGUkF5cGczQnRNVkFUeTU1LUs3NjhpcnV5VE12SzJaM3J1LXFRTlpMLURyNk5oVmQtcDlUdzJhY0N1RmhlMGsyb3MyR2VJejhKR05aMGZuenBzQzBJbnV3SjN2R3dxRElPYlJOOFlYSzdEUnRkVXRWOGxaNWdtcEdoZk9pS2dPV1RyZ3E3UEdTVVpIZ0dMcnZjenJwLWFkT2dRTDhmU19TZGFneExJMzUtNnZKMmt2RUNBdER6Vm9pcjJNYlo1b0VjX0pDWkxOcUlkbXR3Y1dYWGV2UVNlZjJUYWoycjNHMnRyY0hDUVpqdmVFQkNUNzc0U1ZkQzlCNnhXalVBa3BCYTk0UDZ4UmtRalJvclJoR0xiTmFoZEVvQXAx?oc=5",
+          "source": "Yahoo新聞",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 10:14"
+          "published_at": "12-01 12:13"
         },
         {
-          "title": "〈勞動基金大虧〉股災拖累10月回吐2297億 前10月仍大賺2.21兆 勞退分紅縮水1.2萬",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKdk5NcEdTNFZHSnhINjZXWjA1dHlFaGN4UXZWSS1HenFWcUJtLTVRODNVRWFZWEdsaHBTay0wN1ZHTkR2ZERLVTJCTmRPc2M?oc=5",
-          "source": "鉅亨網",
+          "title": "這家老牌人壽確定走入歷史 今改名",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OWS05UHlLb29kOHRyNDdLd0hFNXdxbjM1UHVzTHBEN2lJcWo2T2ZNa2oyR1ZnemxRWUJUMkRIbTJpSlR1MzNwTkZaZzdtaFBhVWZHTmlxZ0FIWTRmNnc?oc=5",
+          "source": "鏡週刊Mirror Media",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 11:01"
+          "published_at": "12-01 12:00"
         },
         {
-          "title": "勞動基金10月獲利回吐2,297億！勞退分紅縮水1.2萬 11月恐再承壓| 財經",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudDVNZ1F4SmFMd3JNQ0tlVXVuUDZpX3pqWXVtNkJXY053anprSUlWUFZtRW9nQnZGU3g4c2NCeTVGNmxLQVMydmJwa1Q5R0MyemFOWlFibHZqUQ?oc=5",
-          "source": "Newtalk新聞",
+          "title": "33年老牌人壽走入歷史！今改名　保戶權益曝",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUlsMUlWTkRBdVhMNWtrdXFpUERPa0U1WXoxQ0tISV91WW9aeWVoMC0teXRoMDRVZU92bkJ5alN3aklyQnRYUzVtNUzSAUxBVV95cUxOYmlJbDFJVk5EQXVYTDVra3VxaVBET2tFNVl6MUNLSElfdVlvWnllaDAtLXl0aDA0VWVPdm5CeWpTd2pJckJ0WFM1bTVM?oc=5",
+          "source": "三立新聞",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 10:47"
+          "published_at": "12-01 12:00"
         }
       ],
-      "threads_url": "https://www.threads.net/search?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80"
+      "threads_url": "https://www.threads.net/search?q=%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD"
     },
     {
       "rank": 11,
-      "keyword": "李冠儀",
-      "volume": 1000,
-      "growth_pct": 1000,
-      "composite_score": 72.7,
-      "is_active": true,
-      "category_id": "social",
-      "category_name": "社会时事",
-      "category_color": "#FF6B6B",
-      "related_queries": [
-        "夢想街57號製作人"
-      ],
-      "started_at": "2026-12-01T11:50:00+08:00",
-      "trend_curve": [
-        {
-          "label": "17:00",
-          "value": 3.3
-        },
-        {
-          "label": "19:00",
-          "value": 3.8
-        },
-        {
-          "label": "21:00",
-          "value": 3.5
-        },
-        {
-          "label": "23:00",
-          "value": 2.9
-        },
-        {
-          "label": "01:00",
-          "value": 2.8
-        },
-        {
-          "label": "03:00",
-          "value": 3.4
-        },
-        {
-          "label": "05:00",
-          "value": 3.8
-        },
-        {
-          "label": "07:00",
-          "value": 3.4
-        },
-        {
-          "label": "09:00",
-          "value": 2.8
-        },
-        {
-          "label": "11:00",
-          "value": 4.4
-        },
-        {
-          "label": "13:00",
-          "value": 44.8
-        },
-        {
-          "label": "15:00",
-          "value": 72.7
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "李冠儀控訴《夢想街57號》製作人性騷擾！發律師聲明：忍無可忍",
-          "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQOXVhbUFlN2Z5aUpieVlpQ2RxbnZKdG1NVVRCaEREMURWSHBWN1N4bzE1djVyWThTQzZfQm9KMDlKQWxNcmt0aTBhYVZGU1hCWFJxOGNjYUk3NXJFRF9TWUVqOVNpbVlBb2NqOWdDTVVtdVgxUGhzVDM5bDNNczV6Z050V25Fcm04SWwyd21WN0FfLVI0c29KZGVOeFNkcmVQOVk2YjNhRGNKa3VTT0NDaTJlYmM1dWJYWk1LX0V5NlRNM0ViV002TzVsaWUtcm5zMkZDaFlkckdWR3otWTUxcnpZWC1LQURMRkNPRGd5ZmdvV0FvZlBZbjZiRmV6ZGZRcnFkZ3ZRbnJJTWVlbjk3UVFwVFRNUnRLZVZFVU8wOERJa3VQbk5nUHV2YmxqeVNhUWNLZDRGNWFFTmhRNWZlUG9rNERaVDdNMFpaSEk0QjltTkdna3ZJRTl6MzNLSHhTSFktVUs1UmJrUjBhNFhqN2E4S2xMbGtwQ090YnlaZzhQZVFCLUhmc2dZdTlsUzhlN3I0MDZpbVZDREpzdUcwUkljQmlDUQ?oc=5",
-          "source": "Yahoo新聞",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 11:39"
-        },
-        {
-          "title": "李冠儀律師聲明性騷成立！斥製作人謝男伸鹹豬手 車迷發起抵制該節目",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QM3NFNUhMbldFYXBSRnpZUGU0TGR0MC15WUVmLW9BTXNrZUhnWTV0RjJ3UGdoUDhLNGk2ZUItdkZDTVNSZTBSMjdWS1JHZzBlNVFnVVozclVQeXdGNjM3S1cyeUVRTFUyOWtDeExRSQ?oc=5",
-          "source": "知新聞",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 13:48"
-        },
-        {
-          "title": "「車界女神」李冠儀遭性騷 挺身首發聲",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcVdlNmFHNDVmeDVHc3RXbUt6eXJGNWJhcVgwa2dkQ0FaTU1DUkEyeWs1WXFYeUltdnI0TTFHMmd4b1psRG1iVEJ5aTdoQjNfN3lTZ3JTWDRHNnBj0gFiQVVfeXFMTTNDTXlBY0pMbTM5TU12dlFjRVhkeWZCZ1JQbGw3V1c0ZnpwQWRZSDgzYUFPTUNuUnhHMHlraTUzRWYxQWFRU0dkc0FyUXRRWDBYOHBlS1FfVjRFbXBvZi1rWmc?oc=5",
-          "source": "自由娛樂",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 12:01"
-        }
-      ],
-      "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E5%86%A0%E5%84%80",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E5%86%A0%E5%84%80",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9D%8E%E5%86%A0%E5%84%80"
-    },
-    {
-      "rank": 12,
-      "keyword": "3037",
-      "volume": 1000,
-      "growth_pct": 300,
-      "composite_score": 72.4,
-      "is_active": true,
-      "category_id": "finance",
-      "category_name": "理财职场",
-      "category_color": "#FFB454",
-      "related_queries": [
-        "欣 興"
-      ],
-      "started_at": "2026-12-01T14:10:00+08:00",
-      "trend_curve": [
-        {
-          "label": "17:00",
-          "value": 8.7
-        },
-        {
-          "label": "19:00",
-          "value": 10.0
-        },
-        {
-          "label": "21:00",
-          "value": 9.4
-        },
-        {
-          "label": "23:00",
-          "value": 7.7
-        },
-        {
-          "label": "01:00",
-          "value": 7.5
-        },
-        {
-          "label": "03:00",
-          "value": 9.0
-        },
-        {
-          "label": "05:00",
-          "value": 10.1
-        },
-        {
-          "label": "07:00",
-          "value": 9.1
-        },
-        {
-          "label": "09:00",
-          "value": 7.5
-        },
-        {
-          "label": "11:00",
-          "value": 7.6
-        },
-        {
-          "label": "13:00",
-          "value": 11.6
-        },
-        {
-          "label": "15:00",
-          "value": 72.4
-        }
-      ],
-      "top_posts": [
-        {
-          "title": "盤中速報 - 欣興(3037)股價拉至漲停，漲停價781.0元，成交13,525張",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vNlR3Z1hnZzZJYjFOeTYzM0JkRW80U3VIZzNRbUU1clFVUWdKYmpYRF9BSEdtWlFCeTVSU2ZIdzFIcjUxNHE4aTBHLWtrVXpPLVluOEpMN2VZMU9RUGhkS1lodlY?oc=5",
-          "source": "TradingView",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 09:19"
-        },
-        {
-          "title": "【09:19 即時新聞】欣興(3037)攻上漲停，AI載板題材成盤中焦點",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXI3WGRkSzZTWXhVUW14a1gzbW9UbDFQMG9KT2M5dmdBYmdjY2pCa2xMXzRNWUt4VG9OT2hYeFY1aUZyRW5xUG1UdHlYZkxVQ3lBRTJqTERWSElMQXR1dTdndkxFT0FjNTJjYUZ1ZHFyVm9QMmFLSHFXU21BSllLUnpUbmlSZWpHX1N4Z1l3?oc=5",
-          "source": "CMoney投資網誌",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 09:19"
-        },
-        {
-          "title": "3037 欣興- 跌停板三熊變漲停板三雄- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80U0VMZmNRYURmVV9naThTZDI2X0Z3OVI5azdndWNSMklQZTRCUHZYT0p6eC1xZjRoLWJvS0NfR09JMmFadW1sVm1kNG9HeUZZdUd0ZHJJZFY?oc=5",
-          "source": "CMoney",
-          "platform": "新闻/社媒热议",
-          "published_at": "12-01 10:43"
-        }
-      ],
-      "threads_url": "https://www.threads.net/search?q=3037",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=3037",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=3037"
-    },
-    {
-      "rank": 13,
       "keyword": "龜記",
       "volume": 2000,
       "growth_pct": 200,
-      "composite_score": 71.7,
+      "composite_score": 76.3,
       "is_active": true,
       "category_id": "life",
       "category_name": "美食生活",
@@ -1121,51 +937,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 8.6
+          "value": 9.2
         },
         {
           "label": "19:00",
-          "value": 9.9
+          "value": 10.6
         },
         {
           "label": "21:00",
-          "value": 9.3
+          "value": 9.9
         },
         {
           "label": "23:00",
-          "value": 7.7
+          "value": 8.1
         },
         {
           "label": "01:00",
-          "value": 7.4
+          "value": 7.9
         },
         {
           "label": "03:00",
-          "value": 8.9
+          "value": 9.5
         },
         {
           "label": "05:00",
-          "value": 10.0
+          "value": 10.6
         },
         {
           "label": "07:00",
-          "value": 11.5
+          "value": 12.2
         },
         {
           "label": "09:00",
-          "value": 23.9
+          "value": 28.1
         },
         {
           "label": "11:00",
-          "value": 42.2
+          "value": 46.3
         },
         {
           "label": "13:00",
-          "value": 57.6
+          "value": 62.0
         },
         {
           "label": "15:00",
-          "value": 71.7
+          "value": 76.3
         }
       ],
       "top_posts": [
@@ -1196,25 +1012,116 @@
       "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%BE%9C%E8%A8%98"
     },
     {
-      "rank": 14,
-      "keyword": "田曉雯",
+      "rank": 12,
+      "keyword": "李冠儀",
       "volume": 1000,
       "growth_pct": 1000,
-      "composite_score": 71.4,
+      "composite_score": 76.2,
       "is_active": true,
-      "category_id": "sport",
-      "category_name": "运动休闲",
-      "category_color": "#3DDC97",
-      "related_queries": [],
-      "started_at": "2026-12-01T12:10:00+08:00",
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "夢想街57號製作人"
+      ],
+      "started_at": "2026-12-01T11:50:00+08:00",
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 3.2
+          "value": 3.4
         },
         {
           "label": "19:00",
+          "value": 4.0
+        },
+        {
+          "label": "21:00",
           "value": 3.7
+        },
+        {
+          "label": "23:00",
+          "value": 3.1
+        },
+        {
+          "label": "01:00",
+          "value": 2.9
+        },
+        {
+          "label": "03:00",
+          "value": 3.5
+        },
+        {
+          "label": "05:00",
+          "value": 4.0
+        },
+        {
+          "label": "07:00",
+          "value": 3.6
+        },
+        {
+          "label": "09:00",
+          "value": 3.0
+        },
+        {
+          "label": "11:00",
+          "value": 4.6
+        },
+        {
+          "label": "13:00",
+          "value": 49.9
+        },
+        {
+          "label": "15:00",
+          "value": 76.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "離開節目仍躲不掉！李冠儀控製作人屢次伸狼爪　公司認定「性騷事件成立」",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4QWR0T0NrRXFDWjB5Z1U4bW5PVjAyRktZdjhTMnhCSjlaWkZtRDVfUDFkTHBIdFV1U0VWdWRiYWdwY1NXLWVmODExUUVMaGowLTZvMlFQT3VxQdIBX0FVX3lxTE8zNTVHVENfRFZlRi1HRTFUcWx3WWQ2WERMZ0pxRWFGUUlDbVVTYUFzOGpFSExzOTlqQ3JWcGFzRFl0ZjF2XzJxRzZzRXFDU1hnTFJpdzhfQXV3QlV5T3BF?oc=5",
+          "source": "噓！星聞",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 10:52"
+        },
+        {
+          "title": "李冠儀律師聲明性騷成立！斥製作人謝男伸鹹豬手 車迷發起抵制該節目",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QM3NFNUhMbldFYXBSRnpZUGU0TGR0MC15WUVmLW9BTXNrZUhnWTV0RjJ3UGdoUDhLNGk2ZUItdkZDTVNSZTBSMjdWS1JHZzBlNVFnVVozclVQeXdGNjM3S1cyeUVRTFUyOWtDeExRSQ?oc=5",
+          "source": "知新聞",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 13:48"
+        },
+        {
+          "title": "「車界女神」李冠儀不忍了！控製作人伸狼爪7年揭調查結果",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvM3ZnSjNxdV9hcGNyX3dudFFyUVR3TFRTX0FQR1lfeTh5bnQyeTNtMnBSd3IxZFlTZ0UzbjFpUDZJZlg3YmtwVWRwXzlrNTZNQU1FaEVNU1dneFM3cEc5Rg?oc=5",
+          "source": "民視新聞網",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 13:27"
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E5%86%A0%E5%84%80",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E5%86%A0%E5%84%80",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9D%8E%E5%86%A0%E5%84%80"
+    },
+    {
+      "rank": 13,
+      "keyword": "消费券",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 72.3,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [],
+      "started_at": "2026-12-01T14:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "17:00",
+          "value": 3.3
+        },
+        {
+          "label": "19:00",
+          "value": 3.8
         },
         {
           "label": "21:00",
@@ -1230,11 +1137,11 @@
         },
         {
           "label": "03:00",
-          "value": 3.3
+          "value": 3.4
         },
         {
           "label": "05:00",
-          "value": 3.7
+          "value": 3.8
         },
         {
           "label": "07:00",
@@ -1246,50 +1153,50 @@
         },
         {
           "label": "11:00",
-          "value": 4.3
+          "value": 2.9
         },
         {
           "label": "13:00",
-          "value": 39.8
+          "value": 4.3
         },
         {
           "label": "15:00",
-          "value": 71.4
+          "value": 72.3
         }
       ],
       "top_posts": [
         {
-          "title": "桌球》田曉雯驚傳亞帕運藥檢未過 女雙金牌、女單銀牌遭取消",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91bFIwTU42S1Q2emJwMHMxM0tIZkR5OGZqSDlpYUJ3bThSWVBzOG1Yb191enVlRENBZE5uY0RVWG9LUHMtUW9QUEFENW8xVzFPWk1RSTFyWXRvUUxpS2pkMNIBZkFVX3lxTFBCcVhFMXF0WW8zT2hKZE51X0l0d05FbnV4eGRtM0lSb2s3VTl3ZlZsaE1xMmR2ZFpSNEpqN0luai1acms4bUV0VzU3VDlpaE83M0Fia3pyMElQbllaTEhQVWhUdTVNQQ?oc=5",
-          "source": "自由體育",
+          "title": "政府發紅包快點領！11/30前「每人現領500元消費券」，領取資格方式、 條件一次看",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xQTRrRnpIcjlYT1RMdWJGLUJSNGRiUlIxM080QWJGVllYMmtleXdHdzlUQ0xEUGN2V09SZzZRS1J6bUFrT0lSaEdEMFA4NkxI?oc=5",
+          "source": "Storm.mg",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 11:09"
+          "published_at": "11-13 16:00"
         },
         {
-          "title": "亞帕運國手田曉雯藥檢未過「1金1銀遭取消」　運動部3點聲明回應 | 政治 | CTWANT",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWTMwMXNoSjhIbUdBN3pqQU9hbFJZZWo4c2ZRZloxOG9IZDRpSW9YRjFqZTdLbXU0SE1xZVFUN3NST2Y1YjNkdUtiWE1uVW_SAVRBVV95cUxOeFlTRURXVmp6UE1LcHk0MEVDbnZ5VW91Y0pzUGp3MEc3NXA4SUF5VmZoTGwyNEstZzRZZmtXS2lBM1VpVE5JTTdHRjZLY1hjbC1FR00?oc=5",
-          "source": "CTWANT",
+          "title": "消費券紅包來了！政府發錢11/30前「每人1000元」　領取資格速看",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJLXYyMW9aZXpzdmZwcl9DTkQweWVmcXNkUW9wN2JWbGN4alkyTlRkMGpOMFFXenhGeF9NUHRmQXBuUjczWmVTSkVjaEbSAVJBVV95cUxNUWhUajdfOGZkMHhnMHpFQ0tISEt3UHdkeklyVGdBbFBYRDRsdFRCSHh3U19TX25Hc3ljY3FCSllTWmVqSlJYZEwydXFLbkp5SVRR?oc=5",
+          "source": "NOWnews今日新聞",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 13:50"
+          "published_at": "11-15 16:00"
         },
         {
-          "title": "亞帕運／田曉雯藥檢未過 雙打金牌、單打銀牌全遭取消",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsRXpWTUlBcTEzWUJieE1nSmp0dmRYb3dONlROdzVTMGJQQ0N4ZGxHYlJsQXQ0WG1WWEdfM1dwQ2tTSXFlLVV2RVEwSUEyem5P0gFWQVVfeXFMTmZJbUFIU1k0ODBGcDhqMFNrWlF0cXZ3b2I4NkN2amdDU0haUWIzbzZGTGdBRldrLVJBOHlveUlnSmFJN1NMZHNPU2d1WkdaOTZKZ2xGUmc?oc=5",
-          "source": "UDN",
+          "title": "2026消費券怎麼領？新竹500元、桃園機場600元，資格與期限一次看",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkZrTzloa0h6WVI0emd4ek9ZanlUeVdvekcteDZtZUlTV0x4RlQyRnk4WUFDaVh0eWFpOHBpWEM4RU92Rk53X0NBOE8xMnlfQ1pDOXZ3WnVnYnh6NEdMZXR5eGVuY2ZVN0NfSWM2QXJsRl83Wk55NnY3Z2ZXVVd2dThKczZ2UFR3cEE?oc=5",
+          "source": "ELLE",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 14:08"
+          "published_at": "11-09 16:00"
         }
       ],
-      "threads_url": "https://www.threads.net/search?q=%E7%94%B0%E6%9B%89%E9%9B%AF",
-      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%94%B0%E6%9B%89%E9%9B%AF",
-      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%94%B0%E6%9B%89%E9%9B%AF"
+      "threads_url": "https://www.threads.net/search?q=%E6%B6%88%E8%B4%B9%E5%88%B8",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B6%88%E8%B4%B9%E5%88%B8",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%B6%88%E8%B4%B9%E5%88%B8"
     },
     {
-      "rank": 15,
+      "rank": 14,
       "keyword": "黃金",
       "volume": 2000,
       "growth_pct": 200,
-      "composite_score": 65.2,
+      "composite_score": 69.9,
       "is_active": true,
       "category_id": "finance",
       "category_name": "理财职场",
@@ -1299,51 +1206,51 @@
       "trend_curve": [
         {
           "label": "17:00",
-          "value": 7.8
+          "value": 8.4
         },
         {
           "label": "19:00",
-          "value": 9.0
+          "value": 9.7
         },
         {
           "label": "21:00",
-          "value": 8.5
-        },
-        {
-          "label": "23:00",
-          "value": 7.0
-        },
-        {
-          "label": "01:00",
-          "value": 6.7
-        },
-        {
-          "label": "03:00",
-          "value": 8.1
-        },
-        {
-          "label": "05:00",
           "value": 9.1
         },
         {
+          "label": "23:00",
+          "value": 7.5
+        },
+        {
+          "label": "01:00",
+          "value": 7.2
+        },
+        {
+          "label": "03:00",
+          "value": 8.7
+        },
+        {
+          "label": "05:00",
+          "value": 9.7
+        },
+        {
           "label": "07:00",
-          "value": 8.2
+          "value": 8.8
         },
         {
           "label": "09:00",
-          "value": 6.8
+          "value": 7.3
         },
         {
           "label": "11:00",
-          "value": 6.9
+          "value": 7.4
         },
         {
           "label": "13:00",
-          "value": 10.4
+          "value": 14.1
         },
         {
           "label": "15:00",
-          "value": 65.2
+          "value": 69.9
         }
       ],
       "top_posts": [
@@ -1362,16 +1269,107 @@
           "published_at": "12-01 12:20"
         },
         {
-          "title": "《貴金屬》美元指數上漲 COMEX黃金下跌0.3%",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGdEYTNBelJzRTY5aVpoLWhlTUlYMU13U2I5dnd1aGxnenNkb1dRakQ3U1BYUEpka3pndmJIQnFLOFd3UUJaWkQ4OHFmVTlHc19PQTVwZm9TQVVBeU5qTFB2X1d0XzFObVlKNnhKVVRvNVNQaXBoZnB3Z0hFM3dNUmNrc21JQVY3ZGZIeXExNzZlQQ?oc=5",
-          "source": "MoneyDJ",
+          "title": "黃金跌3個月恐還沒完！分析師曝最新目標價",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQWlJzTUo2NU15SkVNZXZpUTQxUmMzYWFiZWNXQnZRVTU3SkNYem1HbDlxR3pjcVRpWnZORElRY2hKLXhSdEJVYlA3c1ktZzhNNnljR20xXzc3eXZJWGtQWU1pYnlaY2JxWUxyVEJaYm9UMk9vc0d4Njg2RFEwOEhOSHpMM3dicEJsaDdSN3RQRXBKMi13TnppaUZ6XzVHdzZQcEZ1VzNOSFV2dU9HalFlUU1WN0FiNEVCdVhyZmg0RUpKd0RyaEdBU2QybksyOVkzbnNLWThIUlNoSlJMU2ROMk13RzRCbWJ6WGpPVkxRem5VZGtxTmhJMzN4QldOZHQ2SktqckZHbjA0ZGJrcGZnZmdrTUZyLVJmVVZXb24wTlNMMU0tbXBwbDgtSkhKZw?oc=5",
+          "source": "Yahoo新聞",
           "platform": "新闻/社媒热议",
-          "published_at": "12-01 06:15"
+          "published_at": "12-01 12:41"
         }
       ],
       "threads_url": "https://www.threads.net/search?q=%E9%BB%83%E9%87%91",
       "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BB%83%E9%87%91",
       "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%BB%83%E9%87%91"
+    },
+    {
+      "rank": 15,
+      "keyword": "3037",
+      "volume": 2000,
+      "growth_pct": 100,
+      "composite_score": 69.9,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [
+        "欣 興"
+      ],
+      "started_at": "2026-12-01T14:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "17:00",
+          "value": 8.4
+        },
+        {
+          "label": "19:00",
+          "value": 9.7
+        },
+        {
+          "label": "21:00",
+          "value": 9.1
+        },
+        {
+          "label": "23:00",
+          "value": 7.5
+        },
+        {
+          "label": "01:00",
+          "value": 7.2
+        },
+        {
+          "label": "03:00",
+          "value": 8.7
+        },
+        {
+          "label": "05:00",
+          "value": 9.7
+        },
+        {
+          "label": "07:00",
+          "value": 8.8
+        },
+        {
+          "label": "09:00",
+          "value": 7.3
+        },
+        {
+          "label": "11:00",
+          "value": 7.4
+        },
+        {
+          "label": "13:00",
+          "value": 11.2
+        },
+        {
+          "label": "15:00",
+          "value": 69.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "欣興(3037) 個股概覽 | 個股 - 股市",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSEhBeXd5cXJnSU9YOFc4OEl4a0VRTGNyYTBtVllQVUFleGhPRGdsOHdMNUFNNzV5dmVhRm82M3VqSnFpWHZkblBCTjA5aDJmU05j?oc=5",
+          "source": "CMoney",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 11:00"
+        },
+        {
+          "title": "【09:19 即時新聞】欣興(3037)攻上漲停，AI載板題材成盤中焦點",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXI3WGRkSzZTWXhVUW14a1gzbW9UbDFQMG9KT2M5dmdBYmdjY2pCa2xMXzRNWUt4VG9OT2hYeFY1aUZyRW5xUG1UdHlYZkxVQ3lBRTJqTERWSElMQXR1dTdndkxFT0FjNTJjYUZ1ZHFyVm9QMmFLSHFXU21BSllLUnpUbmlSZWpHX1N4Z1l3?oc=5",
+          "source": "CMoney投資網誌",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 09:19"
+        },
+        {
+          "title": "盤中速報 - 欣興(3037)股價拉至漲停，漲停價781.0元，成交13,525張",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nRG9GM1hpUTZvdy1tajRMX1NBWUZnRXFMQW1sVUJ2MEpidWdYOEZLcUVQUXhkd2MyMWZDTDV5Z1N6UUxKcWxYVC1aMEs0WHpXZUtUMVBGelpSMHNZV2R0WVpJdGU?oc=5",
+          "source": "TradingView",
+          "platform": "新闻/社媒热议",
+          "published_at": "12-01 10:24"
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=3037",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=3037",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=3037"
     }
   ],
   "representative_posts": {
@@ -1547,6 +1545,13 @@
         "last_seen": "12-01 11:00"
       }
     ],
+    "collector_posts": [],
+    "collector_statuses": {
+      "threads_private_api": "已预留接口（配置 molkex/threads-private-api 启用）",
+      "threads_scraper": "已预留接口（配置 omkarcloud/threads-scraper 启用）",
+      "instaloader": "未安装 instaloader（pip install instaloader 即可启用）",
+      "brightdata": "未配置 BRIGHTDATA_API_KEY（按需启用）"
+    },
     "trends_featured": [
       {
         "rank": 1,
@@ -1555,30 +1560,30 @@
         "category_color": "#C77DFF",
         "volume": 10000,
         "growth_pct": 1000,
-        "composite_score": 97.4,
+        "composite_score": 99.9,
         "threads_url": "https://www.threads.net/search?q=%E6%A5%8A%E8%AC%B9%E8%8F%AF",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%A5%8A%E8%AC%B9%E8%8F%AF",
         "posts": [
           {
-            "title": "楊謹華傳懷孕喜訊！密友證實「升格當媽」 赴美待產細節曝光",
-            "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPY3prYU5lbzNldVNKbmppdXZiMVUwVC1lZjVzclROaThpcVpreDdzbWwzX0hBWmZPaDJRaFp2VldiZ1lUSGM4Y1d6dmRLU0VLZHBiYUJMYkRfUl9hdTFTb0l0V3FwMFJlUXZDYVBBUnd6M1V5b09iMXhJX1diNnFadGVoOE9rcFFfZlFRLTZUZXFWZUJQMWpjaTg2OE5hZmJobkd5eUtXQUxtaDAxbl9IOENJclRJRThpaVptOEMtaExUMHFxd0l2N0ZHc2hQOTY5VDJJUW43M0htTEZfM0JIWndnUlFLbXNBQnBaUGw3Xzgwc2xGNXd3WFpqZEtBWF8tS2J3SUIzdkZPSE13Mm9EOWRHR3lMWnNIMzFBdzVtRmVDbU1QVUo5SUJRZzFCbUxfWUIybDRrQ2VNS2hOR0ctc3FkSXFnbWZkT0JwUFB4UFo0NDF0dUVucEVITWVLZUxpTWI2bWpOUGdPUGlMd1ZCd1pIeWtValU?oc=5",
-            "source": "Yahoo新聞",
+            "title": "48歲楊謹華「小腹凸出」爆懷孕當媽　經紀人鬆口：享受幸福時光",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pNkVyUHVpNTdhQTQ5OEpvNkdERERFcndhY0lhNVlseVE1dTRRQ0h0SnJRUUFTejZrTmFXZGdYVWhUb0tnQ0NCc0930gFfQVVfeXFMT1V4b2FSbzNVYWdsVmtsREFLUnRFcjBLYk1PYWlYY0NGR0k5M0NNeVlCeEROdUhqSUphX21LWUVOVjlVd19hUXQ4U2lGTk85QWhWaDRUWkhtYk92cko2cHM?oc=5",
+            "source": "娛樂星聞",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 11:06"
+            "published_at": "12-01 10:13"
           },
           {
-            "title": "48歲楊謹華爆懷孕！赴美過感恩節「凸肚藏不住」 經紀人回應藏玄機",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MekEyb1FNUWJBRk9GaEJuS0o1WVh0c2lVTXVQQW51a180NXJFOWNTcU5Nc01Fc0FEUGNka2FrbmIwcUpLaWtqUFo2RGdsRl9Qd0J5LVluMA?oc=5",
-            "source": "四季線上4gTV",
+            "title": "楊謹華孕肚藏不住！夫妻相愛逾10年 「同年同醫院、同一人接生」命定緣分超浪漫| 影視",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCNTQ4WjNqZ1d6c3YzYnRNZDBUenZIZUJYRmxDQmxYamtzLXMtcTEwZkYyX3d1a2tNX1Y2eEY4WEdQdHRMa1dLM2Z6SVZZRVpDRjB1c0JGUUVpSm5xa1E?oc=5",
+            "source": "太報 TaiSounds",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 11:58"
+            "published_at": "12-01 14:17"
           },
           {
-            "title": "49歲楊謹華遭傳懷孕！赴美國過節「小腹明顯凸起」 經紀人回應了",
-            "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQR2t0dVZNQUNsaExTVkotYktUWlhpbk9iOVZwYmp0WDVibHNUTW9OSmNCV01iRHdyVWNSeG5FV0V6dUdRUTFWdS0zRFcwczJmdnZfU2szSWR0OTN6QXpMTXpZTGdaZjJubEJReHZsSlZEYWZaYV9Wa2M4R2o4b0xuQy03TlZvVzFLalFsU1I0Mi01djNQRklWaFlXQm9JUnpLWll5UzB6NG84RzItdlhFTl9wbkZKNlJGYXprSmFKOVhpdmRGNDQ0NEE0Z0lpNVhncUlhOFowS1RLZE5MRFd2TGFyTEdlLS1TY25WOXR4cmtOZGdSSVd2MmRVN2dRT3pUdGZlRjgtemFtamdodDNPY0ZORWk0RjlyeWZzVS1oUkpiQzFDNlpyM0VuQVE4dWU0UlNuR2diNWpTOU9YNUVONVpPeG1haWI3SjhjNXhPYzZVazM3ajk3b1BhYTgxbWtPbF8xZ2NtWWJrRFBZTzh0ajJDWGQyTHNsR1g3WmJuVnE2YmlSVWc?oc=5",
-            "source": "Yahoo新聞",
+            "title": "【快訊／楊謹華49歲懷孕成功在美待產！經紀人回應了】 恭喜恭喜！ （#01J）",
+            "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOalhWMENfNTltX0U2QlJEUkkwX0pIZWs1T0RrVnhscVotem9pZ1dFUWIxNHZONHp1bmlSbnV5czNhY19xa0xNVXVyNFZRaFhQcVp4eEVjYXV3ZElkbHROQU0tN3BZNkpWNWNnM08yWE50bDZsLTdpZU1jVk9jWkozTTVwdVRBUzJXY1F5ZVplUkJ4aGdNSlhPZG5sMFl1ZmZINmx1TzRneGdWUWpGVDFhM01JNFBRNkhhblVNUUVPcFJZS2JrTERFQlRJNEtlbm04Sm54SUkwbDJCTTRlSDJqVkxYX2JtRERQSEpWUHRRLWdBRDVNUlJOV0FmaEFJYm1kanRyenFSRWl2SVJ6STRTS3BXTnpnTTNUQ0FtSXhzWDdJNV9CcmZUa25WTHRGSWxsaWVoOVBUUEhMdXdJQWF5TktEdG5yR3NXc1JxM1FicDBQUHdGaHpMSTV5OUptd0RSalZMS0doZmVrSEhkc24wQkE4WXhBNEtLTkxPc05oc2ZoLVNLV09uVkx2Mm1Ma0ZKaUE?oc=5",
+            "source": "Facebook",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 12:52"
+            "published_at": "12-01 15:16"
           }
         ]
       },
@@ -1589,7 +1594,7 @@
         "category_color": "#C77DFF",
         "volume": 5000,
         "growth_pct": 1000,
-        "composite_score": 93.5,
+        "composite_score": 96.0,
         "threads_url": "https://www.threads.net/search?q=%E7%99%BD%E5%86%B0%E5%86%B0",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%99%BD%E5%86%B0%E5%86%B0",
         "posts": [
@@ -1623,7 +1628,7 @@
         "category_color": "#FFB454",
         "volume": 5000,
         "growth_pct": 1000,
-        "composite_score": 92.2,
+        "composite_score": 93.4,
         "threads_url": "https://www.threads.net/search?q=%E6%98%8E%E6%99%9F",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%98%8E%E6%99%9F",
         "posts": [
@@ -1657,7 +1662,7 @@
         "category_color": "#FF6B6B",
         "volume": 5000,
         "growth_pct": 1000,
-        "composite_score": 89.6,
+        "composite_score": 92.1,
         "threads_url": "https://www.threads.net/search?q=%E4%BA%A4%E5%A4%A7",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%BA%A4%E5%A4%A7",
         "posts": [
@@ -1686,49 +1691,22 @@
       },
       {
         "rank": 5,
-        "keyword": "火箭 對 湖人",
-        "category_name": "运动休闲",
-        "category_color": "#3DDC97",
-        "volume": 5000,
-        "growth_pct": 1000,
-        "composite_score": 88.3,
-        "threads_url": "https://www.threads.net/search?q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
-        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%81%AB%E7%AE%AD%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
-        "posts": [
-          {
-            "title": "NBA》湖人背靠背強碰火箭！新賽季首度交手陣容大洗牌 籃板與外線火力成勝負關鍵",
-            "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQV3NhYmhZcHhUVXlab3JhZk1uNjBTWXNUSWFNTEtBTVpoWklNcmdGYmFaMENrUWFSVVU1T0k0VU8xNUdpLXBHcWl6VENHZHNZYzVTUnduanZBWkgwOUpfVUE3clE3RTNEUk5FTURobHdxcEZ3VkRUcmJfZ05KZ0dPa0E0RWljejBUS25UemJkUWJkY3BVQ1Nqc25NZmVaYVl0aDlELVg1eDkwTmUzSWRLSXN5eDFneGtyNGJzem9zSzV1WFRXWTVuajhkVG01ZlN5b2FfOS1GbXMzaktPblBoeGZ5WmFaakxrRDZLRER1OENQX2FhSmI4Q0FDejFMMFJNQTJfZU1DS3RreHRtTmlzekhZUlpmRUoyQk9vWF92ZlpNRENmVUtGOERMdVlpOU1rU0d2NXdqMUxYRzdxMDgxSFludWpTRkxCaGd6UTdianBwMGFhVkFPM3hac1c1dGhhWFU3TnVJQTRlNW1ZSl9oMkFQeUptb1FlYkVmTU1RQlEybTRkYm1QNW1oV1V0Z0NEc2dfUnlLTFZLNjZHMWthZ2JQaGNsZmc4TUdadGNzSGVHeTFldkhBdm1qelMzSE52bXp2aU1QMVZpUmlrZFVGYTBCblpYN2kwX2lraHo0akVNb2U2enRXSmFUUDZQWmMw?oc=5",
-            "source": "Yahoo運動",
-            "platform": "新闻/社媒热议",
-            "published_at": "11-30 17:51"
-          },
-          {
-            "title": "火箭對湖人｜辛根轟27分領軍退湖人 火箭豪取四連勝升上西岸次席",
-            "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNdTgyMGJiQUdiNEpxSEo2c3pCMXhKLXMzR2p2SklkcFIyRHpBbzhPS2pYRG0zeFp4Tjh5TUJFTkc2UG1nVWNuVzFmM1o4WG1iSk1lcXZhV0ZFY2YzUm9tZE94QV9QWFNOalhLU3pqZGhIeDVyU3ljT09BVmI0bGJseDBmdFQ2YWY4TDE4bXlUR0piSEU1VkJXWjllY243ZWx2b3hPZGpERXhfZUxYNGJHMzhhM0F1RlBwbkFxYW1MM2RIU2hqX19qUWlBWXJKa0lUZjEwajVtSW9WZXYwN3RsNkp1NWgyOW5fVUtuLXV4VnFQTkVHNGEwb3RTYV9nRE8ydUJlQThwQ0ZfWnpZaHhWZWtKVUhkV2w3eDBPaVZ5aHBVMVhJNFdwZHljUEc3V2pLU3ZYdkNuVk1Da3owMWV0b0lUUFFaUWtJTXhFNDh6MDBDUVlSSVVHY1pOdFRTeEhwWWNCYmlXemZoYWloNjdSLXJ5RENvZUdqSURXQm82OFNNQjJVZGFYUWNzLS1mT09QTWlsQ1hvdENzQlBoeEF5Q2lEUGx3WEo4?oc=5",
-            "source": "星島頭條",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 12:33"
-          },
-          {
-            "title": "火箭對湖人 110:105 申京27分8助攻、阿門湯普森22分 火箭豐收4連勝",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yc3BxTjNvalJheFlqYnFmTVBaWk9WVTllMVNqeXp6VjJJZnIxNVRpcm0zdkFBdWwxUWRZWGc2azBuR21SaFJ6eEJLcDFvejQ?oc=5",
-            "source": "天天上新聞",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 12:15"
-          }
-        ]
-      },
-      {
-        "rank": 6,
-        "keyword": "基隆市議員",
+        "keyword": "基隆議員",
         "category_name": "社会时事",
         "category_color": "#FF6B6B",
         "volume": 2000,
         "growth_pct": 1000,
-        "composite_score": 87.2,
-        "threads_url": "https://www.threads.net/search?q=%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1",
-        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1",
+        "composite_score": 90.8,
+        "threads_url": "https://www.threads.net/search?q=%E5%9F%BA%E9%9A%86%E8%AD%B0%E5%93%A1",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%9F%BA%E9%9A%86%E8%AD%B0%E5%93%A1",
         "posts": [
+          {
+            "title": "基隆議員參選人落敗「陳屍住處」 臉書最後貼文曝光",
+            "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOYmgwU1paQjhCQ3g1ZUpLWDYzdEVlUEE0SWpjblZSQTBTaHY4eVNKOWJRLVkyNnBrZnJiNkZKNG5qS0JGQTh4eTZqOW1rRk1MRFU4bGJHSi03ZW5aaFVQaUMtNVNjNzR2SlNhTEN5bnJTdTZCNkEya3VKSEhRb0VGSzhvYW5ZQ1ZpdGp4UDA2Q3hfNExBTG1ZRWg4cnRQNVJHc2NMYUtfaWJveUI1eG43aVRIWVpaNjBZd1NGRGZUUFVQUXI5Z1pQRDd5U2hpNlQwN3Uzd0VzSDdVamNNZl9yc0tuY0xVN2lGTUtzQUpzR1ZBd2VIRmMwSGRzUDg2Y2hOcHpPNTRuVjNyX1h1MVBQZzZQdHd0V2ltUGZNeUJwb0Vtak1jTi1zb3ZETHYwNncwRjJGZnBwczdKbUUxd2lQZWFoQTdoTXFRbWxJVjBzMUxzUQ?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 14:33"
+          },
           {
             "title": "選後傳悲劇 基隆林姓市議員候選人落選 今被發現和10歲女兒陳屍家中",
             "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GT3VhRWRQalcwYVpGSFR0RmplQmw5STJnMlI3ZURMTVBZcFpxR2lqVUFDTk9udy03ZFN3a2IyNHhUQmtzTDRZOUVxSUpsc1Y30gFWQVVfeXFMUFg5cW9keUktd1pQeHEyYUpvOXBUQnFVQURROG5ORjhrcW9kRUJLcDZsOVBHSFhhcEc0ZzdmUk9VTUcyeDBwMklPaThLZW1qWkpzWEkxN3c?oc=5",
@@ -1737,29 +1715,22 @@
             "published_at": "12-01 12:52"
           },
           {
-            "title": "最新！基隆市議員32席當選名單出爐！國民黨13席、民進黨11席、民眾黨2席",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53Z18xMEpYeEhkck1SQzBDS0NEXzEzTGE1Nk13dVlSdTNWb3hQcXRLRUJGSVVFeFB2S3pURlptbHFEaXZleUhDeWYtenpRdFpYa1JmenZMMVhsanc?oc=5",
-            "source": "Newtalk新聞",
+            "title": "基隆市議員落選人失聯3天今與10歲女兒陳屍租屋處- 社會",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mVWg4UGc1OVlJTWFFRkdCS0hoVHNRNzVWNEo0cjdIVzlock1NQTZQa1cySVNPOGpXX1hjQjZMVVVaV1l0ZDhxR1VJay0tVnczMjhXNzJpeUlzQVYteTY5UTZqTTN3Ri10?oc=5",
+            "source": "自由時報",
             "platform": "新闻/社媒热议",
-            "published_at": "11-28 22:13"
-          },
-          {
-            "title": "基隆市議員候選人與10歲女兒雙亡　臉書最後發文曝光",
-            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TWDQ2R1o2MldGbXNGZlEzNGJsZU9ySnhxTDlHLWJ1clFBZEFRYkExUlNUSXNIRnlqVlRQQ1ZEbTZSSmE0a1lRb9IBTEFVX3lxTE9wWW42R2dra01ac1pfUE53MUxMZVBfWnFCZS04SGN6a0pfQXJCcU5OdzJXTXpySVdrRXhTOVg2UDNXTTJUR2NxVG1HTUk?oc=5",
-            "source": "三立新聞",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 13:21"
+            "published_at": "12-01 13:03"
           }
         ]
       },
       {
-        "rank": 7,
+        "rank": 6,
         "keyword": "00929 配 息",
         "category_name": "理财职场",
         "category_color": "#FFB454",
-        "volume": 20000,
+        "volume": 5000,
         "growth_pct": 1000,
-        "composite_score": 87.1,
+        "composite_score": 86.9,
         "threads_url": "https://www.threads.net/search?q=00929%20%E9%85%8D%20%E6%81%AF",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=00929%20%E9%85%8D%20%E6%81%AF",
         "posts": [
@@ -1787,13 +1758,13 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 7,
         "keyword": "彭婉如",
         "category_name": "社会时事",
         "category_color": "#FF6B6B",
         "volume": 2000,
-        "growth_pct": 800,
-        "composite_score": 82.3,
+        "growth_pct": 900,
+        "composite_score": 86.5,
         "threads_url": "https://www.threads.net/search?q=%E5%BD%AD%E5%A9%89%E5%A6%82",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BD%AD%E5%A9%89%E5%A6%82",
         "posts": [
@@ -1821,13 +1792,13 @@
         ]
       },
       {
-        "rank": 9,
+        "rank": 8,
         "keyword": "骨灰",
         "category_name": "社会时事",
         "category_color": "#FF6B6B",
         "volume": 2000,
         "growth_pct": 1000,
-        "composite_score": 82.1,
+        "composite_score": 85.7,
         "threads_url": "https://www.threads.net/search?q=%E9%AA%A8%E7%81%B0",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AA%A8%E7%81%B0",
         "posts": [
@@ -1855,16 +1826,23 @@
         ]
       },
       {
-        "rank": 10,
+        "rank": 9,
         "keyword": "勞動部勞動基金運用局",
         "category_name": "理财职场",
         "category_color": "#FFB454",
         "volume": 2000,
         "growth_pct": 1000,
-        "composite_score": 76.9,
+        "composite_score": 80.5,
         "threads_url": "https://www.threads.net/search?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8B%9E%E5%8B%95%E9%83%A8%E5%8B%9E%E5%8B%95%E5%9F%BA%E9%87%91%E9%81%8B%E7%94%A8%E5%B1%80",
         "posts": [
+          {
+            "title": "退休金帳面少了1.2萬元！千萬勞工注意，這筆錢真的不見了嗎？",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9UT0xQU05rbktwTWU5UXprTGtZU0hsQkVUWEdnUEkyNGw5WWVSY1JxUS1KV20ySW5TSDNwd0VCSzdpcVhVQTdkSndFYldFbEE?oc=5",
+            "source": "TVBS 健康2.0",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 15:04"
+          },
           {
             "title": "勞動基金10月大虧2297億元！勞工平均分紅一個月縮水1.2萬元",
             "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPLUxJc2pkVFVMZnJ0bTB1NC1JYjE1c3N6Qm5RdFZOR3BGWU5wRGdLS3ZTdU1xaC1leWlhV2N0UGVsdWZuZFJPVW1IQk1HaU1aYkk3ZUIwMXN2RGtRZVhEd0FCQTZ1QU9GbEtvNVdMZlFhWG0yaWNtQlo2TnNsT1FUTXdpNTdQcVBSOVh3cjl2bGgyVkxlRk5QTC0xRWFKU05yVXNoZ3YycTBNYWFVSmlzSHZMdDIyZk4yTEFLOTdTZ1YyNjZQbHhYcm9rYmFkc0U1Y3JWUnpyaEg2LVVrYXBRQUdLNHl4RkRRaTRtOG9haHpQVEJRSFZjRlFSUmJpRUZaeGpNOHRyenZWTzhSdjZ6RncydmdIaEZ4eS16TFgxNEZ0WVhYSmtpeGlQZ2Z5dktHUVJjS1VxRFpoQTJaTVYxR3ZuV1Y3enZ1Rm5CTWdxYTRnZW1vYzFsVzdOSllxZ2MwQVVEZjRXSWVYUm8xdVhBNkZFakxsam5jMkE?oc=5",
@@ -1873,97 +1851,56 @@
             "published_at": "12-01 10:14"
           },
           {
-            "title": "〈勞動基金大虧〉股災拖累10月回吐2297億 前10月仍大賺2.21兆 勞退分紅縮水1.2萬",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKdk5NcEdTNFZHSnhINjZXWjA1dHlFaGN4UXZWSS1HenFWcUJtLTVRODNVRWFZWEdsaHBTay0wN1ZHTkR2ZERLVTJCTmRPc2M?oc=5",
-            "source": "鉅亨網",
+            "title": "10月股災波及！新制勞退明起請領恐縮水專家籲快辦- 生活",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWXR5bTF1V2tFMWtadnF6T0xZcTk1ZWhVYURXbW5SZFFFVFZ2WFdZWnltY0M0YktIdzdRbElpNTJCdWhDdlNnRG1WTVFsWkZJcmdnbmMxU0c4ZnlnQjBR?oc=5",
+            "source": "工商時報",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 11:01"
+            "published_at": "11-30 17:54"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "玉山人壽",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 76.7,
+        "threads_url": "https://www.threads.net/search?q=%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%8E%89%E5%B1%B1%E4%BA%BA%E5%A3%BD",
+        "posts": [
+          {
+            "title": "33年老牌人壽走入歷史！今改名 保戶權益曝",
+            "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNRExGUkF5cGczQnRNVkFUeTU1LUs3NjhpcnV5VE12SzJaM3J1LXFRTlpMLURyNk5oVmQtcDlUdzJhY0N1RmhlMGsyb3MyR2VJejhKR05aMGZuenBzQzBJbnV3SjN2R3dxRElPYlJOOFlYSzdEUnRkVXRWOGxaNWdtcEdoZk9pS2dPV1RyZ3E3UEdTVVpIZ0dMcnZjenJwLWFkT2dRTDhmU19TZGFneExJMzUtNnZKMmt2RUNBdER6Vm9pcjJNYlo1b0VjX0pDWkxOcUlkbXR3Y1dYWGV2UVNlZjJUYWoycjNHMnRyY0hDUVpqdmVFQkNUNzc0U1ZkQzlCNnhXalVBa3BCYTk0UDZ4UmtRalJvclJoR0xiTmFoZEVvQXAx?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 12:13"
           },
           {
-            "title": "勞動基金10月獲利回吐2,297億！勞退分紅縮水1.2萬 11月恐再承壓| 財經",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBudDVNZ1F4SmFMd3JNQ0tlVXVuUDZpX3pqWXVtNkJXY053anprSUlWUFZtRW9nQnZGU3g4c2NCeTVGNmxLQVMydmJwa1Q5R0MyemFOWlFibHZqUQ?oc=5",
-            "source": "Newtalk新聞",
+            "title": "這家老牌人壽確定走入歷史 今改名",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OWS05UHlLb29kOHRyNDdLd0hFNXdxbjM1UHVzTHBEN2lJcWo2T2ZNa2oyR1ZnemxRWUJUMkRIbTJpSlR1MzNwTkZaZzdtaFBhVWZHTmlxZ0FIWTRmNnc?oc=5",
+            "source": "鏡週刊Mirror Media",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 10:47"
+            "published_at": "12-01 12:00"
+          },
+          {
+            "title": "33年老牌人壽走入歷史！今改名　保戶權益曝",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iaUlsMUlWTkRBdVhMNWtrdXFpUERPa0U1WXoxQ0tISV91WW9aeWVoMC0teXRoMDRVZU92bkJ5alN3aklyQnRYUzVtNUzSAUxBVV95cUxOYmlJbDFJVk5EQXVYTDVra3VxaVBET2tFNVl6MUNLSElfdVlvWnllaDAtLXl0aDA0VWVPdm5CeWpTd2pJckJ0WFM1bTVM?oc=5",
+            "source": "三立新聞",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 12:00"
           }
         ]
       },
       {
         "rank": 11,
-        "keyword": "李冠儀",
-        "category_name": "社会时事",
-        "category_color": "#FF6B6B",
-        "volume": 1000,
-        "growth_pct": 1000,
-        "composite_score": 72.7,
-        "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E5%86%A0%E5%84%80",
-        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E5%86%A0%E5%84%80",
-        "posts": [
-          {
-            "title": "李冠儀控訴《夢想街57號》製作人性騷擾！發律師聲明：忍無可忍",
-            "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQOXVhbUFlN2Z5aUpieVlpQ2RxbnZKdG1NVVRCaEREMURWSHBWN1N4bzE1djVyWThTQzZfQm9KMDlKQWxNcmt0aTBhYVZGU1hCWFJxOGNjYUk3NXJFRF9TWUVqOVNpbVlBb2NqOWdDTVVtdVgxUGhzVDM5bDNNczV6Z050V25Fcm04SWwyd21WN0FfLVI0c29KZGVOeFNkcmVQOVk2YjNhRGNKa3VTT0NDaTJlYmM1dWJYWk1LX0V5NlRNM0ViV002TzVsaWUtcm5zMkZDaFlkckdWR3otWTUxcnpZWC1LQURMRkNPRGd5ZmdvV0FvZlBZbjZiRmV6ZGZRcnFkZ3ZRbnJJTWVlbjk3UVFwVFRNUnRLZVZFVU8wOERJa3VQbk5nUHV2YmxqeVNhUWNLZDRGNWFFTmhRNWZlUG9rNERaVDdNMFpaSEk0QjltTkdna3ZJRTl6MzNLSHhTSFktVUs1UmJrUjBhNFhqN2E4S2xMbGtwQ090YnlaZzhQZVFCLUhmc2dZdTlsUzhlN3I0MDZpbVZDREpzdUcwUkljQmlDUQ?oc=5",
-            "source": "Yahoo新聞",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 11:39"
-          },
-          {
-            "title": "李冠儀律師聲明性騷成立！斥製作人謝男伸鹹豬手 車迷發起抵制該節目",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QM3NFNUhMbldFYXBSRnpZUGU0TGR0MC15WUVmLW9BTXNrZUhnWTV0RjJ3UGdoUDhLNGk2ZUItdkZDTVNSZTBSMjdWS1JHZzBlNVFnVVozclVQeXdGNjM3S1cyeUVRTFUyOWtDeExRSQ?oc=5",
-            "source": "知新聞",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 13:48"
-          },
-          {
-            "title": "「車界女神」李冠儀遭性騷 挺身首發聲",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcVdlNmFHNDVmeDVHc3RXbUt6eXJGNWJhcVgwa2dkQ0FaTU1DUkEyeWs1WXFYeUltdnI0TTFHMmd4b1psRG1iVEJ5aTdoQjNfN3lTZ3JTWDRHNnBj0gFiQVVfeXFMTTNDTXlBY0pMbTM5TU12dlFjRVhkeWZCZ1JQbGw3V1c0ZnpwQWRZSDgzYUFPTUNuUnhHMHlraTUzRWYxQWFRU0dkc0FyUXRRWDBYOHBlS1FfVjRFbXBvZi1rWmc?oc=5",
-            "source": "自由娛樂",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 12:01"
-          }
-        ]
-      },
-      {
-        "rank": 12,
-        "keyword": "3037",
-        "category_name": "理财职场",
-        "category_color": "#FFB454",
-        "volume": 1000,
-        "growth_pct": 300,
-        "composite_score": 72.4,
-        "threads_url": "https://www.threads.net/search?q=3037",
-        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=3037",
-        "posts": [
-          {
-            "title": "盤中速報 - 欣興(3037)股價拉至漲停，漲停價781.0元，成交13,525張",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vNlR3Z1hnZzZJYjFOeTYzM0JkRW80U3VIZzNRbUU1clFVUWdKYmpYRF9BSEdtWlFCeTVSU2ZIdzFIcjUxNHE4aTBHLWtrVXpPLVluOEpMN2VZMU9RUGhkS1lodlY?oc=5",
-            "source": "TradingView",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 09:19"
-          },
-          {
-            "title": "【09:19 即時新聞】欣興(3037)攻上漲停，AI載板題材成盤中焦點",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXI3WGRkSzZTWXhVUW14a1gzbW9UbDFQMG9KT2M5dmdBYmdjY2pCa2xMXzRNWUt4VG9OT2hYeFY1aUZyRW5xUG1UdHlYZkxVQ3lBRTJqTERWSElMQXR1dTdndkxFT0FjNTJjYUZ1ZHFyVm9QMmFLSHFXU21BSllLUnpUbmlSZWpHX1N4Z1l3?oc=5",
-            "source": "CMoney投資網誌",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 09:19"
-          },
-          {
-            "title": "3037 欣興- 跌停板三熊變漲停板三雄- 股市爆料同學會",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80U0VMZmNRYURmVV9naThTZDI2X0Z3OVI5azdndWNSMklQZTRCUHZYT0p6eC1xZjRoLWJvS0NfR09JMmFadW1sVm1kNG9HeUZZdUd0ZHJJZFY?oc=5",
-            "source": "CMoney",
-            "platform": "新闻/社媒热议",
-            "published_at": "12-01 10:43"
-          }
-        ]
-      },
-      {
-        "rank": 13,
         "keyword": "龜記",
         "category_name": "美食生活",
         "category_color": "#FF85A1",
         "volume": 2000,
         "growth_pct": 200,
-        "composite_score": 71.7,
+        "composite_score": 76.3,
         "threads_url": "https://www.threads.net/search?q=%E9%BE%9C%E8%A8%98",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BE%9C%E8%A8%98",
         "posts": [
@@ -1991,47 +1928,81 @@
         ]
       },
       {
-        "rank": 14,
-        "keyword": "田曉雯",
-        "category_name": "运动休闲",
-        "category_color": "#3DDC97",
+        "rank": 12,
+        "keyword": "李冠儀",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
         "volume": 1000,
         "growth_pct": 1000,
-        "composite_score": 71.4,
-        "threads_url": "https://www.threads.net/search?q=%E7%94%B0%E6%9B%89%E9%9B%AF",
-        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%94%B0%E6%9B%89%E9%9B%AF",
+        "composite_score": 76.2,
+        "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E5%86%A0%E5%84%80",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E5%86%A0%E5%84%80",
         "posts": [
           {
-            "title": "桌球》田曉雯驚傳亞帕運藥檢未過 女雙金牌、女單銀牌遭取消",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91bFIwTU42S1Q2emJwMHMxM0tIZkR5OGZqSDlpYUJ3bThSWVBzOG1Yb191enVlRENBZE5uY0RVWG9LUHMtUW9QUEFENW8xVzFPWk1RSTFyWXRvUUxpS2pkMNIBZkFVX3lxTFBCcVhFMXF0WW8zT2hKZE51X0l0d05FbnV4eGRtM0lSb2s3VTl3ZlZsaE1xMmR2ZFpSNEpqN0luai1acms4bUV0VzU3VDlpaE83M0Fia3pyMElQbllaTEhQVWhUdTVNQQ?oc=5",
-            "source": "自由體育",
+            "title": "離開節目仍躲不掉！李冠儀控製作人屢次伸狼爪　公司認定「性騷事件成立」",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4QWR0T0NrRXFDWjB5Z1U4bW5PVjAyRktZdjhTMnhCSjlaWkZtRDVfUDFkTHBIdFV1U0VWdWRiYWdwY1NXLWVmODExUUVMaGowLTZvMlFQT3VxQdIBX0FVX3lxTE8zNTVHVENfRFZlRi1HRTFUcWx3WWQ2WERMZ0pxRWFGUUlDbVVTYUFzOGpFSExzOTlqQ3JWcGFzRFl0ZjF2XzJxRzZzRXFDU1hnTFJpdzhfQXV3QlV5T3BF?oc=5",
+            "source": "噓！星聞",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 11:09"
+            "published_at": "12-01 10:52"
           },
           {
-            "title": "亞帕運國手田曉雯藥檢未過「1金1銀遭取消」　運動部3點聲明回應 | 政治 | CTWANT",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GWTMwMXNoSjhIbUdBN3pqQU9hbFJZZWo4c2ZRZloxOG9IZDRpSW9YRjFqZTdLbXU0SE1xZVFUN3NST2Y1YjNkdUtiWE1uVW_SAVRBVV95cUxOeFlTRURXVmp6UE1LcHk0MEVDbnZ5VW91Y0pzUGp3MEc3NXA4SUF5VmZoTGwyNEstZzRZZmtXS2lBM1VpVE5JTTdHRjZLY1hjbC1FR00?oc=5",
-            "source": "CTWANT",
+            "title": "李冠儀律師聲明性騷成立！斥製作人謝男伸鹹豬手 車迷發起抵制該節目",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QM3NFNUhMbldFYXBSRnpZUGU0TGR0MC15WUVmLW9BTXNrZUhnWTV0RjJ3UGdoUDhLNGk2ZUItdkZDTVNSZTBSMjdWS1JHZzBlNVFnVVozclVQeXdGNjM3S1cyeUVRTFUyOWtDeExRSQ?oc=5",
+            "source": "知新聞",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 13:50"
+            "published_at": "12-01 13:48"
           },
           {
-            "title": "亞帕運／田曉雯藥檢未過 雙打金牌、單打銀牌全遭取消",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsRXpWTUlBcTEzWUJieE1nSmp0dmRYb3dONlROdzVTMGJQQ0N4ZGxHYlJsQXQ0WG1WWEdfM1dwQ2tTSXFlLVV2RVEwSUEyem5P0gFWQVVfeXFMTmZJbUFIU1k0ODBGcDhqMFNrWlF0cXZ3b2I4NkN2amdDU0haUWIzbzZGTGdBRldrLVJBOHlveUlnSmFJN1NMZHNPU2d1WkdaOTZKZ2xGUmc?oc=5",
-            "source": "UDN",
+            "title": "「車界女神」李冠儀不忍了！控製作人伸狼爪7年揭調查結果",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvM3ZnSjNxdV9hcGNyX3dudFFyUVR3TFRTX0FQR1lfeTh5bnQyeTNtMnBSd3IxZFlTZ0UzbjFpUDZJZlg3YmtwVWRwXzlrNTZNQU1FaEVNU1dneFM3cEc5Rg?oc=5",
+            "source": "民視新聞網",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 14:08"
+            "published_at": "12-01 13:27"
           }
         ]
       },
       {
-        "rank": 15,
+        "rank": 13,
+        "keyword": "消费券",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 1000,
+        "growth_pct": 1000,
+        "composite_score": 72.3,
+        "threads_url": "https://www.threads.net/search?q=%E6%B6%88%E8%B4%B9%E5%88%B8",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B6%88%E8%B4%B9%E5%88%B8",
+        "posts": [
+          {
+            "title": "政府發紅包快點領！11/30前「每人現領500元消費券」，領取資格方式、 條件一次看",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xQTRrRnpIcjlYT1RMdWJGLUJSNGRiUlIxM080QWJGVllYMmtleXdHdzlUQ0xEUGN2V09SZzZRS1J6bUFrT0lSaEdEMFA4NkxI?oc=5",
+            "source": "Storm.mg",
+            "platform": "新闻/社媒热议",
+            "published_at": "11-13 16:00"
+          },
+          {
+            "title": "消費券紅包來了！政府發錢11/30前「每人1000元」　領取資格速看",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJLXYyMW9aZXpzdmZwcl9DTkQweWVmcXNkUW9wN2JWbGN4alkyTlRkMGpOMFFXenhGeF9NUHRmQXBuUjczWmVTSkVjaEbSAVJBVV95cUxNUWhUajdfOGZkMHhnMHpFQ0tISEt3UHdkeklyVGdBbFBYRDRsdFRCSHh3U19TX25Hc3ljY3FCSllTWmVqSlJYZEwydXFLbkp5SVRR?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻/社媒热议",
+            "published_at": "11-15 16:00"
+          },
+          {
+            "title": "2026消費券怎麼領？新竹500元、桃園機場600元，資格與期限一次看",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkZrTzloa0h6WVI0emd4ek9ZanlUeVdvekcteDZtZUlTV0x4RlQyRnk4WUFDaVh0eWFpOHBpWEM4RU92Rk53X0NBOE8xMnlfQ1pDOXZ3WnVnYnh6NEdMZXR5eGVuY2ZVN0NfSWM2QXJsRl83Wk55NnY3Z2ZXVVd2dThKczZ2UFR3cEE?oc=5",
+            "source": "ELLE",
+            "platform": "新闻/社媒热议",
+            "published_at": "11-09 16:00"
+          }
+        ]
+      },
+      {
+        "rank": 14,
         "keyword": "黃金",
         "category_name": "理财职场",
         "category_color": "#FFB454",
         "volume": 2000,
         "growth_pct": 200,
-        "composite_score": 65.2,
+        "composite_score": 69.9,
         "threads_url": "https://www.threads.net/search?q=%E9%BB%83%E9%87%91",
         "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BB%83%E9%87%91",
         "posts": [
@@ -2050,11 +2021,45 @@
             "published_at": "12-01 12:20"
           },
           {
-            "title": "《貴金屬》美元指數上漲 COMEX黃金下跌0.3%",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNGdEYTNBelJzRTY5aVpoLWhlTUlYMU13U2I5dnd1aGxnenNkb1dRakQ3U1BYUEpka3pndmJIQnFLOFd3UUJaWkQ4OHFmVTlHc19PQTVwZm9TQVVBeU5qTFB2X1d0XzFObVlKNnhKVVRvNVNQaXBoZnB3Z0hFM3dNUmNrc21JQVY3ZGZIeXExNzZlQQ?oc=5",
-            "source": "MoneyDJ",
+            "title": "黃金跌3個月恐還沒完！分析師曝最新目標價",
+            "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQWlJzTUo2NU15SkVNZXZpUTQxUmMzYWFiZWNXQnZRVTU3SkNYem1HbDlxR3pjcVRpWnZORElRY2hKLXhSdEJVYlA3c1ktZzhNNnljR20xXzc3eXZJWGtQWU1pYnlaY2JxWUxyVEJaYm9UMk9vc0d4Njg2RFEwOEhOSHpMM3dicEJsaDdSN3RQRXBKMi13TnppaUZ6XzVHdzZQcEZ1VzNOSFV2dU9HalFlUU1WN0FiNEVCdVhyZmg0RUpKd0RyaEdBU2QybksyOVkzbnNLWThIUlNoSlJMU2ROMk13RzRCbWJ6WGpPVkxRem5VZGtxTmhJMzN4QldOZHQ2SktqckZHbjA0ZGJrcGZnZmdrTUZyLVJmVVZXb24wTlNMMU0tbXBwbDgtSkhKZw?oc=5",
+            "source": "Yahoo新聞",
             "platform": "新闻/社媒热议",
-            "published_at": "12-01 06:15"
+            "published_at": "12-01 12:41"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "keyword": "3037",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 100,
+        "composite_score": 69.9,
+        "threads_url": "https://www.threads.net/search?q=3037",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=3037",
+        "posts": [
+          {
+            "title": "欣興(3037) 個股概覽 | 個股 - 股市",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hSEhBeXd5cXJnSU9YOFc4OEl4a0VRTGNyYTBtVllQVUFleGhPRGdsOHdMNUFNNzV5dmVhRm82M3VqSnFpWHZkblBCTjA5aDJmU05j?oc=5",
+            "source": "CMoney",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 11:00"
+          },
+          {
+            "title": "【09:19 即時新聞】欣興(3037)攻上漲停，AI載板題材成盤中焦點",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXI3WGRkSzZTWXhVUW14a1gzbW9UbDFQMG9KT2M5dmdBYmdjY2pCa2xMXzRNWUt4VG9OT2hYeFY1aUZyRW5xUG1UdHlYZkxVQ3lBRTJqTERWSElMQXR1dTdndkxFT0FjNTJjYUZ1ZHFyVm9QMmFLSHFXU21BSllLUnpUbmlSZWpHX1N4Z1l3?oc=5",
+            "source": "CMoney投資網誌",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 09:19"
+          },
+          {
+            "title": "盤中速報 - 欣興(3037)股價拉至漲停，漲停價781.0元，成交13,525張",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nRG9GM1hpUTZvdy1tajRMX1NBWUZnRXFMQW1sVUJ2MEpidWdYOEZLcUVQUXhkd2MyMWZDTDV5Z1N6UUxKcWxYVC1aMEs0WHpXZUtUMVBGelpSMHNZV2R0WVpJdGU?oc=5",
+            "source": "TradingView",
+            "platform": "新闻/社媒热议",
+            "published_at": "12-01 10:24"
           }
         ]
       }
@@ -2082,6 +2087,13 @@
       ],
       "sample_posts": [
         {
+          "title": "【夏一新專欄】藏在「說話之道」裡的政治曖昧：蔡康永的文青囈語與選舉失焦 - 生活新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYW5uNTlVWnFzaFlBbVRObFZsUUNHNGw1d1ZsNWphRjM1ZHIzb2MzeE4xRXp2LWRDUkdLaWhib2dxeW15U1ZzRTJKc3oyeUotbnBHV0F4Qk53MVBXOHowM3loSHdhdi1BR1o0WUgtTkFBSUVTUVJZNlFsQ1h1a2lOWllIVWlqSTly?oc=5",
+          "source": "PChome Online 新聞",
+          "platform": "Threads/Dcard热议",
+          "published_at": "11-23 00:25"
+        },
+        {
           "title": "網約180天菜帥哥！見面前他提「奇怪要求」 高雄妹秒衝警局",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaaVdId1hBSTAzZVdLcWUwUjVDakdUdVJic2hiRjF3ZjdSOWtEZ1JzaGN1THlGQ2taSWxMZ3N2REFaeUxvRzV6RjY2M1p4Wnc?oc=5",
           "source": "TVBS新聞",
@@ -2089,18 +2101,11 @@
           "published_at": "11-17 16:00"
         },
         {
-          "title": "趙建銘婚內黑幕／許芊芊大學原廠照全曝光 網比對「趙建銘暈船婚宴照」驚呼：長輩緣的長相",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYM1AzR3hma25TSFh0UjhUeENkSGgyeGMzRUFXRVo4TEQwY0s2OWFpWU1RX1cxbm1USW84NmRKUWk0VkhzakNrOGMzOTlSVWEzUURYcVBRS0lQT1k?oc=5",
-          "source": "鏡週刊Mirror Media",
-          "platform": "Threads/Dcard热议",
-          "published_at": "08-24 15:00"
-        },
-        {
-          "title": "日本女生約會前都洗這瓶？Threads瘋傳「被窩斬男香」PuriLuna夢境沐浴露，網友曝曖昧2個月竟被牽手",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KQi1oTFktWmxrRHh3REFSRFRrY3dLT0JvZExPR25Qb1ZlX2dEZHg1cGtXa01tLW85OUVKbkhIVTFRY3gxdldsUW5PcDRhVVFNeUE4SXlXN1d5cldSc2c?oc=5",
-          "source": "WalkerLand 窩客島",
+          "title": "ETtoday新聞雲. . 【暈船後馬上下船】番茄姐姐超美飯撒飛吻❤️香蕉哥哥見後直喊：我也會啊！ 影片授權：Threads／yi_hong1123",
+          "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOUGJjR3V2Uk0tUHY4TjBqV0ZHVzJpTmhBXzhhWnBpa1JDajEzRXdKU0EzUHU5WnF0OWwxLWxnZ0xQMExwejdWWEJKU1RxMnI4X3ktUU5GWjNJdDVSSWs0c1lZZlZwZnU2S3R4WDg5SEJ2VHZRNWtGQmQ1eGQ3bzZzTWY1czlxcjc5S1F0cExrV0xtOEJDcXpTQVVqTVh0cm1fYkM3U0FfbXQ2MzNyVXR1QmdOdEdybGxTWjJnZUdOWjlGYVpoZlgybkQ0aTNnTUZLMU1aTmlBVEJrQS1YNmhDeUJ0SnZwTFRKVVNRdURhWVVyam9qOTVaY2xYb2E2OW5BY2lUMVBPTjFuLVVvd3JsSHB4LVFCNUt0b1RpN2NNVFRyeWJYVWs1LWFmQk8xUUs5dGZfNWk5QTMxdDIzR21tMEtqaE9WNGJSb0xUVU5tRjVwYUh5STB1NWdxRHRQT1NGalRtcFVteV9Qa280LUFwLU1rZTJGWmlTbWRRdnFMWW0zOVJHejVOVC1xZnoxTkx6bkFMS2gyUFE5T042UnlOZXdYSzhIT1lfM0I3eWNkNkZXTkpjb295ZVdtT2V6bTJQZzByaEVwSQ?oc=5",
+          "source": "Facebook",
           "platform": "Threads热议",
-          "published_at": "11-04 16:00"
+          "published_at": "09-30 15:00"
         }
       ],
       "curve_7d": [
@@ -2235,11 +2240,11 @@
           "published_at": "11-12 16:00"
         },
         {
-          "title": "基隆淫男與「13歲脆友」13小時大戰3回！賠錢獲緩刑- 社會",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBudFZjQjJiZGxpZXBTZGd1UGZOSzNaU3N3dF82TVNZb1h5S1RpYnNQVjVYWlFjZU1LdzBaNjFrUTZiUDdmNUpOS3hWX09iUFFfX0tKMHJ3M1BieVlZbHVES0U0U2VSVTUzMlptYnJR?oc=5",
-          "source": "中時新聞網",
-          "platform": "Threads热议",
-          "published_at": "04-25 15:00"
+          "title": "復活節趣事！大西北有人走失黑山羊？｜網民爆笑內心小劇場：我日日出來食草熟路過你！",
+          "url": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxOZlVHbGxZOVFvVk9iOEk2bUFaRDVSTWNidlg2Q3NNQ3EzMEJOaEhwTzRRZ1pWc3BIMkp0ZnYtdjJjVkpFRXo2Mmd3TlBPZmxJdmw3MjczbC03aDVhRmluUDVYcEF2Q1BxUTBRUEJFZDZweUp0YjdfcWFFeFJJUk9jRnRDTkZxVEctOTdZZVE4bGQ4NnVkVmp2ekR4UHhpcDljNUVmdHNyeGQ4WjhUN01PenFzWGk1Mjgxd0t2SkwzTlpjZ1pnc3VlZ1lnM2tLaXdDb1k1ancwTW4xSEtiMnZPaHByRnNleHBzWHFoTDJqN3BoNzRFd091YlVnekh5VGQtU2pvdEJQSlBrLUFQcmxiSDBMcG9ScUpvRVVOWGVFYVM0aXBzNE92aDdxNEFBR1dBZXV3OG56RXIzV0FDMWRtQlExV0QyeWQtOFQtUTItbzc3eDBZV21nc2kxbjNsZkRDNTBNNlNQWmhNdkY0ejJlS1F5SnBiQjRjYXJwa2FIZi1tMU9UQ1VaZWlxZmNzdGk3cFdtRy1VMFNqbVZzZzNFbGtFU1ZzX0FxNlhKdVc5RWxUWG9VSnluUFBZYktvcExwRGNCQjhneGo0M191bUxEWFpEeEN5MmNvV2RMeXdmei1ycVpOLWJ1UUFjYXJDeVFZOENwNTNIMVZKMXl6RlM0czZRSktWOExtS2g1LXByZkFtYzc5UEh0MW4ySEhZVjFWUkVJRVRxZkZTb0tOcGg2WnV0Z190dmx6VmM0S0FTUTRxMFZpVVBVLUFTWExaTW5nVWM4?oc=5",
+          "source": "myTV SUPER",
+          "platform": "Threads/Dcard热议",
+          "published_at": "04-05 15:00"
         },
         {
           "title": "Threads 為什麼叫「脆」？「脆友」編輯為你解釋 Threads 潮語意思",
@@ -2389,11 +2394,11 @@
           "published_at": "11-14 16:00"
         },
         {
-          "title": "32歲未婚能過什麼神仙生活？破200萬瀏覽熱議：沒有婆家對你指手畫腳，只需擔心出國行李有沒有超重",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkM0pPbng1MVR0Y3NVX19hSDBQNURENjd5NHIyQ0xmNnp0Q3lSMEMyOWpzX3BUWnAtc0F4NVZLRHJuT1NWZUJfQm1NLU43V0xuZDF3?oc=5",
-          "source": "TVBS 女人我最大",
+          "title": "羅大佑轟蔡英文沒小孩！女星一句話狠嗆",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IWGZhQ3ZwTGtHWVRjS3gtU3VjTWJqVnItLXhYMWd3Ukg4TG9yem9BejhWWHEzQUFoZDB0WE13VnhzWG0yS0dualdoNExQaFNTMG5LenBLT1FSV280?oc=5",
+          "source": "鏡週刊Mirror Media",
           "platform": "Threads/Dcard热议",
-          "published_at": "11-05 16:00"
+          "published_at": "11-12 16:00"
         }
       ],
       "curve_7d": [
@@ -2448,25 +2453,25 @@
       ],
       "sample_posts": [
         {
-          "title": "陳亞蘭生日開通Threads被封「皇上」！女網友憶童年初戀得知她是女生瞬間失戀- 娛樂新聞",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak53S3lCNE5LMUloWWJrZHRQSE1CUC1uWVQtd21YY1dMUUIweTJNXzBROFhhb29nSjdtLXJTQkZ1NGVqdHZfXzNmNWh3YmJpVHhtaGl0Q0ZIYXpRZVJKek9JVmV6bnJTUXQ2cTRoeDE0cmNZVG1qaW16R2ZFMnFleWp6d0tzblg3bml2cVJUaEY?oc=5",
-          "source": "PChome Online新聞",
-          "platform": "Threads热议",
-          "published_at": "11-12 16:00"
-        },
-        {
-          "title": "爸演一輩子戲竟變BL主角 王瑞離世多年突成男男CP 女兒傻眼笑喊：先別通靈問他",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UbWpKNVNxdVg4VF9YaXFfXzFhV2tOWmdydkhJWUVPN3ZZYm9CUExPWTVTRlBfZ2t1TTNkcGNsSVpXZXEzb0VLRVlLSkJJT3hKT1djcHgxd1k0cmF0dHZpUVNFNGNWZw?oc=5",
+          "title": "暫時分開會死？姐妹局硬帶男友 網崩潰：聊天直接變限流版",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zd3g0TElVQkE0cmlRd2RqaVdBSmJFOG1SNTdIS0dWU0toQW1FYzY1ckZOWmJqR01qLUY4QzVfYkhwUzJFZ3ZzYUItR0ZiQmFaS05DbDZsNnBuOTg?oc=5",
           "source": "鏡週刊Mirror Media",
           "platform": "Threads/Dcard热议",
-          "published_at": "11-04 16:00"
+          "published_at": "06-26 15:00"
         },
         {
-          "title": "一堆人這樣唸！網點名LINE、Threads「台式發音」：快牙起來",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CVUdqY2lBWEVFMGhvc2kwbUFyX3JVc3NxalBIVnlvSXFRRVBtclpCRXF4Qk1aVE1DWXpJbWhmdW9mdVNPMFZtT2pjR1dhSVN5MGMzSg?oc=5",
-          "source": "東森新聞",
+          "title": "在華翠大橋「滑脆」被酸「老四川」 李四川：藉用平台聽聽年輕人指教",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hUU1JT3B6MVY4Z2prRlRjdlZELXFOM3BfbGZDYXAzcVVJakRxNjNlSmlveGFzb1dLQ2pDR1ZOQmhoVUNFdTI0dkFHUE5Ia0pqZExPVXYxZ09EeEdvdWFnNExNVXlGTDdBeXfSAW9BVV95cUxPcm9BdXlxRVVFV2QxZmd4N0ZpdXNHbGQ5VDVTUkVHaHhaTFdhSnFETGVyMUVHWGRIVEFZbEFCZHdFd2NPVDVZcjV4U29sVl9COExQNHJNbXpKLXRQT2V5WVI4VnpaUUNpYlRVMDlwaDQ?oc=5",
+          "source": "自由時報",
           "platform": "Threads热议",
-          "published_at": "08-24 15:00"
+          "published_at": "04-24 15:00"
+        },
+        {
+          "title": "【一週脆報】本週Threads 紅什麼：廢料也能走秀？衣索比亞少年Kalu Putik 用創意征服時尚！網友力推藤井風「一首想在葬禮放的歌」",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR3VPN21Pa0pUV19Qc1c1TWNyelNWRm1WTGw0R2s2VXB6OGROWEZjaWFVNjNvZ1ktSl82Z2kwNldGU3RVZy1LMVZ2eGhDOGJnalNmTEpyV2VHMEdEY3VOOXJtMllaUXFZd0R5UUUzWEVaODMyd0l3d2ZneEVoeWZ1ZQ?oc=5",
+          "source": "GQ Taiwan",
+          "platform": "Threads热议",
+          "published_at": "04-26 15:00"
         }
       ],
       "curve_7d": [
@@ -2679,11 +2684,11 @@
           "published_at": "10-11 15:00"
         },
         {
-          "title": "IG/Threads讓你不敢吃？網友熱議10飲食焦慮行為 太關注成分表第3",
-          "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNbnB6aFJEd3hzYmUzV1l0Wk1oaXQwYTBRM2ZNYlVxWVBWM0QyQ0NSMF9yQWdNM1pjbnBDZmsxdzlIUlVxQk9fbnlZUlg1ZGV4UXNOSElBZkk1d0lneVZGc1JRSlJKS1Y5THNFZlN3VnFhVzJ2ZzQ3bFRYMk13SlhXcXp3Tl9VOVlkcHhpeHpLMDZXT1pfVUZ1NExxMEFETXJBaVdyY0Q2cmtFbTJfZk4xTFcyRFZyOUN5dkpVRTFfWHpJWkk3SUl6ejNFejEwNE9GMXhKdDk3alI1UHlfdVQtZlk5c1dHSEQyajZDdkFRUHBuNUpybUswQU9ORmRlSFZpa0d4Q3J6Nmc3REVtZG1lR3Z6ZURyWXdoLV8zbTFDV3FRMkV1eGtUX3FLdlZiZ3NwTEMyQUV0aDRfVWczWlpzeGtqajQ0N1hXellCd2V3bTh2WWhXRnl1aExpU0Y1dmtSdjM3aGVSY0hRNE1kaXdjRmdpWUhLeXJjc3c?oc=5",
-          "source": "香港01",
-          "platform": "Threads热议",
-          "published_at": "07-06 15:00"
+          "title": "11月沒連假！「開工崩潰潮」暴增網哀嚎：未上班焦慮已80% | 民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rdkFDaEQ5TUE0N202ek8yTnMxNFlzZHlzMzYxN0tWSnFVaGNDelpuY3l1SDFQYU5mU3RxSDE0ekdoZVY0VFVvTUtvS2IwTTVLdkhsY1hR?oc=5",
+          "source": "LINE TODAY",
+          "platform": "Threads/Dcard热议",
+          "published_at": "10-28 15:00"
         }
       ],
       "curve_7d": [
@@ -2736,25 +2741,25 @@
       "related_signals": [],
       "sample_posts": [
         {
-          "title": "ETtoday新聞雲. . 【發自內心的Why】義大利人崩潰！台灣披薩怎麼可以加鳳梨XD 影片授權：Threads／aki_amis",
-          "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxPbTlIZWdKUGtxWHFOXzRLWGhzT3k4a2ZoejBESkI1OXIwT2cwaTJMeE9GOENSZGtzWTA3NFhsaWdtZzNZSjRJVi00N0JhX0E3SWRWVG5hRm5zVWw4dmZLQnFRXzJ1NDNLbk9FRmZaRjc1dmJHaVFBNDAxMWpCT1ZvV2RCU3ZPckQ5SjlPUXFYN3JpSnRNTV9oM2VHQ1hwVkRxU3d3MnBJa0JYRURLOTRXY1lGTXI2WjUzTEwySUx4NVR1cXlhVVl6Z190WXhhU0NCU25lUnhuWUxQSDcteE56eTZwbjdpQllnRGtzQUFFRnBHMTBLSkdQYjRDZVQ2Zml5Mk1Hc2hxenhfbmZWdVI1VHhsUlFOc1dORURZQ0Y1eWU3V01HNFNXUDYtbjc1enRRdXNJSGM1bnlHYnlxV0ZTQ1pFSVVRNk83dDRjdmd6VkZWVzMwZUZieVFvdE84RFlLbDhmT3pjVjBPdFZPVlR0TThacmtMUW5S?oc=5",
-          "source": "Facebook",
+          "title": "PTT網頁版驚傳「遭新竹縣政府封鎖」！鄉民崩潰進不去 內行揭真相",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5hejFnQnViLUZJQWFBU1NCUG1rQ1oyNkhuZ0VDRE1sTS1QQ2RfWWpEQkZOWm9GQ3hldkI1ZnM5TDYwRExsQjBZdXdCYWVDZw?oc=5",
+          "source": "TVBS新聞",
+          "platform": "Threads/Dcard热议",
+          "published_at": "11-26 21:34"
+        },
+        {
+          "title": "到底誰發明這些東西？台灣Threads瘋玩免費小遊戲，「擠霜淇淋」95萬人圍觀、網友崩潰：一玩就是幾小時",
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPcmZocVlBTE8wWjExMnNVeDJXZ0xnc0RMZzljUWRFbUJNdjdtc3RqZU9xcjZqRjZCSi1iUGRaOUM3MVdyR0poTzUzMmdOUy1JdUdqRWtFWC0xMEVfMWJremJWd3NxeTI2WVk4dzY2REt6YWUxaFhxRExRNlAteXlrbmUtNGdxNVU3Z05zYWxqNWxmRlJKMHN6VXVRUVN5OWw5M0JDVzlHM1pYLTBQV1B3eDg0NkVJM1N1VDNpQjJQaDRPa3V4WjExVnBIWExlSlZrbkc3eWRWRW5GQWZCUV9HLXREOWY0MlJOZUhfZDhHLVI3QnlVbHRCcWI1clJmS2UxSnB6aUNGYk43ai10ZjB2VHo3VlljYWd5emVkczVHTXkzQWJRektMVEpyMlA4dlRjOWlqcE5lV3lPejY3R25vQ1o3Vlc3b1FUVHIxSUc0UWVRX0pzWmt5RXdWQzJmTmczcW80bzF30gHrAkFVX3lxTFBLWU04UUNFbnRhSkt5UGptNFdySmtPaU1nQTJqdUxQVDI4cXVhNGxZTkVQTlNWZHI0OXZJNklNVW1aR3RVV25EaW1IWDBXUUNDT3VkZHJYWWZvVnhoNFFQejQtcjZXcml5WEk5SEJSdVpMQ0lzWmRTMVRmcmtfTVBfcV96XzVJYjZodnV2RGNldGVwWGp3WmxLV0ZXYS1RcDVlcTFIeTJoWmxOV3RXQnVPRUJnTVBDMC1neUFQc2hhMHF0Ri1Cb3dfZVJNa3ZPQjRMRTVmcl9zY29aRXVIOVR6Tk9CSDNkUm5YZk01RDlDekk1TGtoMDRsbjAwcXJRd3lhWlZXMHhBR0JxWFF6aTZGOElNQ09hZVo5ZzVlN25YV2NNbVJ5T1dyZlM4ZU9Gc211c19zVDAwNTVVTnJUR1doQmRrTUg2RTNnMHdMelV0VWc2a28wWi1DUnVVU0czY1NfX2xRaU90X29tOA?oc=5",
+          "source": "COOL-STYLE 潮流生活網",
           "platform": "Threads热议",
-          "published_at": "10-12 15:00"
+          "published_at": "10-22 15:00"
         },
         {
-          "title": "一堆免費小遊戲在台灣爆紅？擠霜淇淋、吉娃娃模擬器洗版 網友玩到崩潰又上癮",
-          "url": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNSE9CVl9HMDE2dFRKYUpVbnU5YnpmMHQ1TUtVcXJyYXBlSVR4ZnRrTkZOSFhxWm1jLWg1QzlvY21iaGxKb2U2TldmeDNwTWRCSUZqajJSTEhCQ25RMU54RlZmcVZJenJmVTB0U1c0TmNxYnBHRDV1VndOT3BPcUJQV1hVZnNGek9FaGFWM29GTERDdk1VS2dqc0tSdWQyeHJkWVJZQ21Kb0E2ZjQzYng4R3hUUVVuTzBBQm5QdG1rdE1OTmRlaEJ5eEhNMzU5dko0LTIwVWlkVXE2dWFlRW5SN1k3d1JrcFc2dUpHODV1NjZ0S3dwbHE5YmhGclZ5aEpjX19WVC1SbnpiUWRQb3FRaGhCNDM5RmtVaDdEX0hrVC01S1NEbkIycVNUd1IybTBLZWdZZXBWYWptZTRWTnNnRTVfd0tOb1Rycmh4cEtQaTRseWpNUGFNQVNWcWNyekZIZmozM21PNzFhUTJHSEtlcjlkYmxQUjRmX2Y5V25OSHF3N1BZZVRlMU5PMEhZR1ZKby1yMWlOeHZwZENPU2pRWjFYejB6eUFJbVVqZVFEQ3Z5X2IyN2JpMU4zRlhPcG85X0hIeE04dk0zOEFmOEdnYzVWREZBdTlMVExEM1VlZzNvamRSam5GSDZ0d25CN2ZUZDRuTldCdnk?oc=5",
-          "source": "Yahoo新聞",
+          "title": "3大社群被永久停權 館長崩潰求助：我沒做啥",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMXVKQ2dvQnRtSkVTcXdXaDdHRUtKc0ZaMUl1Zk5pZGM0TVdpT2QwdkUyRlNyWTZMRC1EU05rcjJGMDU4N2F2MWduUXN2YmpySlJXN0djRHNjTHhRbWNjUlM5S0LSAWpBVV95cUxOa2FnbWg4U0t0UEhTMmlGUEZDN21NRm9JZDV0TC1pMUQzV01kQTFyc194aGhhWmhBUG1TMllsMTJQNUU3NGFZcGVjbGZuLW94OExuaUUzRFdYLW81dFkweXF4UnNyZjRwX1F3?oc=5",
+          "source": "自由時報",
           "platform": "Threads/Dcard热议",
-          "published_at": "10-21 15:00"
-        },
-        {
-          "title": "沖繩飯店崩潰！頻被台灣人問「可以用國旅補助嗎？」 無奈PO文：真的沒辦法 | 太報",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kVDllTEV6LVRncU9ZU3FyS3dFZ29JLV9wZGZzWnVoc1dSX2FXTnpvS3I1Tm9lbWtvblA2UnlyMmZ5eW52UzZLcFZvUHhLNS1sN2p2RGRn?oc=5",
-          "source": "LINE TODAY",
-          "platform": "Threads/Dcard热议",
-          "published_at": "09-15 15:00"
+          "published_at": "06-16 15:00"
         }
       ],
       "curve_7d": [

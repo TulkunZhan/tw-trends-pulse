@@ -27,10 +27,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch Google Trends Taiwan Top 15 & classify emotions
+      - name: Fetch Google Trends Taiwan Top 15 & social collectors
         env:
-          # 可選：若在 Repo Secrets 設定 GEMINI_API_KEY，將自動啟用 AI 語意精修；未設定時使用內建零成本規則引擎
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          THREADS_SESSION_ID: ${{ secrets.THREADS_SESSION_ID }}
         run: python3 scripts/fetch_trends.py
 
       - name: Commit updated trend data

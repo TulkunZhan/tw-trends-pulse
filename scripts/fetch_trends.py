@@ -647,11 +647,33 @@ def main() -> int:
     # 4. 拉取板块三：台湾女性 10 大「非事件性质」日常情绪实时热度与样本贴
     daily_emotions = build_daily_emotions_radar(top15_out, threads_live["posts"])
 
-    # 5. 组装板块二：代表帖子总表（Threads 真实热议贴 + Top15 最热代表贴）
+    # 4.5 可选模块化采集器（instaloader / brightdata / threads-private-api / omkarcloud/threads-scraper）
+    watchlist_path = ROOT_DIR / "config" / "watchlist.json"
+    collector_posts: list[dict[str, Any]] = []
+    collector_statuses: dict[str, str] = {}
+    if watchlist_path.exists():
+        try:
+            sys.path.insert(0, str(ROOT_DIR / "scripts"))
+            from collectors.ig_collector import run_instagram_collectors
+            from collectors.threads_collector import run_threads_collectors
+
+            wl = json.loads(watchlist_path.read_text(encoding="utf-8"))
+            ig_res = run_instagram_collectors(wl)
+            th_res = run_threads_collectors(wl)
+            collector_posts.extend(th_res["posts"])
+            collector_posts.extend(ig_res["posts"])
+            collector_statuses.update(th_res["statuses"])
+            collector_statuses.update(ig_res["statuses"])
+        except Exception as exc:
+            print(f"[warn] Optional collectors skipped: {exc}", file=sys.stderr)
+
+    # 5. 组装板块二：代表帖子总表（Threads 真实热议贴 + Top15 最热代表贴 + 扩展采集器真实单帖）
     representative_posts = {
         "threads_live_updated": threads_live["generated_at"],
         "threads_live_snapshots": threads_live["snapshots"],
         "threads_hot": threads_live["posts"],
+        "collector_posts": collector_posts,
+        "collector_statuses": collector_statuses,
         "trends_featured": [
             {
                 "rank": x["rank"],

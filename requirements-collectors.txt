@@ -1,0 +1,8 @@
+# 可选扩展采集器依赖（主采集脚本 scripts/fetch_trends.py 本身零依赖运行）
+# 1. Instagram 公开博主/帖子采集：
+instaloader>=4.13
+
+# 2. Threads 扩展方案（按需从 GitHub 安装）：
+# git+https://github.com/molkex/threads-private-api.git
+# git+https://github.com/omkarcloud/threads-scraper.git
+# 3. BrightData 免登录 IG 采集：只需在 GitHub Secrets 配置 BRIGHTDATA_API_KEY

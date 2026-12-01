@@ -3,172 +3,218 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>台湾热点与女性情绪增长面板 · AI 陪伴内容工坊</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <title>台湾趋势与女性情绪增长面板</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
-<header class="topbar">
-  <div class="topbar-inner">
-    <div class="brand">
-      <span class="brand-dot"></span>
-      <h1>台湾趋势与女性情绪增长面板</h1>
-      <span class="region-pill">台湾地区 · 运行中</span>
-      <span class="region-pill soon">日本地区 · 预留</span>
-    </div>
-    <div class="meta-right">
-      <span>24H 自动更新 · 最新 <b id="hdr-time">—</b></span>
-      <span>扫描 <b id="hdr-scan">—</b> 词</span>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-  <!-- 四大核心板块切换 -->
-  <nav class="navtabs" id="navtabs">
-    <button data-tab="trends" class="on"><span class="nav-num">01</span> 热点趋势</button>
-    <button data-tab="posts"><span class="nav-num">02</span> 代表帖子</button>
-    <button data-tab="emotions"><span class="nav-num">03</span> 情绪热度（女性日常）</button>
-    <button data-tab="studio"><span class="nav-num">04</span> 内容话题加工 <span class="queue-dot" id="studio-badge" style="display:none">1</span></button>
-  </nav>
-
-  <!-- ==================== 板块一：热点趋势 ==================== -->
-  <section id="sec-trends">
-    <div class="card">
-      <div class="sec-head">
-        <div>
-          <h2>📈 24小时热点趋势折线 <span class="sec-sub" id="chart-focus-label">默认对比 Top 3 · 点击下方任意关键词可切换聚焦</span></h2>
-        </div>
-        <div class="chiprow">
-          <button class="chip on" id="btn-chart-top3" onclick="setChartMode('top3')">Top 3 对比</button>
-          <button class="chip" id="btn-chart-single" onclick="setChartMode('single')">单话题聚焦</button>
-        </div>
+<div class="app-shell">
+  <!-- 左侧浮动 Liquid Glass 导航栏（遵循 Apple HIG Functional Layer） -->
+  <aside class="sidebar" aria-label="主导航">
+    <div>
+      <div class="sb-brand">
+        <div class="sb-title">情绪增长工作台</div>
+        <div class="sb-sub">AI 陪伴内容选题系统</div>
       </div>
-      <div class="chart-wrap" id="main-chart"></div>
-      <div class="chart-legend" id="main-chart-legend"></div>
-    </div>
 
-    <div class="sec-head" style="margin-top:16px">
-      <div>
-        <h2>🔥 台湾热搜 Top 15 <span class="sec-sub">每条均附带 24H 趋势小折线 + 2～3 条最火帖子直达链接</span></h2>
-      </div>
-      <div class="chiprow" id="trend-cat-chips"></div>
-    </div>
-    <div class="trend-list" id="trend-list"></div>
-  </section>
-
-  <!-- ==================== 板块二：代表帖子 ==================== -->
-  <section id="sec-posts" style="display:none">
-    <div class="card" style="padding:13px 16px">
-      <div class="sec-head" style="margin-bottom:0">
-        <div>
-          <h2>💬 代表帖子与真实互动数据 <span class="sec-sub" id="posts-sub">聚合 Threads 台湾 24H 热议贴与 Top 15 代表讨论链接</span></h2>
-        </div>
-        <div class="chiprow" id="posts-filter-bar">
-          <button class="chip on" data-pf="threads">🧵 Threads 台湾热议（含贴文峰值）</button>
-          <button class="chip" data-pf="trends">🔥 热搜 Top 15 代表帖</button>
-        </div>
-      </div>
-    </div>
-    <div class="posts-grid" id="posts-grid"></div>
-  </section>
-
-  <!-- ==================== 板块三：情绪热度（台湾女性日常非事件） ==================== -->
-  <section id="sec-emotions" style="display:none">
-    <div class="card">
-      <div class="sec-head">
-        <div>
-          <h2>💗 台湾女性日常情绪热度（非事件性质）</h2>
-          <div class="sec-sub">剥离突发新闻，聚焦台湾女性在 Threads / IG / Dcard 日常高频关注内容、情绪宣泄口与最适配的 AI 男主 SKU</div>
-        </div>
-      </div>
-      <div class="emo-summary-bars" id="emo-summary-bars"></div>
-    </div>
-
-    <div class="emo-cards" id="emo-cards"></div>
-  </section>
-
-  <!-- ==================== 板块四：内容话题加工（AI陪伴 × 5位预设男主） ==================== -->
-  <section id="sec-studio" style="display:none">
-    <div class="studio-grid">
-      <!-- 左侧配置区 -->
-      <div class="card" style="margin-bottom:0">
-        <div class="sec-head">
-          <h2>🧩 1. 投入选题与男主 SKU</h2>
-          <button class="btn" onclick="openSkuEditor()">✏️ 编辑 5 位男主</button>
-        </div>
-
-        <div class="field-lbl">
-          <span>已投入的选题 / 话题</span>
-          <button class="btn" style="padding:2px 8px;font-size:11px" onclick="clearSeed()">清空</button>
-        </div>
-        <input id="st-topic" class="input" placeholder="从前三个板块点「投入加工」，或直接输入任意话题…">
-
-        <div class="field-lbl"><span>话题背景 / 情绪语境（自动带入，可微调）</span></div>
-        <textarea id="st-context" placeholder="例：台湾女生半夜在脆上吐槽上班委屈、暧昧对象已读不回，只想找个人接住情绪…"></textarea>
-
-        <div class="field-lbl">
-          <span>选择预设男主 SKU（5 选 1，或生成 5 男主对比）</span>
-          <label style="font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:4px">
-            <input type="checkbox" id="st-all5"> 5男主对比帖
-          </label>
-        </div>
-        <div class="sku-list" id="sku-list"></div>
-
-        <div class="field-lbl"><span>目标平台</span></div>
-        <select id="st-platform">
-          <option value="threads">Threads（脆 · 高互动短文 / 聊天截图）</option>
-          <option value="ig_post">Instagram（轮播图文 · 情绪金句+对话）</option>
-          <option value="ig_reels">IG Reels（15-30秒 恋爱陪伴短剧本）</option>
-        </select>
-
-        <div class="field-lbl"><span>帖子加工预设模式</span></div>
-        <select id="st-angle">
-          <option value="chat_screenshot">💬 男主聊天截图剧场（自然种草最高转化）</option>
-          <option value="late_night_empathy">🌙 情绪共鸣软植入（先接住情绪再带出男主）</option>
-          <option value="hot_twist">🔥 热点/吐槽反差借势（如果把这事告诉AI男主…）</option>
-          <option value="vote_interact">🗳️ 评论区选男主互动帖（拉高评论与收藏）</option>
-        </select>
-
-        <button class="btn primary" style="width:100%;justify-content:center;padding:10px;margin-top:14px" onclick="generateContentPlan()">
-          ✨ 生成帖子思路与男主对话脚本
+      <div class="sb-section-lbl">工作板块</div>
+      <nav class="nav-list" id="navtabs">
+        <button class="nav-btn on" data-tab="trends">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          <span>热点趋势</span>
         </button>
+        <button class="nav-btn" data-tab="posts">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span>代表帖子</span>
+        </button>
+        <button class="nav-btn" data-tab="emotions">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span>情绪热度</span>
+        </button>
+        <button class="nav-btn" data-tab="studio">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg>
+          <span>内容加工</span>
+          <span class="nav-pill" id="studio-badge" style="display:none">1</span>
+        </button>
+      </nav>
 
-        <details class="mini-fold">
-          <summary>⚙️ 可选：接入 OpenAI / Gemini Key 做 AI 深度改写</summary>
-          <div style="margin-top:8px;display:grid;gap:6px">
-            <input id="llm-key" type="password" class="input" placeholder="填入 Gemini API Key（仅存本地浏览器，不上传）">
-            <button class="btn pink" onclick="generateWithGemini(this)">🚀 用 Gemini 深度改写当前思路</button>
-          </div>
-        </details>
-      </div>
-
-      <!-- 右侧产出区 -->
-      <div class="card" style="margin-bottom:0">
-        <div class="sec-head">
-          <h2>📝 2. 生成的帖子思路与对话脚本</h2>
-          <button class="btn pink" onclick="copyFullPlan(this)">📋 一键复制完整方案</button>
+      <div class="sb-section-lbl" style="margin-top:14px">目标地区</div>
+      <div class="sb-regions">
+        <div class="region-item active">
+          <span>台湾地区</span>
+          <span class="region-dot" title="已接入 24H 自动更新"></span>
         </div>
-        <div id="studio-output"></div>
+        <div class="region-item">
+          <span>日本地区</span>
+          <span class="region-soon">下阶段</span>
+        </div>
       </div>
     </div>
-  </section>
-</main>
 
-<!-- 自定义 5 位男主 SKU 弹窗 -->
-<dialog id="sku-dlg">
-  <div class="sec-head" style="margin-bottom:6px">
-    <h2>✏️ 自定义你的 5 位预设男主 SKU</h2>
-    <button class="btn" onclick="document.getElementById('sku-dlg').close()">关闭</button>
+    <div class="sb-footer">
+      <div>最近同步：<b id="hdr-time" class="num">—</b></div>
+      <div>扫描样本：<b id="hdr-scan" class="num">—</b> 个热词</div>
+      <div>更新频率：每 24 小时</div>
+    </div>
+  </aside>
+
+  <!-- 右侧主内容区（Solid Opaque Content Layer） -->
+  <main class="main-area">
+
+    <!-- ========== 板块一：热点趋势 ========== -->
+    <section id="sec-trends">
+      <div class="page-hdr">
+        <div>
+          <h1 class="page-title">热点趋势</h1>
+          <p class="page-desc">台湾实时热搜 Top 15 热度走势，每条关键词直接附带 2～3 条最火帖子链接。</p>
+        </div>
+        <div class="segmented" role="tablist" aria-label="折线图模式">
+          <button id="btn-chart-top3" class="on" onclick="setChartMode('top3')">Top 3 对比</button>
+          <button id="btn-chart-single" onclick="setChartMode('single')">单话题聚焦</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <div class="card-title" id="chart-headline">24 小时热度趋势</div>
+            <div class="card-takeaway" id="chart-focus-label">点击下方任意关键词，可切换查看该话题的 24 小时起爆折线</div>
+          </div>
+        </div>
+        <div class="chart-wrap" id="main-chart"></div>
+        <div class="chart-legend" id="main-chart-legend"></div>
+      </div>
+
+      <div class="card-hdr" style="margin:18px 0 10px">
+        <div class="card-title">今日 Top 15 关键词与热门帖子</div>
+        <div class="filter-pills" id="trend-cat-chips"></div>
+      </div>
+      <div class="inset-list" id="trend-list"></div>
+    </section>
+
+    <!-- ========== 板块二：代表帖子 ========== -->
+    <section id="sec-posts" style="display:none">
+      <div class="page-hdr">
+        <div>
+          <h1 class="page-title">代表帖子</h1>
+          <p class="page-desc" id="posts-sub">直接查看各平台高热原帖链接与真实互动数据，支持一键投入内容加工。</p>
+        </div>
+        <div class="segmented" id="posts-filter-bar" role="tablist" aria-label="帖子来源筛选">
+          <button class="on" data-pf="threads">Threads 台湾热议</button>
+          <button data-pf="trends">热搜 Top 15 代表帖</button>
+          <button data-pf="collectors">IG / Threads 扩展采集</button>
+        </div>
+      </div>
+
+      <div class="collector-bar" id="collector-bar"></div>
+      <div class="posts-grid" id="posts-grid"></div>
+    </section>
+
+    <!-- ========== 板块三：情绪热度（台湾女性日常非事件） ========== -->
+    <section id="sec-emotions" style="display:none">
+      <div class="page-hdr">
+        <div>
+          <h1 class="page-title">情绪热度</h1>
+          <p class="page-desc">台湾地区女性日常（非新闻事件）在 Threads / IG / Dcard 最常关注的话题与情绪宣泄口。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-hdr">
+          <div>
+            <div class="card-title">10 大日常情绪热度分布</div>
+            <div class="card-takeaway">按台湾女性日常讨论密度排序，卡片内附真实样本贴与适配 AI 男主</div>
+          </div>
+        </div>
+        <div class="emo-bars" id="emo-summary-bars"></div>
+      </div>
+
+      <div class="emo-cards" id="emo-cards"></div>
+    </section>
+
+    <!-- ========== 板块四：内容话题加工（AI 陪伴 × 5 位预设男主 SKU） ========== -->
+    <section id="sec-studio" style="display:none">
+      <div class="page-hdr">
+        <div>
+          <h1 class="page-title">内容话题加工</h1>
+          <p class="page-desc">投入前三个板块的任意选题，结合 5 位预设男主 SKU 生成发帖思路与聊天截图脚本。</p>
+        </div>
+        <button class="btn" onclick="openSkuEditor()">编辑 5 位男主人设</button>
+      </div>
+
+      <div class="studio-grid">
+        <div class="card" style="margin-bottom:0">
+          <div class="field-lbl">
+            <span>投入的选题</span>
+            <button class="btn subtle" style="min-height:24px;padding:2px 9px;font-size:11.5px" onclick="clearSeed()">清空</button>
+          </div>
+          <input id="st-topic" class="input" placeholder="从前三个板块点「投入加工」，或直接输入话题…">
+
+          <div class="field-lbl"><span>情绪背景与语境</span></div>
+          <textarea id="st-context" placeholder="例：台湾女生半夜在脆上吐槽暧昧内耗，只想找个秒回不讲大道理的人倾诉…"></textarea>
+
+          <div class="field-lbl">
+            <span>选择预设男主 SKU</span>
+            <label style="font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:5px">
+              <input type="checkbox" id="st-all5"> 生成 5 男主对比帖
+            </label>
+          </div>
+          <div class="sku-list" id="sku-list"></div>
+
+          <div class="field-lbl"><span>目标平台</span></div>
+          <select id="st-platform">
+            <option value="threads">Threads（短文 / 聊天截图）</option>
+            <option value="ig_post">Instagram（轮播图文）</option>
+            <option value="ig_reels">IG Reels（15-30 秒短剧）</option>
+          </select>
+
+          <div class="field-lbl"><span>切入思路预设</span></div>
+          <select id="st-angle">
+            <option value="chat_screenshot">男主聊天截图剧场（自然种草）</option>
+            <option value="late_night_empathy">深夜情绪共鸣软植入</option>
+            <option value="hot_twist">热点反差借势（把这事告诉男主）</option>
+            <option value="vote_interact">评论区选男主互动投票</option>
+          </select>
+
+          <button class="btn prominent" style="width:100%;justify-content:center;min-height:38px;margin-top:14px" onclick="generateContentPlan()">
+            生成帖子思路与对话脚本
+          </button>
+
+          <details class="mini-fold">
+            <summary>可选：使用 Gemini Key 深度改写</summary>
+            <div style="margin-top:8px;display:grid;gap:8px">
+              <input id="llm-key" type="password" class="input" placeholder="输入 Gemini API Key（仅存本地）">
+              <button class="btn accent" style="justify-content:center" onclick="generateWithGemini(this)">用 Gemini 深度改写</button>
+            </div>
+          </details>
+        </div>
+
+        <div class="card" style="margin-bottom:0">
+          <div class="card-hdr">
+            <div>
+              <div class="card-title">产出方案预览</div>
+              <div class="card-takeaway">开篇 Hook、软植入结构与原生聊天截图预览，均支持一键复制</div>
+            </div>
+            <button class="btn accent" onclick="copyFullPlan(this)">复制完整方案</button>
+          </div>
+          <div id="studio-output"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- 编辑 5 位男主 SKU 表单 Sheet -->
+<dialog id="sku-dlg" aria-labelledby="sku-dlg-title">
+  <div class="card-hdr" style="margin-bottom:4px">
+    <h2 id="sku-dlg-title" class="card-title">自定义 5 位预设男主 SKU</h2>
+    <button class="btn subtle" onclick="document.getElementById('sku-dlg').close()">关闭</button>
   </div>
-  <div class="sec-sub">修改后自动保存在本机浏览器，后续每次话题加工都会直接套用你的真实产品男主人设。</div>
+  <p class="card-takeaway">修改后保存在本机浏览器，每次内容加工将自动套用你的真实产品男主。</p>
   <div class="edit-sku-grid" id="edit-sku-grid"></div>
   <div style="display:flex;justify-content:space-between;gap:8px">
-    <button class="btn" onclick="resetDefaultSkus()">恢复默认 5 位男主</button>
-    <button class="btn primary" onclick="saveSkuEdits()">保存人设</button>
+    <button class="btn" onclick="resetDefaultSkus()">恢复默认</button>
+    <button class="btn prominent" onclick="saveSkuEdits()">保存人设</button>
   </div>
 </dialog>
 
