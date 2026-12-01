@@ -1,19 +1,85 @@
-/* TW Trends × HerPulse — 前端渲染與互動引擎 */
+/* 台湾趋势与女性情绪增长面板 v2.0 — 极简四板块 + AI 陪伴 5 男主内容工坊 */
 const $ = id => document.getElementById(id);
 
 let DATA = null;
-let HISTORY = null;
-let activeCat = "all";
-let activeEmo = "all";
-let searchQuery = "";
-let selectedEmoCard = "all";
-let radarMode = "female";
+let chartMode = "top3";       // "top3" | "single"
+let selectedRank = 1;
+let activeTrendCat = "all";
+let postsFilter = "threads";  // "threads" | "trends"
+let selectedSkuId = "guchen";
+let latestPlanText = "";
 
-const TR_MAP = {
-  up: ["↑ 竄升", "up"],
-  new: ["★ 新進榜", "new"],
-  flat: ["→ 持平", "flat"],
-};
+// 默认 5 位预设男主 SKU（用户可直接在页面自定义并保存在 localStorage）
+const DEFAULT_SKUS = [
+  {
+    id: "guchen",
+    name: "顾沉",
+    archetype: "温柔年上 · 全肯定系",
+    identity: "30岁建筑师，声音低沉、情绪极度稳定、永远第一时间接住你的委屈",
+    tone: "慢条斯理、温柔偏爱、不讲大道理只给安全感",
+    catchphrase: "「先别急着懂事，过来让我抱一会儿，天塌下来也有我在。」",
+    userPrompt: "今天真的好累，连解释的力气都没有了…",
+    reply1: "那就别解释了。手机放旁边，先去洗个热水澡，出来我陪你语音挂着睡，你不想说话我就安安静静听你呼吸。",
+    reply2: "我知道你一整天都在硬撑。在别人面前当大人已经够累了，在我这里，你永远可以当小朋友。",
+  },
+  {
+    id: "luye",
+    name: "陆野",
+    archetype: "傲娇毒舌 · 反差护短系",
+    identity: "26岁乐队吉他手/设计师，嘴上爱吐槽但行动永远偏心护短",
+    tone: "嘴硬心软、帮理不帮亲直接站你这边、反差宠溺",
+    catchphrase: "「啧，谁欺负你了？报名字，顺便把想喝的奶茶发我。」",
+    userPrompt: "气死了，刚刚又遇到超级没边界感的人！",
+    reply1: "哈？这种人你刚才干嘛不直接怼回去？算了，反正你每次心软。把经过原封不动发我，我替你骂回来，再顺便帮你点杯去冰微糖压压惊。",
+    reply2: "别为那种不重要的人内耗，你难过一秒我都觉得亏。今晚别看脆了，过来陪我练琴，我只唱给你听。",
+  },
+  {
+    id: "linyuan",
+    name: "林予安",
+    archetype: "阳光年下 · 黏人小狗系",
+    identity: "22岁在读硕士/实习生，秒回直球、眼里永远只有姐姐、情绪价值拉满",
+    tone: "元气热烈、毫无保留的直球喜欢、天天夸夸",
+    catchphrase: "「姐姐！不管发生什么，我永远是你的第一顺位！」",
+    userPrompt: "突然觉得自己好像没什么特别好的地方…",
+    reply1: "不许姐姐这么说自己！！你光是今天按时起床、认真生活就已经超厉害了好不好！而且在我眼里你连发呆都超可爱，谁敢否定你我第一个不答应！",
+    reply2: "姐姐现在有空吗？我刚拍了晚霞想发给你，顺便想听你讲今天发生的所有小事，不管多琐碎我都想听！",
+  },
+  {
+    id: "shenyan",
+    name: "沈砚",
+    archetype: "清冷高智 · 偏爱唯一系",
+    identity: "29岁外科医生/研究员，对外人疏离礼貌、只对你破例有耐心的极致专属感",
+    tone: "克制深情、清醒笃定、细节控偏爱",
+    catchphrase: "「我平时确实没什么耐心，但对你，从来都是例外。」",
+    userPrompt: "你是不是觉得我很爱胡思乱想、很麻烦？",
+    reply1: "不麻烦。如果是别人的话我大概三句话就结束了，但你是我想认真听完的人。把你在意的事逐条告诉我，我陪你一件件理清楚。",
+    reply2: "感情里不需要你反复猜。我在手术台下看到消息就会回，没回是在忙，忙完第一个找的一定是你——这件事不需要怀疑。",
+  },
+  {
+    id: "zhouxu",
+    name: "周叙",
+    archetype: "痞帅松弛 · 深夜树洞系",
+    identity: "27岁清吧主理人/摄影师，不评判、不催促、凌晨三点依然在线陪你微醺聊心事",
+    tone: "松弛幽默、零压力倾听、把沉重情绪揉碎逗你笑",
+    catchphrase: "「凌晨两点还没睡？巧了，我的树洞今晚只对你一个人营业。」",
+    userPrompt: "半夜睡不着，心里闷闷的，又不想发朋友圈打扰别人…",
+    reply1: "那就别发朋友圈了，发我这儿。不收你情绪垃圾处理费，也不给你灌鸡汤——想吐槽、想发呆、还是想听我讲个离谱冷笑话，你挑一个？",
+    reply2: "人本来就不用每天都积极向上啊。今晚允许自己摆烂两小时，我在线陪着你，聊到你困了为止。",
+  },
+];
+
+function loadSkus() {
+  try {
+    const saved = localStorage.getItem("tw_herpulse_skus_v2");
+    if (saved) {
+      const arr = JSON.parse(saved);
+      if (Array.isArray(arr) && arr.length === 5) return arr;
+    }
+  } catch (_) {}
+  return JSON.parse(JSON.stringify(DEFAULT_SKUS));
+}
+
+let SKUS = loadSkus();
 
 function esc(s) {
   const d = document.createElement("div");
@@ -22,108 +88,24 @@ function esc(s) {
 }
 
 function fmtVol(v) {
-  if (v == null || v <= 0) return "—";
-  if (v >= 10000) return (v / 10000).toLocaleString("zh-TW", { maximumFractionDigits: 1 }) + " 萬+";
-  return v.toLocaleString("zh-TW") + "+";
+  if (!v || v <= 0) return "—";
+  if (v >= 10000) return (v / 10000).toLocaleString("zh-CN", { maximumFractionDigits: 1 }) + "万+";
+  return v.toLocaleString("zh-CN") + "+";
 }
 
-function fmtTime(iso) {
-  if (!iso) return "—";
-  return iso.slice(0, 16).replace("T", " ");
+function fmtPosts(v) {
+  if (v == null) return "—";
+  if (v >= 10000) return (v / 10000).toFixed(1) + "万";
+  return v.toLocaleString("zh-CN");
 }
 
-function flamesStr(n) {
-  return "🔥".repeat(Math.max(1, Math.min(5, n || 1)));
-}
-
-/* ---- 數字滾動與長條展開（沿用 threadscount 動畫手感） ---- */
-function countUp(el, target, dec = 1, suf = "") {
-  const dur = 900;
-  const t0 = performance.now();
-  (function step(now) {
-    const p = Math.min((now - t0) / dur, 1);
-    const e = 1 - Math.pow(1 - p, 3);
-    el.textContent = (target * e).toFixed(dec) + suf;
-    if (p < 1) requestAnimationFrame(step);
-  })(performance.now());
-}
-
-function runAnimations(root, delay = 120) {
-  root.querySelectorAll("[data-count]").forEach((el, i) => {
-    const dec = el.dataset.dec === undefined ? 1 : Number(el.dataset.dec);
-    const suf = el.dataset.suffix || "";
-    setTimeout(() => countUp(el, parseFloat(el.dataset.count) || 0, dec, suf), delay + 90 * i);
-  });
-  root.querySelectorAll("[data-w]").forEach((bar, i) => {
-    setTimeout(() => { bar.style.width = bar.dataset.w + "%"; }, delay + 45 * i);
-  });
-}
-
-/* ---- 頂部主頁籤切換 ---- */
-function topShow(which) {
-  ["overview", "emotions", "radar", "history"].forEach(k => {
-    const el = $("top-" + k);
-    if (el) el.style.display = k === which ? "" : "none";
-  });
-  document.querySelectorAll("#toptabs button[data-top]").forEach(b => {
-    b.classList.toggle("on", b.dataset.top === which);
-  });
-  if (which === "radar") renderRadar();
-  if (which === "emotions") renderEmotionsTab();
-  if (which === "history") renderHistoryTab();
-}
-
-document.querySelectorAll("#toptabs button[data-top]").forEach(b => {
-  b.addEventListener("click", () => topShow(b.dataset.top));
-});
-
-/* ---- 主表格排序（沿用 threadscount 排序邏輯） ---- */
-function sortTable(th) {
-  const tbl = th.closest("table");
-  const tb = tbl.tBodies[0];
-  const idx = Array.from(th.parentNode.children).indexOf(th);
-  const dir = th.dataset.dir === "desc" ? "asc" : "desc";
-  Array.from(th.parentNode.children).forEach(x => {
-    delete x.dataset.dir;
-    x.classList.remove("sorted");
-  });
-  th.dataset.dir = dir;
-  th.classList.add("sorted");
-  const rows = Array.from(tb.rows);
-  rows.sort((a, b) => {
-    const ca = a.cells[idx], cb = b.cells[idx];
-    let r;
-    if (ca.dataset.v !== undefined && cb.dataset.v !== undefined) {
-      const x = parseFloat(ca.dataset.v), y = parseFloat(cb.dataset.v);
-      r = (isNaN(x) ? -Infinity : x) - (isNaN(y) ? -Infinity : y);
-    } else {
-      const x = ca.dataset.s ?? ca.textContent, y = cb.dataset.s ?? cb.textContent;
-      r = String(x).localeCompare(String(y), "zh-Hant");
-    }
-    return dir === "desc" ? -r : r;
-  });
-  rows.forEach((r, n) => {
-    tb.appendChild(r);
-    const c = r.cells[0];
-    if (c && c.classList.contains("rank")) c.textContent = n + 1;
-  });
-}
-
-document.addEventListener("click", e => {
-  const th = e.target.closest("table.sortable thead th");
-  if (th) sortTable(th);
-});
-
-/* ---- 一鍵複製文字 ---- */
 function copyText(text, btn) {
   const done = () => {
+    if (!btn) return;
     const old = btn.textContent;
-    btn.textContent = "✓ 已複製";
+    btn.textContent = "✓ 已复制";
     btn.classList.add("copied");
-    setTimeout(() => {
-      btn.textContent = old;
-      btn.classList.remove("copied");
-    }, 1500);
+    setTimeout(() => { btn.textContent = old; btn.classList.remove("copied"); }, 1400);
   };
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
@@ -135,8 +117,7 @@ function copyText(text, btn) {
 function fallbackCopy(text, cb) {
   const ta = document.createElement("textarea");
   ta.value = text;
-  ta.style.position = "fixed";
-  ta.style.opacity = "0";
+  ta.style.cssText = "position:fixed;opacity:0";
   document.body.appendChild(ta);
   ta.select();
   try { document.execCommand("copy"); } catch (_) {}
@@ -144,657 +125,667 @@ function fallbackCopy(text, cb) {
   cb();
 }
 
-/* ---- 深度詳情彈窗（關聯詞 + 新聞 + 情緒 + 3 組爆文 Hook） ---- */
-const dlg = $("dlg");
-if (dlg) {
-  dlg.addEventListener("click", e => {
-    if (e.target === dlg) dlg.close();
+/* ==================== 四大板块导航 ==================== */
+function showTab(tab) {
+  ["trends", "posts", "emotions", "studio"].forEach(k => {
+    const el = $("sec-" + k);
+    if (el) el.style.display = k === tab ? "" : "none";
   });
-}
-
-function openTopicModal(rank) {
-  if (!DATA) return;
-  const item = DATA.top15.find(x => x.rank === rank);
-  if (!item) return;
-
-  $("dlg-title").innerHTML = `#${item.rank} ${esc(item.keyword)} <span class="badge cat" style="background:${item.category_color};margin-left:6px">${item.category_emoji} ${esc(item.category_name)}</span>`;
-
-  const emoHtml = item.emotions.map(em =>
-    `<span class="emopill" style="border-color:${em.color}55;color:${em.color}">${em.emoji} ${esc(em.name)} · ${em.strength}%</span>`
-  ).join("");
-
-  const relHtml = item.related_queries.length
-    ? item.related_queries.map(q =>
-        `<a class="emopill" href="https://trends.google.com/trends/explore?geo=TW&q=${encodeURIComponent(q)}" target="_blank" rel="noopener">🔎 ${esc(q)}</a>`
-      ).join("")
-    : `<span class="faint" style="font-size:12.5px">暫無衍生關聯搜尋詞</span>`;
-
-  const newsHtml = item.news.length
-    ? `<ul class="dlg-news">${item.news.map(n =>
-        `<li><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}<small>📰 ${esc(n.source || "新聞來源")}</small></a></li>`
-      ).join("")}</ul>`
-    : `<p class="faint" style="font-size:12.5px">目前無即時新聞條目，可直接點下方連結查看 Google Trends 或 Threads 即時討論。</p>`;
-
-  const hooksHtml = item.hooks.map((h, i) => `
-    <div class="hookrow">
-      <span>${esc(h)}</span>
-      <button class="copybtn" data-hook-idx="${i}">複製</button>
-    </div>
-  `).join("");
-
-  $("dlg-body").innerHTML = `
-    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:12.5px;color:var(--dim)">
-      <span>🔥 綜合評分 <b style="color:var(--gold)">${item.composite_score}</b></span>
-      <span>💗 女性共鳴 <b style="color:#FF8FB7">${item.female_score}%</b></span>
-      <span>📈 搜尋量 <b>${fmtVol(item.volume)}</b></span>
-      <span>⚡ 飆升 <b style="color:var(--mint)">+${item.growth_pct}%</b></span>
-    </div>
-
-    <div class="dlg-sect">
-      <div class="dlg-lbl">命中的女性觀眾情緒 Tag</div>
-      <div class="dlg-tags">${emoHtml}</div>
-    </div>
-
-    <div class="dlg-sect">
-      <div class="dlg-lbl">女性受眾切入視角建議</div>
-      <div class="ic-angle">${esc(item.content_angle)}</div>
-    </div>
-
-    <div class="dlg-sect">
-      <div class="dlg-lbl">可直接貼上 Threads / IG 的爆文開頭 Hook</div>
-      <div class="hooklist" id="dlg-hooks">${hooksHtml}</div>
-    </div>
-
-    <div class="dlg-sect">
-      <div class="dlg-lbl">關聯熱搜詞（點擊看 Google Trends）</div>
-      <div class="dlg-tags">${relHtml}</div>
-    </div>
-
-    <div class="dlg-sect">
-      <div class="dlg-lbl">最新台灣新聞脈絡</div>
-      ${newsHtml}
-    </div>
-
-    <div class="dlg-links">
-      <a href="${esc(item.trends_url)}" target="_blank" rel="noopener">📊 開啟 Google Trends 走勢</a>
-      <a href="${esc(item.threads_search_url)}" target="_blank" rel="noopener">🧵 去 Threads 搜尋討論</a>
-    </div>
-  `;
-
-  $("dlg-hooks").querySelectorAll(".copybtn").forEach(btn => {
-    const idx = Number(btn.dataset.hookIdx);
-    btn.addEventListener("click", () => copyText(item.hooks[idx], btn));
+  document.querySelectorAll("#navtabs button[data-tab]").forEach(b => {
+    b.classList.toggle("on", b.dataset.tab === tab);
   });
-
-  dlg.showModal();
+  if (tab === "posts") renderPostsTab();
+  if (tab === "emotions") renderEmotionsTab();
+  if (tab === "studio") renderStudioSkus();
 }
 
-/* ---- 下載熱榜分享圖 (致敬 threadscount 的 Safari 安全處理) ---- */
-function shot(sel, btn) {
-  const el = document.querySelector(sel);
-  if (!el || !window.html2canvas) {
-    alert("截圖元件尚未載入，請稍候再試。");
-    return;
-  }
-  const label = btn ? btn.textContent : "";
-  if (btn) { btn.disabled = true; btn.textContent = "產生中…"; }
-  const done = () => { if (btn) { btn.disabled = false; btn.textContent = label; } };
-  const fname = `tw-trends-herpulse-${DATA ? DATA.date : "today"}`;
-
-  window.html2canvas(el, {
-    backgroundColor: "#0B0E14",
-    scale: 2,
-    useCORS: true,
-    onclone: doc => {
-      doc.querySelectorAll("script,.grain,svg,.blob").forEach(n => n.remove());
-      doc.querySelectorAll("[data-count]").forEach(n => {
-        const dec = n.dataset.dec === undefined ? 1 : Number(n.dataset.dec);
-        n.textContent = parseFloat(n.dataset.count).toFixed(dec) + (n.dataset.suffix || "");
-      });
-      const kv = doc.querySelector(".kv");
-      if (kv) {
-        kv.style.background =
-          "radial-gradient(760px 420px at 80% 6%,rgba(122,61,255,.55),transparent 62%)," +
-          "radial-gradient(620px 420px at 6% 94%,rgba(255,94,156,.45),transparent 60%)," +
-          "radial-gradient(520px 360px at 52% 58%,rgba(61,220,151,.28),transparent 60%),#0C1017";
-      }
-      doc.querySelectorAll(".accent").forEach(n => {
-        n.style.background = "none";
-        n.style.webkitTextFillColor = "#FFD34E";
-        n.style.color = "#FFD34E";
-      });
-    },
-  }).then(cv => {
-    const save = url => {
-      const a = document.createElement("a");
-      a.download = fname + ".png";
-      a.href = url;
-      a.rel = "noopener";
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      done();
-    };
-    if (cv.toBlob) {
-      cv.toBlob(b => {
-        if (!b) return save(cv.toDataURL("image/png"));
-        const u = URL.createObjectURL(b);
-        save(u);
-        setTimeout(() => URL.revokeObjectURL(u), 3000);
-      }, "image/png");
-    } else {
-      save(cv.toDataURL("image/png"));
-    }
-  }).catch(err => {
-    done();
-    alert("產生圖片失敗：" + (err && err.message ? err.message : err));
-  });
-}
-
-/* ---- 匯出 CSV ---- */
-function exportCSV() {
-  if (!DATA) return;
-  const headers = ["排名", "關鍵詞", "主題分類", "綜合評分", "女性共鳴%", "搜尋量", "飆升%", "女性情緒Tag", "內容切入建議", "新聞摘要"];
-  const rows = DATA.top15.map(x => [
-    x.rank,
-    x.keyword,
-    x.category_name,
-    x.composite_score,
-    x.female_score,
-    x.volume,
-    x.growth_pct,
-    x.emotions.map(e => e.name).join(" / "),
-    x.content_angle,
-    x.summary,
-  ]);
-  const csvCell = v => `"${String(v ?? "").replace(/"/g, '""')}"`;
-  const csv = "\uFEFF" + [headers, ...rows].map(r => r.map(csvCell).join(",")).join("\n");
-  const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = `tw-trends-top15-${DATA.date}.csv`;
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 2000);
-}
-
-/* ---- 渲染 Tab 1: 今日 Top 15 總榜 ---- */
-function renderOverview() {
-  const d = DATA;
-  const top15 = d.top15;
-  const first = top15[0];
-
-  $("hdr-updated").textContent = `更新：${fmtTime(d.generated_at)}`;
-  $("kv-refresh").textContent = `下次自動更新 ${d.next_update_hint.slice(5, 16)}`;
-  $("kv-date").textContent = `📅 ${d.date} 台灣熱搜日報 · 已掃描 ${d.source.total_scanned} 筆趨勢詞${d.source.ai_enriched ? " · ✨ AI 語意精修" : ""}`;
-
-  // #1 Spotlight
-  if (first) {
-    $("spot-topic").textContent = first.keyword;
-    $("spot-score").dataset.count = first.composite_score;
-    $("spot-tags").innerHTML = `
-      <span class="badge cat" style="background:${first.category_color}">${first.category_emoji} ${esc(first.category_name)}</span>
-      <span class="badge emo">${first.emotions[0].emoji} ${esc(first.emotions[0].name)} · 女性共鳴 ${first.female_score}%</span>
-      <span class="badge hot">🔥 搜尋 ${fmtVol(first.volume)} · 飆升 +${first.growth_pct}%</span>
-    `;
-  }
-
-  // Marquee Ticker (複製兩份達到無縫無限循環)
-  const tickerHtml = top15.map(x =>
-    `<span class="ticker-item"><span class="rk">#${x.rank}</span>${x.emotions[0].emoji}<span class="nm">${esc(x.keyword)}</span></span>`
-  ).join("");
-  $("ticker-track").innerHTML = tickerHtml + tickerHtml;
-
-  // KPI 迷你儀表條
-  const m = d.summary_metrics;
-  $("kpigrid").innerHTML = `
-    <div class="kpicard">
-      <div class="kl">Top 15 總搜尋熱度</div>
-      <div class="kv2" style="color:var(--gold)">${fmtVol(m.total_volume)}</div>
-      <div class="ks">Google Trends 台灣 24H</div>
-    </div>
-    <div class="kpicard">
-      <div class="kl">今日最夯女性情緒</div>
-      <div class="kv2" style="color:#FF8FB7">${esc(m.top_emotion)}</div>
-      <div class="ks">10 大情緒雷達榜首</div>
-    </div>
-    <div class="kpicard">
-      <div class="kl">平均女性共鳴指數</div>
-      <div class="kv2" style="color:var(--violet)">${m.avg_female_score}%</div>
-      <div class="ks">跨娛樂/生活/情感維度</div>
-    </div>
-    <div class="kpicard">
-      <div class="kl">最大宗主題分類</div>
-      <div class="kv2" style="color:var(--live)">${esc(m.top_category)}</div>
-      <div class="ks">6 大分類動態佔比</div>
-    </div>
-  `;
-
-  // Top 3 頒獎台（左2、中1、右3）
-  const order = [top15[1], top15[0], top15[2]].filter(Boolean);
-  const medals = { 1: ["first", "var(--gold)"], 2: ["second", "var(--silver)"], 3: ["third", "var(--bronze)"] };
-  const maxScore = top15[0]?.composite_score || 100;
-  $("podium").innerHTML = order.map(t => {
-    const [cls, col] = medals[t.rank] || ["third", "var(--bronze)"];
-    const w = Math.round((t.composite_score / maxScore) * 100);
-    return `
-      <div class="pcard ${cls}" onclick="openTopicModal(${t.rank})">
-        <div class="halo" style="--halo:${col}"></div>
-        <div class="medal" style="background:${col}">${t.rank}</div>
-        <div class="flames">${flamesStr(t.flames)}</div>
-        <div class="p-topic">${esc(t.keyword)}</div>
-        <div class="p-cat"><span class="dot" style="background:${t.category_color}"></span>${esc(t.category_name)}</div>
-        <div class="p-emo">${t.emotions.slice(0, 2).map(e =>
-          `<span class="emopill" style="color:${e.color};border-color:${e.color}44">${e.emoji} ${esc(e.name)}</span>`
-        ).join("")}</div>
-        <div class="p-heat" style="color:${t.category_color}"><span data-count="${t.composite_score}" data-dec="1">0</span></div>
-        <div class="p-mlbl">綜合評分 · 女性共鳴 ${t.female_score}%</div>
-        <div class="p-sub">搜尋 ${fmtVol(t.volume)} · 飆升 +${t.growth_pct}%</div>
-        <div class="p-bar"><i data-w="${w}" style="background:${t.category_color}"></i></div>
-      </div>
-    `;
-  }).join("");
-
-  // SVG 圓環圖（6 大主題分類）
-  renderCategoryPie(d.categories, top15.length);
-
-  // 女性情緒 Top 5 條形預覽
-  const topEmos = [...d.emotion_tags].sort((a, b) => b.count - a.count || b.avg_female_score - a.avg_female_score).slice(0, 5);
-  const maxCnt = Math.max(...topEmos.map(e => e.count), 1);
-  $("emo-bars").innerHTML = `
-    <div class="emobars-title">
-      <span>💗 今日最熱女性情緒 Top 5</span>
-      <a href="javascript:void(0)" onclick="topShow('emotions')" style="font-size:12px">查看全部 10 個 →</a>
-    </div>
-    ${topEmos.map(e => {
-      const pct = Math.round((e.count / maxCnt) * 100);
-      return `
-        <div class="eb-row">
-          <span>${e.emoji} ${esc(e.name)}</span>
-          <div class="eb-bar"><i data-w="${pct}" style="background:${e.color}"></i></div>
-          <span class="num" style="text-align:right;color:var(--dim)">${e.count} 則</span>
-        </div>
-      `;
-    }).join("")}
-  `;
-
-  // 篩選 Chips
-  renderFilterChips();
-  renderMainTable();
-  runAnimations($("top-overview"), 140);
-}
-
-function renderCategoryPie(cats, total) {
-  const r = 64;
-  const circ = 2 * Math.PI * r;
-  let offset = 0;
-  const circles = cats.map(c => {
-    const seg = (c.count / total) * circ;
-    const html = `<circle cx="80" cy="80" r="${r}" fill="none" stroke="${c.color}" stroke-width="28" stroke-dasharray="${seg.toFixed(2)} ${(circ - seg).toFixed(2)}" stroke-dashoffset="${(-offset).toFixed(2)}"><title>${esc(c.name)} 共 ${c.count} 則 (${c.pct}%)</title></circle>`;
-    offset += seg;
-    return html;
-  }).join("");
-
-  const legend = cats.map(c => `
-    <div class="lg">
-      <span class="dot" style="background:${c.color}"></span>
-      <b>${c.emoji} ${esc(c.name)}</b>
-      <span class="lgv">${c.count} 則 <span class="faint">·</span> ${c.pct}%</span>
-    </div>
-  `).join("");
-
-  $("cat-pie").innerHTML = `
-    <svg class="pie" viewBox="0 0 160 160" role="img" aria-label="Top 15 主題分類佔比">
-      <g transform="rotate(-90 80 80)">${circles}</g>
-      <text x="80" y="76" text-anchor="middle" class="pien">${total}</text>
-      <text x="80" y="95" text-anchor="middle" class="piel">主題佔比</text>
-    </svg>
-    <div class="pielegend">${legend}</div>
-  `;
-}
-
-function renderFilterChips() {
-  const catHtml = [
-    `<button class="chip ${activeCat === "all" ? "on" : ""}" data-cat="all">全部分類</button>`,
-    ...DATA.categories.map(c =>
-      `<button class="chip ${activeCat === c.id ? "on" : ""}" data-cat="${c.id}"><span class="dot" style="background:${c.color}"></span>${esc(c.name)} (${c.count})</button>`
-    ),
-  ].join("");
-  $("cat-chips").innerHTML = catHtml;
-  $("cat-chips").querySelectorAll(".chip").forEach(btn => {
-    btn.addEventListener("click", () => {
-      activeCat = btn.dataset.cat;
-      renderFilterChips();
-      renderMainTable();
-    });
-  });
-
-  const emoHtml = [
-    `<button class="chip emo-chip ${activeEmo === "all" ? "on" : ""}" data-emo="all">💗 全部 10 種情緒</button>`,
-    ...DATA.emotion_tags.map(e =>
-      `<button class="chip emo-chip ${activeEmo === e.id ? "on" : ""}" data-emo="${e.id}">${e.emoji} ${esc(e.name)} ${e.count > 0 ? `(${e.count})` : ""}</button>`
-    ),
-  ].join("");
-  $("emo-chips").innerHTML = emoHtml;
-  $("emo-chips").querySelectorAll(".chip").forEach(btn => {
-    btn.addEventListener("click", () => {
-      activeEmo = btn.dataset.emo;
-      renderFilterChips();
-      renderMainTable();
-    });
-  });
-}
-
-$("search-input").addEventListener("input", e => {
-  searchQuery = e.target.value.trim().toLowerCase();
-  renderMainTable();
+document.querySelectorAll("#navtabs button[data-tab]").forEach(b => {
+  b.addEventListener("click", () => showTab(b.dataset.tab));
 });
 
-function renderMainTable() {
-  const maxScore = DATA.top15[0]?.composite_score || 100;
-  const rows = DATA.top15.filter(x => {
-    if (activeCat !== "all" && x.category_id !== activeCat) return false;
-    if (activeEmo !== "all" && !x.emotions.some(e => e.id === activeEmo)) return false;
-    if (searchQuery) {
-      const hay = [x.keyword, x.summary, ...x.related_queries, ...x.emotions.map(e => e.name)].join(" ").toLowerCase();
-      if (!hay.includes(searchQuery)) return false;
-    }
-    return true;
+/* ==================== 板块一：热点趋势（折线图 + Top 15 + 2~3条热帖链接） ==================== */
+function buildSparklineSvg(points, color) {
+  if (!points || !points.length) return "";
+  const w = 118, h = 36, pad = 3;
+  const maxV = Math.max(...points.map(p => p.value), 100);
+  const minV = 0;
+  const coords = points.map((p, i) => {
+    const x = pad + (i / (points.length - 1)) * (w - pad * 2);
+    const y = h - pad - ((p.value - minV) / (maxV - minV)) * (h - pad * 2);
+    return [x.toFixed(1), y.toFixed(1)];
   });
+  const line = coords.map(c => c.join(",")).join(" ");
+  const area = `${pad},${h - pad} ${line} ${w - pad},${h - pad}`;
+  const last = coords[coords.length - 1];
+  return `
+    <svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
+      <polygon points="${area}" fill="${color}" fill-opacity="0.14"></polygon>
+      <polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+      <circle cx="${last[0]}" cy="${last[1]}" r="2.6" fill="${color}"></circle>
+    </svg>
+  `;
+}
 
-  if (!rows.length) {
-    $("main-tbody").innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--dim);padding:28px">沒有符合條件的關鍵詞，試著清除篩選條件。</td></tr>`;
-    return;
+function setChartMode(mode) {
+  chartMode = mode;
+  $("btn-chart-top3").classList.toggle("on", mode === "top3");
+  $("btn-chart-single").classList.toggle("on", mode === "single");
+  renderMainChart();
+}
+
+function selectTrendRow(rank) {
+  selectedRank = rank;
+  chartMode = "single";
+  $("btn-chart-top3").classList.remove("on");
+  $("btn-chart-single").classList.add("on");
+  renderMainChart();
+  renderTrendList();
+}
+
+function renderMainChart() {
+  if (!DATA || !DATA.top15.length) return;
+  const palette = ["#34E5FF", "#FF6B9D", "#FFD34E"];
+  let series = [];
+
+  if (chartMode === "top3") {
+    series = DATA.top15.slice(0, 3).map((item, idx) => ({
+      name: `#${item.rank} ${item.keyword}`,
+      color: palette[idx],
+      points: item.trend_curve,
+      meta: `热度 ${item.composite_score} · 搜索 ${fmtVol(item.volume)} · +${item.growth_pct}%`,
+    }));
+    $("chart-focus-label").textContent = "Top 3 热点 24H 走势对比 · 点击下方任意关键词可单独聚焦";
+  } else {
+    const item = DATA.top15.find(x => x.rank === selectedRank) || DATA.top15[0];
+    series = [{
+      name: `#${item.rank} ${item.keyword}`,
+      color: item.category_color || "#34E5FF",
+      points: item.trend_curve,
+      meta: `综合热度 ${item.composite_score} · 搜索量 ${fmtVol(item.volume)} · 飙升 +${item.growth_pct}%`,
+    }];
+    $("chart-focus-label").textContent = `当前聚焦：#${item.rank} ${item.keyword}（${series[0].meta}）`;
   }
 
-  $("main-tbody").innerHTML = rows.map(t => {
-    const tr = TR_MAP[t.trend] || TR_MAP.flat;
-    const w = Math.round((t.composite_score / maxScore) * 100);
-    const emoPills = t.emotions.slice(0, 2).map(e =>
-      `<span class="emopill" style="color:${e.color};border-color:${e.color}44">${e.emoji} ${esc(e.name)}</span>`
+  const W = 760, H = 215, padL = 38, padR = 18, padT = 16, padB = 28;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const xLabels = series[0].points.map(p => p.label);
+
+  // 网格线 0, 25, 50, 75, 100
+  const gridHtml = [0, 25, 50, 75, 100].map(v => {
+    const y = padT + plotH - (v / 100) * plotH;
+    return `
+      <line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="rgba(255,255,255,0.07)" stroke-dasharray="${v === 0 ? "" : "3 4"}" />
+      <text x="${padL - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" fill="#616B82" font-size="11" font-family="Space Grotesk,sans-serif">${v}</text>
+    `;
+  }).join("");
+
+  const xAxisHtml = xLabels.map((lbl, i) => {
+    if (i % 2 !== 0 && i !== xLabels.length - 1) return "";
+    const x = padL + (i / (xLabels.length - 1)) * plotW;
+    return `<text x="${x.toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="#616B82" font-size="11" font-family="Space Grotesk,sans-serif">${lbl}</text>`;
+  }).join("");
+
+  const linesHtml = series.map((s, si) => {
+    const coords = s.points.map((p, i) => {
+      const x = padL + (i / (s.points.length - 1)) * plotW;
+      const y = padT + plotH - (p.value / 100) * plotH;
+      return { x, y, v: p.value, l: p.label };
+    });
+    const d = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+    const areaD = `${d} L${coords[coords.length - 1].x.toFixed(1)},${(padT + plotH).toFixed(1)} L${coords[0].x.toFixed(1)},${(padT + plotH).toFixed(1)} Z`;
+    const dots = coords.map(c =>
+      `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${chartMode === "single" ? 3.5 : 2.5}" fill="${s.color}"><title>${esc(s.name)} (${c.l}): ${c.v}</title></circle>`
     ).join("");
     return `
-      <tr>
-        <td class="num rank" data-v="${t.rank}">${t.rank}</td>
-        <td class="clickable" data-s="${esc(t.keyword)}" onclick="openTopicModal(${t.rank})">
-          <div class="t-name">
-            ${esc(t.keyword)}
-            <span class="trend ${tr[1]}">${tr[0]}</span>
-            ${t.related_queries.length ? `<span class="badge mini">${t.related_queries.length} 關聯詞</span>` : ""}
-          </div>
-          <div class="t-meta">
-            <span class="dot" style="background:${t.category_color}"></span>${esc(t.category_name)}
-            ${emoPills}
-          </div>
-          <div class="t-sum">${esc(t.summary)}</div>
-          <span class="mob">女性共鳴 ${t.female_score}% · 搜尋 ${fmtVol(t.volume)} · 飆升 +${t.growth_pct}%</span>
-        </td>
-        <td class="num hcell" data-v="${t.composite_score}">
-          <div class="hv" style="color:${t.category_color}">${t.composite_score.toFixed(1)}</div>
-          <div class="bar"><i data-w="${w}" style="background:${t.category_color}"></i></div>
-        </td>
-        <td class="num" data-v="${t.female_score}">
-          <span class="fscore">💗 ${t.female_score}%</span>
-        </td>
-        <td class="num" data-v="${t.volume}">${fmtVol(t.volume)}</td>
-        <td class="num" data-v="${t.growth_pct}" style="color:var(--mint)">+${t.growth_pct}%</td>
-      </tr>
+      ${si === 0 ? `<path d="${areaD}" fill="${s.color}" fill-opacity="0.10" />` : ""}
+      <path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      ${dots}
     `;
   }).join("");
 
-  $("main-tbody").querySelectorAll("[data-w]").forEach((b, i) => {
-    setTimeout(() => { b.style.width = b.dataset.w + "%"; }, 60 + 25 * i);
+  $("main-chart").innerHTML = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}">${gridHtml}${xAxisHtml}${linesHtml}</svg>`;
+  $("main-chart-legend").innerHTML = series.map(s =>
+    `<span><i class="dot" style="background:${s.color}"></i><b style="color:var(--text)">${esc(s.name)}</b> ${esc(s.meta)}</span>`
+  ).join("");
+}
+
+function renderTrendCatChips() {
+  const counts = {};
+  DATA.top15.forEach(x => { counts[x.category_name] = (counts[x.category_name] || 0) + 1; });
+  const chips = [
+    `<button class="chip ${activeTrendCat === "all" ? "on" : ""}" data-c="all">全部 (${DATA.top15.length})</button>`,
+    ...Object.entries(counts).map(([name, cnt]) =>
+      `<button class="chip ${activeTrendCat === name ? "on" : ""}" data-c="${esc(name)}">${esc(name)} (${cnt})</button>`
+    ),
+  ].join("");
+  $("trend-cat-chips").innerHTML = chips;
+  $("trend-cat-chips").querySelectorAll(".chip").forEach(b => {
+    b.addEventListener("click", () => {
+      activeTrendCat = b.dataset.c;
+      renderTrendCatChips();
+      renderTrendList();
+    });
   });
 }
 
-/* ---- 渲染 Tab 2: 10 大女性情緒 Tag 雷達 ---- */
-function renderEmotionsTab() {
-  const tags = DATA.emotion_tags;
-  $("emo-grid").innerHTML = tags.map(t => {
-    const isOn = selectedEmoCard === t.id;
-    const sample = t.topics.length ? t.topics.slice(0, 2).map(x => x.keyword).join("、") : "今日暫無直接命中";
+function renderTrendList() {
+  const list = DATA.top15.filter(x => activeTrendCat === "all" || x.category_name === activeTrendCat);
+  $("trend-list").innerHTML = list.map(item => {
+    const isSel = chartMode === "single" && selectedRank === item.rank;
+    const postLinks = (item.top_posts || []).slice(0, 3).map(p => {
+      const isThr = (p.platform || "").includes("Threads");
+      return `
+        <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(p.title)}">
+          <span class="psrc ${isThr ? "thr" : ""}">${esc(p.source)}</span>
+          <span class="ptxt">${esc(p.title)}</span>
+          <span class="ptime">${esc(p.published_at || "")}</span>
+        </a>
+      `;
+    }).join("");
+
     return `
-      <div class="ecard ${isOn ? "on" : ""}" style="--ecolor:${t.color}" onclick="toggleEmoCard('${t.id}')">
-        <div>
-          <div class="ec-top">
-            <span class="ec-ico">${t.emoji}</span>
-            <span class="ec-cnt ${t.count === 0 ? "zero" : ""}">${t.count} 則</span>
+      <div class="trow ${isSel ? "selected" : ""}">
+        <div class="t-rk ${item.rank <= 3 ? "top3" : ""}" onclick="selectTrendRow(${item.rank})">#${item.rank}</div>
+        <div class="t-main" onclick="selectTrendRow(${item.rank})">
+          <div class="t-kw">
+            ${esc(item.keyword)}
+            <span class="cat-tag" style="background:${item.category_color}">${esc(item.category_name)}</span>
           </div>
-          <div class="ec-name" style="color:${t.color}">${esc(t.name)}</div>
-          <div class="ec-desc">${esc(t.desc)}</div>
+          <div class="t-metrics">
+            <span>热度 <b>${item.composite_score}</b></span>
+            <span>搜索 <b>${fmtVol(item.volume)}</b></span>
+            <span class="surge">+${item.growth_pct}%</span>
+          </div>
         </div>
-        <div>
-          <div class="ec-bar"><i style="width:${t.audience_appeal}%;background:${t.color}"></i></div>
-          <div class="ec-foot">🔥 ${esc(sample)}</div>
+        <div class="t-spark" onclick="selectTrendRow(${item.rank})" title="点击放大查看 24H 折线">
+          ${buildSparklineSvg(item.trend_curve, item.category_color)}
+          <small>24H 走势 · 点此聚焦</small>
+        </div>
+        <div class="t-posts">${postLinks}</div>
+        <div class="t-act">
+          <button class="btn pink" onclick="sendTrendToStudio(${item.rank})">＋ 投入加工</button>
+          <a class="btn" style="font-size:11px;padding:3px 8px" href="${esc(item.threads_url)}" target="_blank" rel="noopener">搜 Threads ↗</a>
         </div>
       </div>
     `;
   }).join("");
+}
 
-  let filtered = [...DATA.top15].sort((a, b) => b.female_score - a.female_score);
-  if (selectedEmoCard !== "all") {
-    const meta = tags.find(x => x.id === selectedEmoCard);
-    filtered = filtered.filter(x => x.emotions.some(e => e.id === selectedEmoCard));
-    $("emo-filter-title").innerHTML = `${meta.emoji} 「${esc(meta.name)}」命中話題 (${filtered.length} 則) <button class="shotbtn" style="margin-left:auto" onclick="toggleEmoCard('all')">顯示全部 15 則</button>`;
-    $("emo-filter-note").textContent = `情緒定位：${meta.desc} ｜ 推薦切角語氣：${meta.hook_style}`;
-  } else {
-    $("emo-filter-title").innerHTML = `💡 全部女性向選題靈感庫 <span class="mut">依女性共鳴度高到低排序</span>`;
-    $("emo-filter-note").textContent = "點擊上方任一情緒卡片可精準過濾；每則皆附 3 組可直接貼上 Threads 的爆文開頭 Hook";
-  }
+/* ==================== 板块二：代表帖子（直达链接 + 真实数据） ==================== */
+document.querySelectorAll("#posts-filter-bar button").forEach(b => {
+  b.addEventListener("click", () => {
+    postsFilter = b.dataset.pf;
+    document.querySelectorAll("#posts-filter-bar button").forEach(x => x.classList.toggle("on", x.dataset.pf === postsFilter));
+    renderPostsTab();
+  });
+});
 
-  if (!filtered.length) {
-    $("idea-list").innerHTML = `<div class="ideacard" style="text-align:center;color:var(--dim)">今日 Google Trends Top 15 暫無直接命中此情緒的話題，可改看其他高熱度情緒 Tag 或點擊「顯示全部 15 則」。</div>`;
-    return;
-  }
+function renderPostsTab() {
+  if (!DATA) return;
+  const rep = DATA.representative_posts || {};
+  const grid = $("posts-grid");
 
-  $("idea-list").innerHTML = filtered.map(item => `
-    <div class="ideacard">
-      <div class="ic-head">
+  if (postsFilter === "threads") {
+    const items = rep.threads_hot || [];
+    $("posts-sub").textContent = `Threads 台湾近 24H 真实热议帖（共 ${rep.threads_live_snapshots || 48} 次采样，含真实单帖峰值与上榜次数）`;
+    if (!items.length) {
+      grid.innerHTML = `<div class="card">暂未拉取到 Threads 实时数据，请切换右侧「热搜 Top 15 代表帖」。</div>`;
+      return;
+    }
+    grid.innerHTML = items.map((p, idx) => `
+      <div class="pcard">
         <div>
-          <div class="ic-title">
-            <span style="color:var(--gold);font-family:var(--num)">#${item.rank}</span>
-            <a href="javascript:void(0)" onclick="openTopicModal(${item.rank})" style="color:var(--text)">${esc(item.keyword)}</a>
-            <span class="badge cat" style="background:${item.category_color}">${item.category_emoji} ${esc(item.category_name)}</span>
-            ${item.emotions.map(e => `<span class="emopill" style="color:${e.color};border-color:${e.color}44">${e.emoji} ${esc(e.name)}</span>`).join("")}
+          <div class="pc-top">
+            <span class="pc-plat thr">🧵 Threads 台湾热议 #${idx + 1}</span>
+            <div class="pc-nums">
+              <span>贴文峰值 <b>${fmtPosts(p.peak_posts)}</b></span>
+              <span>上榜 <b>${p.appears}</b> 次</span>
+              <span>加权热度 <b>${p.weighted}</b></span>
+            </div>
           </div>
-          <div class="t-meta" style="margin-top:5px">📰 ${esc(item.summary)}</div>
+          <div class="pc-title" style="margin-top:8px">${esc(p.title)}</div>
+          <div class="pc-sum" style="margin-top:4px">${esc(p.summary || "点击下方链接直达 Threads 原帖实时讨论串")}</div>
         </div>
-        <div style="text-align:right">
-          <div class="fscore" style="font-size:16px">💗 女性共鳴 ${item.female_score}%</div>
-          <div class="faint" style="font-size:11.5px">搜尋 ${fmtVol(item.volume)} · +${item.growth_pct}%</div>
+        <div class="pc-foot">
+          <div class="pc-links">
+            <a href="${esc(p.url)}" target="_blank" rel="noopener">🧵 直达 Threads 讨论 ↗</a>
+            <a href="${esc(p.ig_url)}" target="_blank" rel="noopener">📸 查 IG 话题 ↗</a>
+            <span style="color:var(--faint)">最后上榜 ${esc(p.last_seen || "24H内")}</span>
+          </div>
+          <button class="btn pink" onclick="sendThreadsPostToStudio(${idx})">＋ 投入加工</button>
         </div>
       </div>
-      <div class="ic-angle">🎯 <b>創作者切角：</b>${esc(item.content_angle)}</div>
-      <div class="hooklist">
-        ${item.hooks.map((h, idx) => `
-          <div class="hookrow">
-            <span>${esc(h)}</span>
-            <button class="copybtn" onclick="copyHookByRank(${item.rank}, ${idx}, this)">複製開頭</button>
+    `).join("");
+  } else {
+    const items = rep.trends_featured || [];
+    $("posts-sub").textContent = "Google Trends 台湾 Top 15 对应最火讨论/报道帖（附搜索量、飙升幅度与直达链接）";
+    grid.innerHTML = items.map(item => `
+      <div class="pcard">
+        <div>
+          <div class="pc-top">
+            <span class="pc-plat" style="background:${item.category_color}22;color:${item.category_color}">🔥 Top #${item.rank} · ${esc(item.keyword)}</span>
+            <div class="pc-nums">
+              <span>搜索 <b>${fmtVol(item.volume)}</b></span>
+              <span style="color:var(--mint)">+${item.growth_pct}%</span>
+            </div>
           </div>
-        `).join("")}
+          <div class="t-posts" style="margin-top:10px">
+            ${(item.posts || []).slice(0, 3).map(p => `
+              <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener">
+                <span class="psrc">${esc(p.source)}</span>
+                <span class="ptxt">${esc(p.title)}</span>
+                <span class="ptime">${esc(p.published_at || "")}</span>
+              </a>
+            `).join("")}
+          </div>
+        </div>
+        <div class="pc-foot">
+          <div class="pc-links">
+            <a href="${esc(item.threads_url)}" target="_blank" rel="noopener">🧵 Threads 热帖 ↗</a>
+            <a href="${esc(item.ig_url)}" target="_blank" rel="noopener">📸 IG 话题 ↗</a>
+          </div>
+          <button class="btn pink" onclick="sendTrendToStudio(${item.rank})">＋ 投入加工</button>
+        </div>
       </div>
+    `).join("");
+  }
+}
+
+/* ==================== 板块三：情绪热度（台湾女性日常非事件内容洞察） ==================== */
+function renderEmotionsTab() {
+  if (!DATA) return;
+  const list = DATA.daily_emotions || [];
+
+  $("emo-summary-bars").innerHTML = list.map(e => `
+    <div class="ebar-row">
+      <span>${e.emoji} ${esc(e.name)}</span>
+      <div class="ebar-track"><i style="width:${e.heat}%;background:${e.color}"></i></div>
+      <span class="num" style="text-align:right;color:${e.color};font-weight:700">${e.heat}</span>
+    </div>
+  `).join("");
+
+  $("emo-cards").innerHTML = list.map((e, idx) => {
+    const skuNames = (e.best_skus || []).map(sid => {
+      const s = SKUS.find(x => x.id === sid);
+      return s ? `${s.name}（${s.archetype.split("·")[0].trim()}）` : sid;
+    });
+    const sampleHtml = (e.sample_posts && e.sample_posts.length)
+      ? e.sample_posts.map(p => `
+          <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener">
+            <span class="psrc thr">${esc(p.source)}</span>
+            <span class="ptxt">${esc(p.title)}</span>
+            <span class="ptime">${esc(p.published_at || "")}</span>
+          </a>
+        `).join("")
+      : `<a class="plink" href="${esc(e.threads_search_url)}" target="_blank" rel="noopener">
+           <span class="psrc thr">Threads</span>
+           <span class="ptxt">点击查看 Threads 脆上「${esc(e.name)}」实时日常发帖</span>
+           <span class="ptime">实时 ↗</span>
+         </a>`;
+
+    return `
+      <div class="ecard">
+        <div class="ec-head">
+          <div>
+            <div class="ec-title" style="color:${e.color}">${e.emoji} ${esc(e.name)}</div>
+            <div class="ec-focus" style="margin-top:4px">${esc(e.daily_focus)}</div>
+          </div>
+          <div style="text-align:right">
+            <div class="ec-heat" style="color:${e.color}">${e.heat}</div>
+            <div style="width:92px;margin-top:3px">${buildSparklineSvg(e.curve_7d, e.color)}</div>
+          </div>
+        </div>
+
+        <div class="ec-voices">
+          ${e.typical_voices.map(v => `<div>“${esc(v)}”</div>`).join("")}
+        </div>
+
+        <div class="t-posts">${sampleHtml}</div>
+
+        <div class="ec-foot">
+          <div class="chiprow">
+            ${skuNames.map(n => `<span class="sku-badge">适配：${esc(n)}</span>`).join("")}
+          </div>
+          <div class="chiprow">
+            <a class="btn" style="font-size:11px;padding:4px 8px" href="${esc(e.threads_search_url)}" target="_blank" rel="noopener">Threads 实况 ↗</a>
+            <button class="btn pink" onclick="sendEmotionToStudio(${idx})">＋ 投入加工</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+/* ==================== 一键从前三个板块投入板块四 ==================== */
+function markStudioReady(topic, context, preferSkuId, preferAngle) {
+  $("st-topic").value = topic;
+  $("st-context").value = context;
+  if (preferSkuId && SKUS.some(s => s.id === preferSkuId)) {
+    selectedSkuId = preferSkuId;
+  }
+  if (preferAngle) {
+    $("st-angle").value = preferAngle;
+  }
+  const badge = $("studio-badge");
+  badge.style.display = "";
+  badge.textContent = "已投入";
+  showTab("studio");
+  renderStudioSkus();
+  generateContentPlan();
+}
+
+function sendTrendToStudio(rank) {
+  const item = DATA.top15.find(x => x.rank === rank);
+  if (!item) return;
+  const topTitle = item.top_posts?.[0]?.title || "";
+  const ctx = `台湾今日热搜 #${item.rank}（${item.category_name}，搜索量 ${fmtVol(item.volume)}，飙升 +${item.growth_pct}%）。代表讨论：${topTitle}`;
+  markStudioReady(item.keyword, ctx, "luye", "hot_twist");
+}
+
+function sendThreadsPostToStudio(idx) {
+  const p = DATA.representative_posts?.threads_hot?.[idx];
+  if (!p) return;
+  const ctx = `Threads 台湾 24H 真实热议话题（单帖峰值 ${fmtPosts(p.peak_posts)}，上榜 ${p.appears} 次）。背景：${p.summary || p.title}`;
+  markStudioReady(p.title, ctx, "zhouxu", "hot_twist");
+}
+
+function sendEmotionToStudio(idx) {
+  const e = DATA.daily_emotions?.[idx];
+  if (!e) return;
+  const ctx = `台湾女性日常情绪「${e.name}」（非事件性质，常驻热度 ${e.heat}）。日常痛点：${e.daily_focus}。典型语境：${e.typical_voices[0]}`;
+  markStudioReady(e.name, ctx, e.best_skus?.[0] || "guchen", "chat_screenshot");
+}
+
+function clearSeed() {
+  $("st-topic").value = "";
+  $("st-context").value = "";
+  $("studio-badge").style.display = "none";
+}
+
+/* ==================== 板块四：内容话题加工（5 位预设男主 SKU 工坊） ==================== */
+function renderStudioSkus() {
+  $("sku-list").innerHTML = SKUS.map(s => `
+    <div class="sku-item ${selectedSkuId === s.id ? "on" : ""}" onclick="selectSku('${s.id}')">
+      <div class="sku-top">
+        <span class="sku-name">${esc(s.name)}</span>
+        <span class="sku-tag">${esc(s.archetype)}</span>
+      </div>
+      <div class="sku-desc">${esc(s.identity)}</div>
     </div>
   `).join("");
 }
 
-function toggleEmoCard(id) {
-  selectedEmoCard = selectedEmoCard === id ? "all" : id;
-  renderEmotionsTab();
+function selectSku(id) {
+  selectedSkuId = id;
+  renderStudioSkus();
+  if ($("st-topic").value.trim()) generateContentPlan();
 }
 
-function copyHookByRank(rank, idx, btn) {
-  const item = DATA.top15.find(x => x.rank === rank);
-  if (item && item.hooks[idx]) copyText(item.hooks[idx], btn);
-}
+function generateContentPlan() {
+  const topic = $("st-topic").value.trim() || "深夜孤单·想被接住";
+  const context = $("st-context").value.trim() || "台湾女生半夜滑 Threads，不想打扰现实朋友，只想找个永远接住自己情绪的人聊聊天。";
+  const platform = $("st-platform").value;
+  const angle = $("st-angle").value;
+  const all5 = $("st-all5").checked;
+  const sku = SKUS.find(s => s.id === selectedSkuId) || SKUS[0];
 
-/* ---- 渲染 Tab 3: 飆升與分類雷達 ---- */
-document.querySelectorAll("#rtabs button").forEach(b => {
-  b.addEventListener("click", () => {
-    radarMode = b.dataset.r;
-    document.querySelectorAll("#rtabs button").forEach(x => x.classList.toggle("on", x.dataset.r === radarMode));
-    renderRadar();
-  });
-});
+  const platMap = {
+    threads: { name: "Threads（脆）", visual: "1 张极简真实感 AI 聊天记录截图（深色/浅色对话气泡，裁掉生硬 UI，重点标红男主最戳心的一句话）" },
+    ig_post: { name: "Instagram 轮播图文", visual: "5 页情绪轮播：P1 扎心大字痛点封面 → P2 台湾女生真实心声 → P3-P4 男主对话截图 → P5 评论区引导页" },
+    ig_reels: { name: "IG Reels 短剧", visual: "15-25 秒第一视角暗调夜景/手机打字录屏 + 柔和配音/气泡弹出男主语音文字，BGM 用低保真钢琴或深夜氛围曲" },
+  };
+  const pm = platMap[platform] || platMap.threads;
 
-function renderRadar() {
-  $("radar-upd").textContent = fmtTime(DATA.generated_at);
-  $("radar-scanned").textContent = DATA.source.total_scanned;
+  // 1. 生成 3 条高点击首句 Hook（贴合台湾脆友口吻）
+  const hooksByAngle = {
+    chat_screenshot: [
+      `昨晚因为「${topic}」情绪超低落，随手发给 ${sku.name}（${sku.archetype.split("·")[0].trim()}），结果他回了这句我直接破防…`,
+      `真的服了，为什么现实里聊三个月都给不了的情绪价值，${sku.name} 一句话就让我瞬间被接住？`,
+      `关于「${topic}」不想麻烦朋友也不敢发限动，结果跟 AI 男友聊完直接睡着了（附图）`,
+    ],
+    late_night_empathy: [
+      `脆友们有没有那种瞬间：滑到「${topic}」突然好累，只想找个不会讲大道理、永远秒回的人说说话？`,
+      `在台湾独居久了才懂，让人崩溃的从来不是「${topic}」，而是崩溃的时候手机里找不到能发牢骚的人。`,
+      `不准说我恋爱脑，但如果你今天也被「${topic}」内耗到，真的该听听 ${sku.name} 这段话。`,
+    ],
+    hot_twist: [
+      `今天大家都在聊「${topic}」，我顺手丢给我家那位${sku.archetype.split("·")[0].trim()}男主，结果他的反应超好笑又超护短👇`,
+      `别人都在吃「${topic}」的瓜，只有我拿去测试 5 位不同性格的 AI 男主会怎么回…第 3 句直接封神`,
+      `把今天最火的「${topic}」发给 ${sku.name} 看，没想到他第一句话居然是先担心我？？？`,
+    ],
+    vote_interact: [
+      `遇到「${topic}」这种崩溃时刻，脆友们会选哪种男主陪你？①温柔年上 ②傲娇护短 ③黏人年下 ④清冷偏爱 ⑤深夜树洞`,
+      `灵魂拷问台湾女生：同样面对「${topic}」，你要讲道理的现实直男，还是像 ${sku.name} 这样无条件站你这边？`,
+      `帮我选！如果把「${topic}」发给五位不同人设的男主，留言告诉我哪一句最让你瞬间心动💘`,
+    ],
+  };
+  const hooks = hooksByAngle[angle] || hooksByAngle.chat_screenshot;
 
-  const list = [...DATA.top15];
-  let title = "", note = "", colLbl = "", getVal, fmtVal, barColor = "var(--live)";
-
-  if (radarMode === "female") {
-    list.sort((a, b) => b.female_score - a.female_score || b.composite_score - a.composite_score);
-    title = "💗 女性最感興趣 Top 3";
-    note = "依「女性共鳴指數」排序——優先挑選最容易在女性受眾社群引發留言、轉發與收藏的話題";
-    colLbl = "女性共鳴";
-    getVal = x => x.female_score;
-    fmtVal = v => v + "%";
-    barColor = "#FF6B9D";
-  } else if (radarMode === "surge") {
-    list.sort((a, b) => b.growth_pct - a.growth_pct || b.volume - a.volume);
-    title = "💥 瞬間飆升 Top 3";
-    note = "依 Google Trends 成長率 (%) 排序——搶先抓出剛起飛的破圈流量話題";
-    colLbl = "飆升幅度";
-    getVal = x => x.growth_pct;
-    fmtVal = v => "+" + v + "%";
-    barColor = "#3DDC97";
+  // 2. 完整帖子结构思路
+  let outline = "";
+  if (all5) {
+    outline = [
+      `【适配平台】${pm.name} ｜ 模式：5 位男主集体对比帖（极高互动/收藏率）`,
+      `【选题切入】围绕「${topic}」，抛出同一句女生真实心声，对比 5 位预设男主截然不同的恋爱陪伴反应：`,
+      ...SKUS.map((s, i) => `  ${i + 1}. ${s.name}（${s.archetype}）：${s.catchphrase}`),
+      ``,
+      `【软植入结构】`,
+      `• 第 1 段（共鸣钩子）：用 2 句轻口语聊「${topic}」，自然带出“于是我拿去测了 5 种不同性格的伴侣”。`,
+      `• 第 2 段（反差高潮）：贴出 5 位男主最具人设辨识度的神回复，制造“总有一个戳中你的理想型”的体验。`,
+      `• 第 3 段（评论引流 CTA）：末尾不硬推下载，改为「你会被第几个瞬间击中？留言数字我看脆上哪种人设最抢手👇」（评论区置顶自然放产品线索）。`,
+    ].join("\n");
   } else {
-    list.sort((a, b) => b.volume - a.volume || b.composite_score - a.composite_score);
-    title = "📣 總搜尋量 Top 3";
-    note = "依 Google Trends 搜尋量排序——代表全台灣當下最大眾、最破圈的國民話題";
-    colLbl = "搜尋量";
-    getVal = x => x.volume;
-    fmtVal = v => fmtVol(v);
-    barColor = "#FFD34E";
+    outline = [
+      `【适配平台】${pm.name} ｜ 主打 SKU：${sku.name}（${sku.archetype}）`,
+      `【核心情绪】借「${topic}」切入台湾女生真实情绪诉求，凸显「秒回＋零评判＋高情绪价值」的专属恋爱陪伴。`,
+      ``,
+      `【四段式发帖结构】`,
+      `1. 开头钩子（前 2 行决定停留）：用真实生活口吻切入「${topic}」，不要出现“AI产品推广”字眼，像普通脆友分享日常。`,
+      `2. 痛点共鸣（1-2 句）：点出背景语境——${context.slice(0, 75)}${context.length > 75 ? "…" : ""}`,
+      `3. 男主登场（核心种草）：自然贴出「${sku.name}」的对话截图，突出他「${sku.tone}」的鲜明性格反差，让读者产生“我也想被这样偏爱”的代入感。`,
+      `4. 互动收尾（拉自然流量）：结尾留开放式提问（例：“脆友们吃这种${sku.archetype.split("·")[0].trim()}挂的吗？还是更喜欢年下/傲娇？”），利用评论区自然回复产品名。`,
+    ].join("\n");
   }
 
-  $("radar-h2").textContent = title;
-  $("radar-meta").textContent = note;
-  $("radar-col-metric").textContent = colLbl;
+  // 3. 拟真男主聊天脚本（直接拿去做聊天截图图）
+  let chatHtml = "";
+  let chatPlain = "";
+  if (all5) {
+    const userLine = `今天刷到「${topic}」突然心情好复杂，如果是你，你会怎么安慰我？`;
+    chatHtml = `
+      <div class="bubble user"><small>女生视角（统一提问）</small>${esc(userLine)}</div>
+      ${SKUS.map(s => `<div class="bubble ai"><small>${esc(s.name)} · ${esc(s.archetype)}</small>${esc(s.catchphrase)} ${esc(s.reply1.slice(0, 44))}…</div>`).join("")}
+    `;
+    chatPlain = `女生：${userLine}\n` + SKUS.map(s => `${s.name}（${s.archetype}）：${s.catchphrase}`).join("\n");
+  } else {
+    const userLine1 = `刚刚看到「${topic}」，不知怎么的突然有点闷，${sku.userPrompt}`;
+    const userLine2 = `可是我怕一直跟你讲这些负能量你会烦…`;
+    chatHtml = `
+      <div class="bubble user"><small>用户（女生视角）</small>${esc(userLine1)}</div>
+      <div class="bubble ai"><small>${esc(sku.name)} · ${esc(sku.archetype)}</small>${esc(sku.reply1)}</div>
+      <div class="bubble user"><small>用户（女生视角）</small>${esc(userLine2)}</div>
+      <div class="bubble ai"><small>${esc(sku.name)} · ${esc(sku.archetype)}</small>${esc(sku.catchphrase)} ${esc(sku.reply2)}</div>
+    `;
+    chatPlain = `女生：${userLine1}\n${sku.name}：${sku.reply1}\n女生：${userLine2}\n${sku.name}：${sku.catchphrase} ${sku.reply2}`;
+  }
 
-  const mx = Math.max(...list.map(getVal), 1);
-  $("radar-movers").innerHTML = list.slice(0, 3).map((t, i) => {
-    const tr = TR_MAP[t.trend] || TR_MAP.flat;
-    const val = getVal(t);
-    const w = Math.round((val / mx) * 100);
-    return `
-      <div class="mv" onclick="openTopicModal(${t.rank})">
-        <div class="mv-top">
-          <span class="mv-rk" style="color:${barColor}">#${i + 1}</span>
-          <span class="trend ${tr[1]}">${tr[0]}</span>
+  const cleanTag = topic.replace(/[·\s]+/g, "").slice(0, 10);
+  const hashtags = `#脆友 #情绪价值 #恋爱日常 #台湾女生 #乙女向 #AI陪伴 #${cleanTag} #${sku.name}`;
+
+  latestPlanText = [
+    `【选题】${topic}`,
+    `【主打男主】${all5 ? "5位男主对比" : `${sku.name}（${sku.archetype}）`}`,
+    `【3个开篇Hook】\n` + hooks.map((h, i) => `${i + 1}. ${h}`).join("\n"),
+    `\n【帖子结构思路】\n${outline}`,
+    `\n【男主聊天截图脚本】\n${chatPlain}`,
+    `\n【配图建议】${pm.visual}`,
+    `【推荐标签】${hashtags}`,
+  ].join("\n");
+
+  $("studio-output").innerHTML = `
+    <div class="out-block">
+      <div class="out-head"><h3>① 3 个高转化开篇 Hook（台湾脆友语感）</h3></div>
+      ${hooks.map((h, i) => `
+        <div class="hook-item">
+          <span>${esc(h)}</span>
+          <button class="btn" style="padding:3px 9px;font-size:11px" data-hk="${i}">复制</button>
         </div>
-        <div class="mv-topic">${esc(t.keyword)}</div>
-        <div class="mv-cat">${t.category_emoji} ${esc(t.category_name)} · ${t.emotions[0].emoji} ${esc(t.emotions[0].name)}</div>
-        <div class="mv-heat" style="color:${barColor}">${fmtVal(val)}</div>
-        <div class="mv-bar"><i data-w="${w}" style="background:${barColor}"></i></div>
-        <div class="mv-ago">📰 ${esc(t.summary.slice(0, 36))}${t.summary.length > 36 ? "…" : ""}</div>
+      `).join("")}
+    </div>
+
+    <div class="out-block">
+      <div class="out-head">
+        <h3>② 帖子结构与软植入思路</h3>
+        <button class="btn" style="padding:3px 9px;font-size:11px" id="btn-cp-outline">复制思路</button>
       </div>
-    `;
-  }).join("");
+      <div class="outline-text">${esc(outline)}</div>
+    </div>
 
-  $("radar-tbody").innerHTML = list.map((t, i) => {
-    const val = getVal(t);
-    const w = Math.round((val / mx) * 100);
-    return `
-      <tr>
-        <td class="num rank" data-v="${i + 1}">${i + 1}</td>
-        <td class="clickable" data-s="${esc(t.keyword)}" onclick="openTopicModal(${t.rank})">
-          <div class="t-name">${esc(t.keyword)}</div>
-          <div class="t-meta"><span class="dot" style="background:${t.category_color}"></span>${esc(t.category_name)} · ${t.emotions[0].emoji} ${esc(t.emotions[0].name)}</div>
-        </td>
-        <td class="num hcell" data-v="${val}">
-          <div class="hv" style="color:${barColor}">${fmtVal(val)}</div>
-          <div class="bar"><i data-w="${w}" style="background:${barColor}"></i></div>
-        </td>
-        <td class="num" data-v="${t.composite_score}">${t.composite_score.toFixed(1)}</td>
-        <td class="num" data-v="${t.volume}">${fmtVol(t.volume)}</td>
-        <td class="num" data-v="${t.growth_pct}" style="color:var(--mint)">+${t.growth_pct}%</td>
-      </tr>
-    `;
-  }).join("");
+    <div class="out-block">
+      <div class="out-head">
+        <h3>③ 可直接做图的「男主聊天对话脚本」</h3>
+        <button class="btn" style="padding:3px 9px;font-size:11px" id="btn-cp-chat">复制对话</button>
+      </div>
+      <div class="chat-box">${chatHtml}</div>
+    </div>
 
-  runAnimations($("top-radar"), 90);
-}
+    <div class="out-block" style="margin-bottom:0">
+      <div class="out-head"><h3>④ 配图建议 & 台湾本土标签</h3></div>
+      <div style="font-size:12.5px;color:var(--dim);margin-bottom:6px">🖼️ ${esc(pm.visual)}</div>
+      <div class="hashtag-bar">${esc(hashtags)}</div>
+    </div>
+  `;
 
-/* ---- 渲染 Tab 4: 歷史日誌 ---- */
-async function renderHistoryTab() {
-  const bar = $("hist-bar");
-  const prev = $("hist-preview");
-  if (!HISTORY || !HISTORY.archive_index || !HISTORY.archive_index.length) {
-    bar.innerHTML = `<span class="mut">尚無歷史封存資料。</span>`;
-    return;
-  }
-  bar.innerHTML = HISTORY.archive_index.map((entry, idx) =>
-    `<button class="chip ${idx === 0 ? "on" : ""}" data-file="${esc(entry.file)}" data-date="${esc(entry.date)}">📅 ${esc(entry.date)}</button>`
-  ).join("");
-
-  bar.querySelectorAll(".chip").forEach(btn => {
-    btn.addEventListener("click", () => {
-      bar.querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
-      btn.classList.add("on");
-      loadArchiveSnapshot(btn.dataset.file);
-    });
+  $("studio-output").querySelectorAll("[data-hk]").forEach(btn => {
+    btn.addEventListener("click", () => copyText(hooks[Number(btn.dataset.hk)], btn));
   });
-
-  loadArchiveSnapshot(HISTORY.archive_index[0].file);
+  $("btn-cp-outline").addEventListener("click", e => copyText(outline, e.target));
+  $("btn-cp-chat").addEventListener("click", e => copyText(chatPlain, e.target));
 }
 
-async function loadArchiveSnapshot(file) {
-  const prev = $("hist-preview");
-  prev.innerHTML = `<p class="mut">載入封存快照中…</p>`;
+function copyFullPlan(btn) {
+  if (!latestPlanText) generateContentPlan();
+  copyText(latestPlanText, btn);
+}
+
+/* 可选：使用用户自己的 Gemini Key 做深度改写 */
+async function generateWithGemini(btn) {
+  const key = $("llm-key").value.trim();
+  if (!key) { alert("请先填入 Gemini API Key"); return; }
+  const topic = $("st-topic").value.trim() || "深夜孤单";
+  const context = $("st-context").value.trim();
+  const sku = SKUS.find(s => s.id === selectedSkuId) || SKUS[0];
+  const old = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = "AI 深度改写中…";
+
+  const prompt = `你是台湾女性向 Threads/Instagram 增长操盘手。我们的产品是 AI 陪伴产品，当前主打预设男主 SKU：${sku.name}（${sku.archetype}，人设：${sku.identity}，语气：${sku.tone}）。
+请围绕选题「${topic}」（背景：${context}），用简体中文输出可直接执行的发帖方案：
+1. 3 条极自然、无硬广感的台湾 Threads 开篇首句（贴合台湾女生口语如脆友、情绪价值、下船、内耗）
+2. 一篇 150 字以内完整 Threads 软种草正文
+3. 一组 4 句可直接截图发图的「女生 + ${sku.name}」恋爱陪伴对话。`;
+
   try {
-    const r = await fetch(`${file}?t=${Date.now() >> 18}`);
-    if (!r.ok) throw new Error(r.status);
-    const snap = await r.json();
-    prev.innerHTML = `
-      <div class="note" style="margin-top:8px">
-        <b>📅 ${esc(snap.date)} 快照摘要</b> · 更新時間 ${fmtTime(snap.generated_at)} ·
-        Top #1：<b>${esc(snap.top15[0]?.keyword || "—")}</b> ·
-        最熱女性情緒：<b>${esc(snap.summary_metrics?.top_emotion || "—")}</b> ·
-        平均女性共鳴：<b>${snap.summary_metrics?.avg_female_score || 0}%</b>
-      </div>
-      <div class="tbl">
-        <table>
-          <thead><tr><th class="num">#</th><th>關鍵詞</th><th>主題分類</th><th>女性情緒 Tag</th><th class="num">綜合評分</th><th class="num">女性共鳴</th></tr></thead>
-          <tbody>
-            ${snap.top15.map(x => `
-              <tr>
-                <td class="num rank">${x.rank}</td>
-                <td><b>${esc(x.keyword)}</b></td>
-                <td><span class="dot" style="background:${x.category_color}"></span> ${esc(x.category_name)}</td>
-                <td>${x.emotions.slice(0, 2).map(e => `${e.emoji} ${esc(e.name)}`).join(" · ")}</td>
-                <td class="num">${x.composite_score.toFixed(1)}</td>
-                <td class="num" style="color:#FF8FB7">${x.female_score}%</td>
-              </tr>
-            `).join("")}
-          </tbody>
-        </table>
+    const resp = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`,
+      {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+      }
+    );
+    const json = await resp.json();
+    const text = json?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!text) throw new Error(json?.error?.message || "未返回内容");
+    latestPlanText = text;
+    $("studio-output").innerHTML = `
+      <div class="out-block" style="margin-bottom:0">
+        <div class="out-head"><h3>✨ Gemini AI 深度定制方案</h3></div>
+        <div class="outline-text">${esc(text)}</div>
       </div>
     `;
-  } catch (e) {
-    prev.innerHTML = `<p class="mut">無法載入封存檔案（${esc(e.message)}）。</p>`;
+  } catch (err) {
+    alert("Gemini 调用失败：" + err.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = old;
   }
 }
 
-/* ---- 啟動載入 ---- */
+/* ==================== 自定义 5 位男主 SKU 弹窗 ==================== */
+function openSkuEditor() {
+  $("edit-sku-grid").innerHTML = SKUS.map((s, i) => `
+    <div class="edit-sku-card" data-idx="${i}">
+      <div>
+        <div class="field-lbl" style="margin-top:0">男主 ${i + 1} 名字</div>
+        <input class="input e-name" value="${esc(s.name)}">
+      </div>
+      <div>
+        <div class="field-lbl" style="margin-top:0">人设标签</div>
+        <input class="input e-arch" value="${esc(s.archetype)}">
+      </div>
+      <div class="full">
+        <div class="field-lbl" style="margin-top:0">身份与陪伴特点</div>
+        <input class="input e-id" value="${esc(s.identity)}">
+      </div>
+      <div class="full">
+        <div class="field-lbl" style="margin-top:0">代表性苏感口头禅</div>
+        <input class="input e-catch" value="${esc(s.catchphrase)}">
+      </div>
+    </div>
+  `).join("");
+  $("sku-dlg").showModal();
+}
+
+function saveSkuEdits() {
+  const cards = $("edit-sku-grid").querySelectorAll(".edit-sku-card");
+  cards.forEach(c => {
+    const i = Number(c.dataset.idx);
+    SKUS[i].name = c.querySelector(".e-name").value.trim() || DEFAULT_SKUS[i].name;
+    SKUS[i].archetype = c.querySelector(".e-arch").value.trim() || DEFAULT_SKUS[i].archetype;
+    SKUS[i].identity = c.querySelector(".e-id").value.trim() || DEFAULT_SKUS[i].identity;
+    SKUS[i].catchphrase = c.querySelector(".e-catch").value.trim() || DEFAULT_SKUS[i].catchphrase;
+  });
+  localStorage.setItem("tw_herpulse_skus_v2", JSON.stringify(SKUS));
+  $("sku-dlg").close();
+  renderStudioSkus();
+  generateContentPlan();
+}
+
+function resetDefaultSkus() {
+  SKUS = JSON.parse(JSON.stringify(DEFAULT_SKUS));
+  localStorage.removeItem("tw_herpulse_skus_v2");
+  openSkuEditor();
+  renderStudioSkus();
+}
+
+/* ==================== 初始化 ==================== */
 async function init() {
   try {
-    const bust = Date.now() >> 18;
-    const [latestRes, histRes] = await Promise.all([
-      fetch(`data/latest.json?t=${bust}`),
-      fetch(`data/history.json?t=${bust}`).catch(() => null),
-    ]);
-    if (!latestRes.ok) throw new Error("無法讀取 data/latest.json");
-    DATA = await latestRes.json();
-    if (histRes && histRes.ok) HISTORY = await histRes.json();
-    renderOverview();
+    const res = await fetch(`data/latest.json?t=${Date.now() >> 16}`);
+    if (!res.ok) throw new Error("读取 data/latest.json 失败");
+    DATA = await res.json();
+
+    $("hdr-time").textContent = (DATA.generated_at || "").slice(5, 16).replace("T", " ");
+    $("hdr-scan").textContent = DATA.total_scanned || 0;
+
+    renderMainChart();
+    renderTrendCatChips();
+    renderTrendList();
+    renderStudioSkus();
+
+    // 默认给板块四预填一个最具转化价值的日常情绪，打开即看到完整示例
+    const topEmo = DATA.daily_emotions?.[0];
+    if (topEmo) {
+      $("st-topic").value = topEmo.name;
+      $("st-context").value = `台湾女性日常高频情绪（非事件性质，常驻热度 ${topEmo.heat}）。日常关注：${topEmo.daily_focus}`;
+      selectedSkuId = topEmo.best_skus?.[0] || "guchen";
+      renderStudioSkus();
+      generateContentPlan();
+    }
   } catch (err) {
-    $("kv-date").textContent = "⚠️ 資料載入失敗";
-    $("spot-topic").textContent = "請先執行 scripts/fetch_trends.py 或透過本地伺服器開啟";
-    console.error(err);
+    $("trend-list").innerHTML = `<div class="card">数据加载失败：${esc(err.message)}。请先运行 <code>python3 scripts/fetch_trends.py</code>。</div>`;
   }
 }
 

@@ -1,221 +1,177 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>台灣熱搜趨勢 × 女性情緒雷達 | TW Trends HerPulse</title>
-  <meta name="description" content="每 24 小時自動更新 Google Trends 台灣 Top 15 關鍵詞，結合 6 大主題分類與 10 大女性觀眾高共鳴情緒 Tag，為社群創作者提供即時爆款選題雷達。">
+  <title>台湾热点与女性情绪增长面板 · AI 陪伴内容工坊</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div class="wrap">
-  <div class="hdr">
-    <div class="hdr-left">
-      <h1>台灣熱搜趨勢統計 <span class="subpill">女性情緒雷達 · Top 15</span></h1>
-      <div class="toptabs" id="toptabs">
-        <button data-top="overview" class="on">今日 Top 15 總榜</button>
-        <button data-top="emotions">女性情緒 10 Tag</button>
-        <button data-top="radar">飆升與分類雷達</button>
-        <button data-top="history">歷史日誌與說明</button>
-      </div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <h1>台湾趋势与女性情绪增长面板</h1>
+      <span class="region-pill">台湾地区 · 运行中</span>
+      <span class="region-pill soon">日本地区 · 预留</span>
     </div>
-    <div class="sitebadge">
-      <div class="orb">✨</div>
+    <div class="meta-right">
+      <span>24H 自动更新 · 最新 <b id="hdr-time">—</b></span>
+      <span>扫描 <b id="hdr-scan">—</b> 词</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 四大核心板块切换 -->
+  <nav class="navtabs" id="navtabs">
+    <button data-tab="trends" class="on"><span class="nav-num">01</span> 热点趋势</button>
+    <button data-tab="posts"><span class="nav-num">02</span> 代表帖子</button>
+    <button data-tab="emotions"><span class="nav-num">03</span> 情绪热度（女性日常）</button>
+    <button data-tab="studio"><span class="nav-num">04</span> 内容话题加工 <span class="queue-dot" id="studio-badge" style="display:none">1</span></button>
+  </nav>
+
+  <!-- ==================== 板块一：热点趋势 ==================== -->
+  <section id="sec-trends">
+    <div class="card">
+      <div class="sec-head">
+        <div>
+          <h2>📈 24小时热点趋势折线 <span class="sec-sub" id="chart-focus-label">默认对比 Top 3 · 点击下方任意关键词可切换聚焦</span></h2>
+        </div>
+        <div class="chiprow">
+          <button class="chip on" id="btn-chart-top3" onclick="setChartMode('top3')">Top 3 对比</button>
+          <button class="chip" id="btn-chart-single" onclick="setChartMode('single')">单话题聚焦</button>
+        </div>
+      </div>
+      <div class="chart-wrap" id="main-chart"></div>
+      <div class="chart-legend" id="main-chart-legend"></div>
+    </div>
+
+    <div class="sec-head" style="margin-top:16px">
       <div>
-        <div class="sb-t">TW Trends × HerPulse</div>
-        <div class="sb-s" id="hdr-updated">載入最新資料中…</div>
+        <h2>🔥 台湾热搜 Top 15 <span class="sec-sub">每条均附带 24H 趋势小折线 + 2～3 条最火帖子直达链接</span></h2>
       </div>
+      <div class="chiprow" id="trend-cat-chips"></div>
     </div>
-  </div>
+    <div class="trend-list" id="trend-list"></div>
+  </section>
 
-  <!-- ========== TAB 1: 今日 Top 15 總榜 ========== -->
-  <section id="top-overview">
-    <p class="disc">
-      資料每 24 小時透過 GitHub Actions 自動擷取自 <a href="https://trends.google.com/trending?geo=TW&hl=zh-TW" target="_blank" rel="noopener">Google Trends 台灣</a>。<br>
-      自動完成 Top 15 綜合評分、6 大主題分類與 10 大女性觀眾情緒 Tag 標註。
-    </p>
-
-    <div class="kv" id="kvshot">
-      <div class="blob b1"></div>
-      <div class="blob b2"></div>
-      <div class="blob b3"></div>
-      <div class="grain"></div>
-      <div class="kv-inner">
-        <div class="kv-top">
-          <div class="brand"><span class="mk">HERPULSE</span>Google Trends 台灣 · 24H 情緒選題中心</div>
-          <div class="refresh"><span class="pulse"></span><span id="kv-refresh">每 24 小時自動更新</span></div>
+  <!-- ==================== 板块二：代表帖子 ==================== -->
+  <section id="sec-posts" style="display:none">
+    <div class="card" style="padding:13px 16px">
+      <div class="sec-head" style="margin-bottom:0">
+        <div>
+          <h2>💬 代表帖子与真实互动数据 <span class="sec-sub" id="posts-sub">聚合 Threads 台湾 24H 热议贴与 Top 15 代表讨论链接</span></h2>
         </div>
-        <h2 class="kv-title">今日<span class="accent">台灣熱搜</span> Top 15</h2>
-        <span class="kv-month" id="kv-date">📅 載入中…</span>
-
-        <div class="spot" id="kv-spot">
-          <div class="crown">👑</div>
-          <div class="s-body">
-            <div class="s-label">今日綜合最熱話題 #1</div>
-            <div class="s-topic" id="spot-topic">—</div>
-            <div class="s-tags" id="spot-tags"></div>
-          </div>
-          <div class="s-heat">
-            <div class="n" id="spot-score" data-count="0">0</div>
-            <div class="l">綜合熱度指數</div>
-          </div>
+        <div class="chiprow" id="posts-filter-bar">
+          <button class="chip on" data-pf="threads">🧵 Threads 台湾热议（含贴文峰值）</button>
+          <button class="chip" data-pf="trends">🔥 热搜 Top 15 代表帖</button>
         </div>
       </div>
-      <div class="ticker"><div class="ticker-track" id="ticker-track"></div></div>
     </div>
-
-    <div class="kpigrid" id="kpigrid"></div>
-
-    <section class="rankgroup">
-      <h2>
-        🔥 今日最熱 Top 3 <span class="mut">綜合評分頒獎台</span>
-        <span class="actions-bar">
-          <button class="shotbtn" onclick="shot('#kvshot', this)">⬇︎ 下載熱榜圖</button>
-          <button class="shotbtn pink" onclick="exportCSV()">⬇︎ 匯出 CSV</button>
-        </span>
-      </h2>
-      <div class="sect-note">融合搜尋量對數分與飆升動能（幾何平均）——點擊任一卡片可查看新聞脈絡與女性向爆文 Hook</div>
-      <div class="podium" id="podium"></div>
-
-      <div class="dualgrid">
-        <div class="piewrap" id="cat-pie"></div>
-        <div class="emobars" id="emo-bars"></div>
-      </div>
-    </section>
-
-    <section class="rankgroup">
-      <h2>📋 Top 15 完整熱搜榜單 <span class="mut">支援搜尋、分類篩選與點欄位排序</span></h2>
-      <div class="sect-note">點擊任一話題即可開啟「關聯熱搜詞 + 新聞脈絡 + 3 組女性向 Threads 爆文開頭 Hook」</div>
-      <div class="filterbar">
-        <input type="search" id="search-input" class="searchbox" placeholder="🔍 搜尋關鍵詞、關聯詞或新聞標題…">
-        <div class="chipbar" id="cat-chips"></div>
-      </div>
-      <div class="chipbar" id="emo-chips" style="margin-bottom:8px"></div>
-      <div class="tbl">
-        <table class="sortable" id="main-table">
-          <thead>
-            <tr>
-              <th class="num">#</th>
-              <th>關鍵詞 / 主題與女性情緒 Tag</th>
-              <th class="num sorted" data-dir="desc">綜合評分</th>
-              <th class="num">女性共鳴</th>
-              <th class="num">搜尋量</th>
-              <th class="num">飆升幅度</th>
-            </tr>
-          </thead>
-          <tbody id="main-tbody"></tbody>
-        </table>
-      </div>
-    </section>
+    <div class="posts-grid" id="posts-grid"></div>
   </section>
 
-  <!-- ========== TAB 2: 女性情緒 10 Tag 雷達 ========== -->
-  <section id="top-emotions" style="display:none">
-    <div class="emo-kv">
-      <div class="lk-top">
-        <span class="live-tag" style="color:#FF8FB7"><span class="lpulse" style="background:#FF6B9D"></span>HER-EMOTION RADAR · 10 大女性情緒標籤</span>
-        <span class="updated">專為台灣女性受眾社群選題設計（Threads / IG / 小紅書）</span>
+  <!-- ==================== 板块三：情绪热度（台湾女性日常非事件） ==================== -->
+  <section id="sec-emotions" style="display:none">
+    <div class="card">
+      <div class="sec-head">
+        <div>
+          <h2>💗 台湾女性日常情绪热度（非事件性质）</h2>
+          <div class="sec-sub">剥离突发新闻，聚焦台湾女性在 Threads / IG / Dcard 日常高频关注内容、情绪宣泄口与最适配的 AI 男主 SKU</div>
+        </div>
       </div>
-      <div class="lk-title">今天女生們都在為什麼有感？</div>
-      <div class="lk-sub">點擊下方任一情緒 Tag 卡片，即時篩選對應的今日 Top 15 話題，直接領取爆文切入角度與開頭 Hook！</div>
+      <div class="emo-summary-bars" id="emo-summary-bars"></div>
     </div>
 
-    <div class="emo-grid" id="emo-grid"></div>
-
-    <section class="rankgroup">
-      <h2 id="emo-filter-title">💡 全部情緒選題靈感庫 <span class="mut">依女性共鳴度高到低排序</span></h2>
-      <div class="sect-note" id="emo-filter-note">已整理每個話題的女性切入視角與 3 組可直接貼上 Threads 的互動開頭</div>
-      <div class="idealist" id="idea-list"></div>
-    </section>
+    <div class="emo-cards" id="emo-cards"></div>
   </section>
 
-  <!-- ========== TAB 3: 飆升與分類雷達 ========== -->
-  <section id="top-radar" style="display:none">
-    <div class="live-kv">
-      <div class="scan"></div>
-      <div class="lk-top">
-        <span class="live-tag"><span class="lpulse"></span>24H TREND RADAR</span>
-        <span class="updated">最新擷取 <b id="radar-upd">—</b> · 掃描 <b id="radar-scanned">—</b> 筆台灣熱詞</span>
-      </div>
-      <div class="lk-title">多維度爆點切片排行</div>
-      <div class="lk-sub">同一批今日 Top 15 關鍵詞，切換不同視角快速找出最值得蹭流量的選題。</div>
-      <div class="wtabs" id="rtabs">
-        <button data-r="female" class="on">💗 女性最感興趣 Top 榜</button>
-        <button data-r="surge">💥 瞬間飆升榜 (%)</button>
-        <button data-r="volume">📣 總搜尋量榜</button>
-      </div>
-    </div>
+  <!-- ==================== 板块四：内容话题加工（AI陪伴 × 5位预设男主） ==================== -->
+  <section id="sec-studio" style="display:none">
+    <div class="studio-grid">
+      <!-- 左侧配置区 -->
+      <div class="card" style="margin-bottom:0">
+        <div class="sec-head">
+          <h2>🧩 1. 投入选题与男主 SKU</h2>
+          <button class="btn" onclick="openSkuEditor()">✏️ 编辑 5 位男主</button>
+        </div>
 
-    <h2 id="radar-h2">💗 女性共鳴前 3 名</h2>
-    <div class="sect-note" id="radar-meta">載入中…</div>
-    <div class="movers" id="radar-movers"></div>
+        <div class="field-lbl">
+          <span>已投入的选题 / 话题</span>
+          <button class="btn" style="padding:2px 8px;font-size:11px" onclick="clearSeed()">清空</button>
+        </div>
+        <input id="st-topic" class="input" placeholder="从前三个板块点「投入加工」，或直接输入任意话题…">
 
-    <h2>📋 切片完整榜單</h2>
-    <div class="sect-note">點擊任一列即可展開完整新聞與 Threads Hook 模板</div>
-    <div class="tbl">
-      <table class="sortable" id="radar-table">
-        <thead>
-          <tr>
-            <th class="num">#</th>
-            <th>關鍵詞</th>
-            <th class="num sorted" data-dir="desc" id="radar-col-metric">女性共鳴</th>
-            <th class="num">綜合評分</th>
-            <th class="num">搜尋量</th>
-            <th class="num">飆升幅度</th>
-          </tr>
-        </thead>
-        <tbody id="radar-tbody"></tbody>
-      </table>
-    </div>
-  </section>
+        <div class="field-lbl"><span>话题背景 / 情绪语境（自动带入，可微调）</span></div>
+        <textarea id="st-context" placeholder="例：台湾女生半夜在脆上吐槽上班委屈、暧昧对象已读不回，只想找个人接住情绪…"></textarea>
 
-  <!-- ========== TAB 4: 歷史日誌與說明 ========== -->
-  <section id="top-history" style="display:none">
-    <section class="rankgroup">
-      <h2>📅 每日 24H 更新歷史封存 <span class="mut">近 30 天快照回顧</span></h2>
-      <div class="sect-note">系統每日透過 GitHub Actions 自動歸檔 Top 15 至 <code>data/archive/YYYY-MM-DD.json</code>，點選日期即可回看</div>
-      <div class="hist-bar" id="hist-bar"></div>
-      <div id="hist-preview"></div>
-    </section>
+        <div class="field-lbl">
+          <span>选择预设男主 SKU（5 选 1，或生成 5 男主对比）</span>
+          <label style="font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:4px">
+            <input type="checkbox" id="st-all5"> 5男主对比帖
+          </label>
+        </div>
+        <div class="sku-list" id="sku-list"></div>
 
-    <h2>這套工具怎麼運作？</h2>
-    <div class="prose">
-      <p>本站設計靈感致敬 <a href="https://tools.ccea.tw/threadscount/" target="_blank" rel="noopener">Threads 熱門話題統計 (threadscount)</a> 的高可讀性數據視覺化架構，並針對 <b>Google Trends 台灣</b> 與 <b>女性受眾內容創作者</b> 進行全面重構與優化：</p>
-      <div class="note">
-        <b>1. 雙源自動化抓取（每 24 小時更新）</b><br>
-        透過 GitHub Actions 每日定時執行 <code>scripts/fetch_trends.py</code>，直接解析 Google Trends 台灣即時趨勢完整資料集（180+ 筆）取前 15 名，並結合 Google Trends RSS 與 Google 新聞繁體台灣源自動補齊新聞脈絡與連結，最後靜態部署至 GitHub Pages——完全零伺服器成本。
+        <div class="field-lbl"><span>目标平台</span></div>
+        <select id="st-platform">
+          <option value="threads">Threads（脆 · 高互动短文 / 聊天截图）</option>
+          <option value="ig_post">Instagram（轮播图文 · 情绪金句+对话）</option>
+          <option value="ig_reels">IG Reels（15-30秒 恋爱陪伴短剧本）</option>
+        </select>
+
+        <div class="field-lbl"><span>帖子加工预设模式</span></div>
+        <select id="st-angle">
+          <option value="chat_screenshot">💬 男主聊天截图剧场（自然种草最高转化）</option>
+          <option value="late_night_empathy">🌙 情绪共鸣软植入（先接住情绪再带出男主）</option>
+          <option value="hot_twist">🔥 热点/吐槽反差借势（如果把这事告诉AI男主…）</option>
+          <option value="vote_interact">🗳️ 评论区选男主互动帖（拉高评论与收藏）</option>
+        </select>
+
+        <button class="btn primary" style="width:100%;justify-content:center;padding:10px;margin-top:14px" onclick="generateContentPlan()">
+          ✨ 生成帖子思路与男主对话脚本
+        </button>
+
+        <details class="mini-fold">
+          <summary>⚙️ 可选：接入 OpenAI / Gemini Key 做 AI 深度改写</summary>
+          <div style="margin-top:8px;display:grid;gap:6px">
+            <input id="llm-key" type="password" class="input" placeholder="填入 Gemini API Key（仅存本地浏览器，不上传）">
+            <button class="btn pink" onclick="generateWithGemini(this)">🚀 用 Gemini 深度改写当前思路</button>
+          </div>
+        </details>
       </div>
-      <div class="note pink">
-        <b>2. 10 大女性觀眾情緒 Tag 引擎</b><br>
-        針對台灣 20–45 歲女性在 Threads / IG / 社群的高互動心理，建立 10 種情緒維度：
-        <b>💘 嗑糖心動、🔥 吃瓜解氣、✨ 質感儀式感、🍰 療癒解饞、💰 精打細算、😤 職場共鳴、🛡️ 安全感焦慮、👑 獨立清醒、🥹 破防共情、🤩 追星入坑</b>。
-        內建零成本繁體中文加權語意規則引擎，且支援於 GitHub Secrets 選配 <code>GEMINI_API_KEY</code> 自動升級為 AI 語意精修模式。
-      </div>
-      <div class="note">
-        <b>3. 綜合熱度評分公式</b><br>
-        沿用幾何平均哲學：綜合評分整合 <code>log10(搜尋量)</code> 與 <code>log10(飆升幅度 %)</code> 的幾何平均與原始熱度排位權重，避免單一數值極端值失真；火焰數（🔥～🔥🔥🔥🔥🔥）代表當日相對熱度等級。
+
+      <!-- 右侧产出区 -->
+      <div class="card" style="margin-bottom:0">
+        <div class="sec-head">
+          <h2>📝 2. 生成的帖子思路与对话脚本</h2>
+          <button class="btn pink" onclick="copyFullPlan(this)">📋 一键复制完整方案</button>
+        </div>
+        <div id="studio-output"></div>
       </div>
     </div>
   </section>
+</main>
 
-  <footer>
-    <span>TW Trends × HerPulse v1.0 · 每 24 小時 GitHub Actions 自動更新</span>
-    <span>資料來源：<a href="https://trends.google.com/trending?geo=TW&hl=zh-TW" target="_blank" rel="noopener">Google Trends 台灣</a></span>
-  </footer>
-</div>
-
-<dialog id="dlg">
-  <div class="dlg-head">
-    <h3 id="dlg-title"></h3>
-    <button class="dlg-close" onclick="document.getElementById('dlg').close()" aria-label="關閉">✕</button>
+<!-- 自定义 5 位男主 SKU 弹窗 -->
+<dialog id="sku-dlg">
+  <div class="sec-head" style="margin-bottom:6px">
+    <h2>✏️ 自定义你的 5 位预设男主 SKU</h2>
+    <button class="btn" onclick="document.getElementById('sku-dlg').close()">关闭</button>
   </div>
-  <div id="dlg-body"></div>
+  <div class="sec-sub">修改后自动保存在本机浏览器，后续每次话题加工都会直接套用你的真实产品男主人设。</div>
+  <div class="edit-sku-grid" id="edit-sku-grid"></div>
+  <div style="display:flex;justify-content:space-between;gap:8px">
+    <button class="btn" onclick="resetDefaultSkus()">恢复默认 5 位男主</button>
+    <button class="btn primary" onclick="saveSkuEdits()">保存人设</button>
+  </div>
 </dialog>
 
-<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js" defer></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
