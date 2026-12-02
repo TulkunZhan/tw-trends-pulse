@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """
-台湾女性情绪与热点增长面板 — 24H 自动数据采集引擎 (v2.0 极简实战版)
-数据源（全部零登录、零第三方依赖、GitHub Actions 免费运行）：
-1. Google Trends 台湾 (ds:0 + RSS)：抓取 Top 15 热点、搜索量、飙升幅度、起爆时间、24H 热度曲线与 2-3 条代表讨论链接
-2. Threads 台湾 24H 热议接口 (tools.ccea.tw/threadscount/data/live_24h.json)：真实 Threads 贴文峰值、上榜次数、加权热度
-3. Google 新闻台湾繁体源 (Threads / Dcard 关键词检索)：抓取台湾女性「非事件性质」10 大日常情绪真实帖子与链接
+台湾趋势与 Threads 内容工作台自动采集。
+Google Trends 是搜索趋势来源；tools.ccea.tw 是第三方话题榜；Google News 是新闻聚合来源。
+这些来源均不等同于 Threads 原帖或受众调查。
 """
 
 from __future__ import annotations
@@ -78,7 +76,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "深夜孤单·想被接住",
         "emoji": "🌙",
         "color": "#8E7BFF",
-        "base_heat": 95,
         "daily_focus": "下班回家没人说话、凌晨睡不着滑脆、生病独居、渴望无条件秒回与偏爱",
         "typical_voices": ["半夜突然好想找个人讲废话，但点开LINE又不知道找谁", "独居久了其实不讨厌一个人，只是某些瞬间好想被抱一下"],
         "best_skus": ["guchen", "zhouxu"],
@@ -90,7 +87,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "恋爱内耗·暧昧拉扯",
         "emoji": "💔",
         "color": "#FF6B9D",
-        "base_heat": 97,
         "daily_focus": "已读不回焦虑、暧昧下船好难、遇到回避型伴侣、反复复盘聊天记录",
         "typical_voices": ["晕船了怎么办，他回一句我就原谅全部", "为什么谈个恋爱比上班还累，只想要一个不让我猜的人"],
         "best_skus": ["guchen", "linyuan"],
@@ -102,7 +98,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "社畜委屈·情绪过载",
         "emoji": "😩",
         "color": "#FF9F43",
-        "base_heat": 93,
         "daily_focus": "上班被主管气哭、低薪39K焦虑、通勤崩溃、不想讲道理只想被人哄",
         "typical_voices": ["今天上班忍了一整天没哭，进门那刻直接破防", "不要跟我分析怎么办，我现在只想听一句你已经很棒了"],
         "best_skus": ["guchen", "luye"],
@@ -114,7 +109,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "心动幻想·理想型代餐",
         "emoji": "💘",
         "color": "#FF5C8D",
-        "base_heat": 94,
         "daily_focus": "乙女向恋爱脑补、年上温柔/年下小狗/高冷偏爱、情绪价值天花板幻想",
         "typical_voices": ["脆友们分享一下最让你们心动的男生细节！", "现实找不到这种情绪稳定又偏爱我的，先在二次元/AI里谈吧"],
         "best_skus": ["shenyan", "linyuan"],
@@ -126,7 +120,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "容貌年龄·自我怀疑",
         "emoji": "🪞",
         "color": "#E056FD",
-        "base_heat": 88,
         "daily_focus": "外貌身材焦虑、奔三催婚压力、社交比较内耗、渴望无评判的肯定与赞美",
         "typical_voices": ["滑IG看大家又瘦又漂亮，突然觉得自己好普通", "快30岁还没结婚，回家过年真的压力山大"],
         "best_skus": ["guchen", "shenyan"],
@@ -138,7 +131,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "闺蜜嘴替·吐槽宣泄",
         "emoji": "🔥",
         "color": "#FF6B6B",
-        "base_heat": 91,
         "daily_focus": "奇葩约会对象、没边界感同事、生活雷事吐槽，想要有人站自己这边骂两句",
         "typical_voices": ["帮我评评理！这种人是不是超没边界感？", "真的笑死，今天遇到史上最荒谬的约会经验"],
         "best_skus": ["luye", "zhouxu"],
@@ -150,7 +142,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "微醺碎念·私密树洞",
         "emoji": "🍷",
         "color": "#54A0FF",
-        "base_heat": 86,
         "daily_focus": "不敢发IG限动、怕打扰闺蜜的私密心事，想找个永远在线的树洞随便聊聊",
         "typical_voices": ["有些话不想让现实朋友知道，只能发小帐或找树洞说", "下班喝一杯微醺，好想找人乱聊一通不用装懂事"],
         "best_skus": ["zhouxu", "guchen"],
@@ -162,7 +153,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "独处疗愈·生活小确幸",
         "emoji": "🍰",
         "color": "#FFB86C",
-        "base_heat": 90,
         "daily_focus": "下班一杯手摇续命、买联名周边、一个人吃火锅看剧、用小仪式感哄自己",
         "typical_voices": ["今天这么辛苦，点一杯龟记加小点心不过分吧", "一个人的周末：买花、喝咖啡、追剧，慢慢把自己养回来"],
         "best_skus": ["linyuan", "zhouxu"],
@@ -174,7 +164,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "追星代餐·情感投射",
         "emoji": "🤩",
         "color": "#2ED573",
-        "base_heat": 89,
         "daily_focus": "韩剧男主滤镜、偶像营业、乙游纸片人陪伴，寻找零塌房的纯粹心动",
         "typical_voices": ["追完这部剧直接走不出来，现实哪有这种男主啊", "还是纸片人和虚拟恋人最安全，永远不会塌房也不会冷暴力"],
         "best_skus": ["shenyan", "linyuan"],
@@ -186,7 +175,6 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "name": "清醒独立·拒绝将就",
         "emoji": "👑",
         "color": "#34E5FF",
-        "base_heat": 92,
         "daily_focus": "看清无效社交、强调边界感与自我成长，宁愿高质量独处也不接受低质恋爱",
         "typical_voices": ["女孩们记住，能给你稳定情绪价值的关系才值得留", "越长大越明白，先把自己爱满，才不会在关系里委屈求全"],
         "best_skus": ["shenyan", "guchen"],
@@ -194,6 +182,19 @@ DAILY_FEMALE_EMOTIONS: list[dict[str, Any]] = [
         "match_keywords": ["清醒", "獨立", "邊界", "單身", "成長", "女性", "性別", "彭婉如", "底氣", "自由"],
     },
 ]
+
+EVENT_TERMS = re.compile(
+    r"陳屍|陈尸|辭世|辞世|逝世|命案|刺傷|刺伤|罹難|罹难|判刑|入獄|入狱|"
+    r"選舉|选举|選票|选票|議員|议员|立委|政府|法院|敗選|败选|投票|地震|事故"
+)
+
+
+def relevant_emotion_reference(emotion: dict[str, Any], text: str) -> bool:
+    if EVENT_TERMS.search(text):
+        return False
+    lowered = text.lower()
+    hits = {word.lower() for word in emotion["match_keywords"] if word.lower() in lowered}
+    return len(hits) >= 2
 
 
 def http_get(url: str, timeout: int = 15, retries: int = 2) -> str:
@@ -328,13 +329,19 @@ def parse_trends_rss() -> dict[str, list[dict[str, Any]]]:
     return by_kw
 
 
-def fetch_news_posts(query: str, limit: int = 3, platform_hint: str = "新闻/社媒热议") -> list[dict[str, Any]]:
+def fetch_news_posts(query: str, limit: int = 3) -> list[dict[str, Any]]:
     url = NEWS_RSS_TMPL.format(query=urllib.parse.quote(query))
     try:
         xml_text = http_get(url, timeout=10, retries=1)
         root = ET.fromstring(xml_text)
         posts = []
-        for item in root.findall("./channel/item")[:limit]:
+        for item in root.findall("./channel/item"):
+            try:
+                published = email.utils.parsedate_to_datetime(item.findtext("pubDate") or "")
+                if dt.datetime.now(dt.timezone.utc) - published.astimezone(dt.timezone.utc) > dt.timedelta(days=7):
+                    continue
+            except (TypeError, ValueError):
+                continue
             raw_title = html_lib.unescape((item.findtext("title") or "").strip())
             link = (item.findtext("link") or "").strip()
             src_el = item.find("source")
@@ -344,18 +351,17 @@ def fetch_news_posts(query: str, limit: int = 3, platform_hint: str = "新闻/�
             else:
                 clean = raw_title
             if clean and link:
-                plat = "Threads热议" if ("threads" in clean.lower() or "脆" in clean) else (
-                    "Dcard热议" if "dcard" in clean.lower() else platform_hint
-                )
                 posts.append(
                     {
                         "title": clean,
                         "url": link,
                         "source": source or "台湾媒体",
-                        "platform": plat,
+                        "platform": "新闻参考",
                         "published_at": fmt_pub_date(item.findtext("pubDate")),
                     }
                 )
+            if len(posts) >= limit:
+                break
         return posts
     except Exception:
         return []
@@ -375,11 +381,13 @@ def fetch_threads_live() -> dict[str, Any]:
                 continue
             rep_posts.append(
                 {
-                    "platform": "Threads 台湾",
+                    "platform": "第三方 Threads 话题榜",
                     "title": title,
                     "summary": str(t.get("summary") or "").strip(),
                     "keyword": title,
                     "url": "https://www.threads.net/search?q=" + urllib.parse.quote(title),
+                    "source_url": THREADS_LIVE_URL,
+                    "source_type": "third_party_topic",
                     "ig_url": "https://www.instagram.com/explore/search/keyword/?q=" + urllib.parse.quote(title),
                     "peak_posts": int(t.get("peak_posts") or 0),
                     "appears": int(t.get("appears") or 1),
@@ -466,8 +474,8 @@ def build_daily_emotions_radar(top15: list[dict[str, Any]], threads_posts: list[
     results: list[dict[str, Any]] = []
 
     def fetch_one(em: dict[str, Any]) -> tuple[str, list[dict[str, Any]]]:
-        posts = fetch_news_posts(em["search_query"], limit=3, platform_hint="Threads/Dcard热议")
-        return em["id"], posts
+        posts = fetch_news_posts(em["search_query"], limit=8)
+        return em["id"], [p for p in posts if relevant_emotion_reference(em, p["title"])][:3]
 
     fetched_map: dict[str, list[dict[str, Any]]] = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
@@ -481,24 +489,17 @@ def build_daily_emotions_radar(top15: list[dict[str, Any]], threads_posts: list[
         for x in top15
     ] + [(t["title"], t["title"] + " " + t["summary"]) for t in threads_posts]
 
-    for idx, em in enumerate(DAILY_FEMALE_EMOTIONS):
+    for em in DAILY_FEMALE_EMOTIONS:
         eid = em["id"]
         sample_posts = fetched_map.get(eid, [])
         # 查找今日热搜/Threads中是否有自然共鸣点
         related_signals = []
         for title, text in all_corpus_items:
-            if any(k.lower() in text.lower() for k in em["match_keywords"]):
+            if relevant_emotion_reference(em, text):
                 if title not in related_signals:
                     related_signals.append(title)
 
-        # 情绪热度（以台湾女性日常大盘基线为主，叠加上今日讨论活跃度）
-        heat = min(99, em["base_heat"] + min(4, len(sample_posts)) + min(3, len(related_signals)))
-        # 生成 7 日日常情绪波动折线（日常非事件情绪特征：工作日/周末/深夜平稳高热）
-        curve = []
-        days = ["D-6", "D-5", "D-4", "D-3", "D-2", "昨日", "今日"]
-        for d_i, dlbl in enumerate(days):
-            wave = math.sin((d_i + idx) * 1.1) * 4.2 + (2.5 if d_i == 6 else 0.0)
-            curve.append({"label": dlbl, "value": round(max(60.0, min(99.0, heat - 3 + wave)), 1)})
+        signal_count = len(sample_posts) + len(related_signals)
 
         # 确保至少带 1 个 Threads 实时话题搜索入口
         threads_tag_query = em["search_query"].split(" OR ")[0].replace("Threads ", "")
@@ -510,18 +511,17 @@ def build_daily_emotions_radar(top15: list[dict[str, Any]], threads_posts: list[
                 "name": em["name"],
                 "emoji": em["emoji"],
                 "color": em["color"],
-                "heat": heat,
+                "signal_count": signal_count,
                 "daily_focus": em["daily_focus"],
                 "typical_voices": em["typical_voices"],
                 "best_skus": em["best_skus"],
                 "threads_search_url": threads_search_url,
                 "related_signals": related_signals[:3],
                 "sample_posts": sample_posts[:3],
-                "curve_7d": curve,
             }
         )
 
-    results.sort(key=lambda x: x["heat"], reverse=True)
+    results.sort(key=lambda x: x["signal_count"], reverse=True)
     return results
 
 
@@ -574,27 +574,6 @@ def main() -> int:
                     seen_titles.add(p["title"][:16])
                 if len(posts) >= 3:
                     break
-        # 无论新闻条数如何，确保至少返回 2~3 条有效可点击链接（不足则补 Threads/Google 实时热帖直达）
-        if len(posts) < 2:
-            posts.append(
-                {
-                    "title": f"Threads 脆上关于「{kw}」的实时热门讨论串",
-                    "url": "https://www.threads.net/search?q=" + urllib.parse.quote(kw),
-                    "source": "Threads 实时热帖",
-                    "platform": "Threads热议",
-                    "published_at": "实时",
-                }
-            )
-        if len(posts) < 3:
-            posts.append(
-                {
-                    "title": f"Instagram 上关于「{kw}」的热门贴文与话题",
-                    "url": "https://www.instagram.com/explore/search/keyword/?q=" + urllib.parse.quote(kw),
-                    "source": "Instagram 话题",
-                    "platform": "IG热议",
-                    "published_at": "实时",
-                }
-            )
         return posts[:3]
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
@@ -692,7 +671,7 @@ def main() -> int:
     }
 
     payload = {
-        "schema_version": "2.0",
+        "schema_version": "3.0",
         "region": "TW",
         "date": today_str,
         "generated_at": now.isoformat(),
@@ -701,7 +680,15 @@ def main() -> int:
         "top15": top15_out,
         "representative_posts": representative_posts,
         "daily_emotions": daily_emotions,
+        "sources": {
+            "google_trends": TRENDS_PAGE_URL,
+            "google_news": "https://news.google.com/",
+            "threads_topic_feed": THREADS_LIVE_URL,
+        },
     }
+
+    from link_audit import audit_payload
+    audit_payload(payload)
 
     (DATA_DIR / "latest.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -711,7 +698,7 @@ def main() -> int:
     )
 
     print(
-        f"[ok] v2.0 Saved ({today_str}) | Top15={len(top15_out)} "
+        f"[ok] v3.0 Saved ({today_str}) | Top15={len(top15_out)} "
         f"| ThreadsRep={len(threads_live['posts'])} "
         f"| DailyEmotions={len(daily_emotions)} "
         f"| Top#1={top15_out[0]['keyword']}"

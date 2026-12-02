@@ -8,6 +8,7 @@ let activeTrendCat = "all";
 let postsFilter = "threads";
 let selectedSkuId = "guchen";
 let latestPlanText = "";
+let selectedEvidence = null;
 
 const DEFAULT_SKUS = [
   {
@@ -86,6 +87,47 @@ function esc(s) {
   return d.innerHTML;
 }
 
+function auditedLink(post, label) {
+  const audit = post?.link_audit || {};
+  const source = ({ platform_post: "平台原帖", publisher: "发布方页面", aggregator: "聚合页", search: "搜索页" })[audit.source_type] || "来源未识别";
+  const state = ({ ok: "可打开", restricted: "访问受限", unavailable: "无法打开", unknown: "未能验证", invalid: "地址无效" })[audit.status] || "未检查";
+  const text = label || post?.title || "查看来源";
+  const url = audit.final_url || post?.url || "";
+  const safe = audit.status === "ok" && /^https:\/\//i.test(url);
+  const body = `<span class="ptxt">${esc(text)}</span><span class="link-state">${esc(audit.domain || "未知域名")} · ${esc(source)} · ${esc(state)}</span>`;
+  return safe
+    ? `<a class="plink" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(audit.domain || "")}">${body}</a>`
+    : `<div class="plink disabled" title="${esc(post?.url || "")}">${body}</div>`;
+}
+
+function evidenceText(source) {
+  if (!source) return "自定义选题 · 未关联外部来源";
+  const audit = source.link_audit || {};
+  const status = source.kind === "topic" ? "第三方线索，事实待核实" : (source.kind === "trend" ? "热搜线索，事实待核实" : (source.kind === "editorial" ? "编辑预设，非实测数据" : (audit.status === "ok" ? "链接已打开" : "链接未验证")));
+  return `${source.label} · ${status}${audit.domain ? ` · ${audit.domain}` : ""}`;
+}
+
+function isResearchSeed() {
+  return selectedEvidence?.kind === "topic" || selectedEvidence?.kind === "trend";
+}
+
+function updateStudioMode() {
+  const research = isResearchSeed();
+  $("sec-studio").classList.toggle("topic-mode", research);
+  $("st-context-label").textContent = research ? "来源摘要" : "情绪背景与语境";
+  $("st-generate").textContent = research ? "生成核查讨论草稿" : "生成 Threads 草稿与对话脚本";
+  $("studio-desc").textContent = research
+    ? "把热搜和第三方话题转成待核查讨论草稿；发布前补充原始来源。"
+    : "基于可追溯线索写草稿；发布前核对事实，并标明 AI 对话为虚构脚本。";
+  $("studio-output-desc").textContent = research
+    ? "保留来源与核查提示，复制后可继续人工编辑"
+    : "附来源与 AI 内容说明，复制后可继续人工编辑";
+}
+
+function isSensitiveTopic(text) {
+  return /陳屍|陈尸|死亡|辭世|辞世|逝世|命案|遇害|刺傷|刺伤|兇殺|凶杀|罹難|罹难|喪生|丧生|性侵|強姦|强奸|受害者|服刑|入獄|入狱|事故|地震|颱風|台风|選舉|选举|投票|選票|选票|議員|议员|立委|市長|市长|縣長|县长|參選|参选|政治|法院|政府/.test(text || "");
+}
+
 function fmtVol(v) {
   if (!v || v <= 0) return "—";
   if (v >= 10000) return (v / 10000).toLocaleString("zh-CN", { maximumFractionDigits: 1 }) + "万+";
@@ -142,6 +184,13 @@ document.querySelectorAll("#navtabs button[data-tab]").forEach(b => {
   b.addEventListener("click", () => showTab(b.dataset.tab));
 });
 
+$("st-topic").addEventListener("input", () => {
+  if (isResearchSeed()) $("st-context").value = "";
+  selectedEvidence = null;
+  $("st-evidence").textContent = evidenceText(null);
+  updateStudioMode();
+});
+
 /* ==================== Plate 1: Trend Chart & Inset List ==================== */
 function buildSparklineSvg(points, color) {
   if (!points || !points.length) return "";
@@ -156,7 +205,7 @@ function buildSparklineSvg(points, color) {
   const area = `${pad},${h - pad} ${line} ${w - pad},${h - pad}`;
   const last = coords[coords.length - 1];
   return `
-    <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="24小时热度走势折线">
+    <svg viewBox="0 0 ${w} ${h}" role="img" aria-label="24 小时估计走势折线">
       <polygon points="${area}" fill="${color}" fill-opacity="0.12"></polygon>
       <polyline points="${line}" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></polyline>
       <circle cx="${last[0]}" cy="${last[1]}" r="2.4" fill="${color}"></circle>
@@ -188,7 +237,7 @@ function renderMainChart() {
   if (chartMode === "top3") {
     const top1 = DATA.top15[0];
     $("chart-headline").textContent = `「${top1.keyword}」领跑今日台湾热搜（综合热度 ${top1.composite_score}）`;
-    $("chart-focus-label").textContent = "Top 3 热点近 24 小时热度曲线对比，点击下方任意关键词可切换单话题聚焦";
+    $("chart-focus-label").textContent = "根据起始时间和当前热度生成的估计曲线，不能作为历史实测数据";
     series = DATA.top15.slice(0, 3).map((item, idx) => ({
       name: `#${item.rank} ${item.keyword}`,
       color: palette[idx],
@@ -197,8 +246,8 @@ function renderMainChart() {
     }));
   } else {
     const item = DATA.top15.find(x => x.rank === selectedRank) || DATA.top15[0];
-    $("chart-headline").textContent = `「${item.keyword}」近 24 小时热度走势`;
-    $("chart-focus-label").textContent = `综合热度 ${item.composite_score} · 搜索量 ${fmtVol(item.volume)} · 较基线飙升 +${item.growth_pct}%`;
+    $("chart-headline").textContent = `「${item.keyword}」24 小时估计走势`;
+    $("chart-focus-label").textContent = `模型估计 · 综合分 ${item.composite_score} · 搜索量 ${fmtVol(item.volume)} · 增长 +${item.growth_pct}%`;
     series = [{
       name: `#${item.rank} ${item.keyword}`,
       color: "var(--blue)",
@@ -244,7 +293,7 @@ function renderMainChart() {
     `;
   }).join("");
 
-  $("main-chart").innerHTML = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="24小时热点趋势折线图">${gridHtml}${xAxisHtml}${linesHtml}</svg>`;
+  $("main-chart").innerHTML = `<svg class="chart-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="24 小时热点估计走势折线图">${gridHtml}${xAxisHtml}${linesHtml}</svg>`;
   $("main-chart-legend").innerHTML = series.map(s =>
     `<span><i class="legend-dot" style="background:${s.color}"></i><b style="color:var(--text)">${esc(s.name)}</b> ${esc(s.meta)}</span>`
   ).join("");
@@ -273,15 +322,9 @@ function renderTrendList() {
   const list = DATA.top15.filter(x => activeTrendCat === "all" || x.category_name === activeTrendCat);
   $("trend-list").innerHTML = list.map(item => {
     const isSel = chartMode === "single" && selectedRank === item.rank;
+    const sensitive = isSensitiveTopic([item.keyword, ...(item.top_posts || []).map(p => p.title)].join(" "));
     const postLinks = (item.top_posts || []).slice(0, 3).map(p => {
-      const isThr = (p.platform || "").includes("Threads");
-      return `
-        <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(p.title)}">
-          <span class="psrc ${isThr ? "thr" : ""}">${esc(p.source)}</span>
-          <span class="ptxt">${esc(p.title)}</span>
-          <span class="ptime num">${esc(p.published_at || "")}</span>
-        </a>
-      `;
+      return auditedLink(p, `${p.source} · ${p.title}`);
     }).join("");
 
     return `
@@ -303,8 +346,8 @@ function renderTrendList() {
         </div>
         <div class="post-links">${postLinks}</div>
         <div class="t-act">
-          <button class="btn accent" onclick="sendTrendToStudio(${item.rank})">投入加工</button>
-          <a class="btn subtle" style="min-height:26px;font-size:11.5px;padding:3px 9px" href="${esc(item.threads_url)}" target="_blank" rel="noopener">Threads 讨论 ↗</a>
+          <button class="btn accent" ${sensitive ? 'disabled title="敏感事件不适合改编为陪伴内容"' : `onclick="sendTrendToStudio(${item.rank})"`}>${sensitive ? "不适合改编" : "投入加工"}</button>
+          <span class="source-note">来源：Google Trends</span>
         </div>
       </div>
     `;
@@ -342,33 +385,33 @@ function renderPostsTab() {
   const grid = $("posts-grid");
   if (postsFilter === "threads") {
     const items = rep.threads_hot || [];
-    $("posts-sub").textContent = `Threads 台湾近 24 小时真实热议话题（${rep.threads_live_snapshots || 48} 次采样，含真实单帖峰值与上榜次数）。`;
+    $("posts-sub").textContent = `第三方 Threads 话题榜，采样 ${rep.threads_live_snapshots || 0} 次。榜单统计由数据提供方计算，不是平台官方指标或原帖。`;
     grid.innerHTML = items.map((p, idx) => `
       <article class="pcard">
         <div>
           <div class="pc-top">
-            <span class="pc-plat thr">Threads 台湾 · #${idx + 1}</span>
+            <span class="pc-plat thr">第三方话题 · #${idx + 1}</span>
             <div class="pc-nums num">
-              <span>贴文峰值 <b>${fmtPosts(p.peak_posts)}</b></span>
+              <span>榜单贴文峰值 <b>${fmtPosts(p.peak_posts)}</b></span>
               <span>上榜 <b>${p.appears}</b> 次</span>
               <span>热度 <b>${p.weighted}</b></span>
             </div>
           </div>
           <div class="pc-title" style="margin-top:9px">${esc(p.title)}</div>
-          <p class="pc-sum" style="margin-top:4px">${esc(p.summary || "点击下方链接直达 Threads 原帖讨论串。")}</p>
+          <p class="pc-sum" style="margin-top:4px">${esc(p.summary || "暂无话题摘要")}</p>
         </div>
         <div class="pc-foot">
           <div class="pc-links">
-            <a href="${esc(p.url)}" target="_blank" rel="noopener">查看 Threads 原帖 ↗</a>
-            <a href="${esc(p.ig_url)}" target="_blank" rel="noopener">查看 IG 话题 ↗</a>
+            <a href="${esc(p.source_url || DATA.sources?.threads_topic_feed || "#")}" target="_blank" rel="noopener noreferrer">查看榜单数据 ↗</a>
+            <span>Threads 搜索入口不等于原帖</span>
           </div>
-          <button class="btn accent" onclick="sendThreadsPostToStudio(${idx})">投入加工</button>
+          <button class="btn accent" ${isSensitiveTopic(`${p.title} ${p.summary || ""}`) ? 'disabled title="敏感事件不适合改编为陪伴内容"' : `onclick="sendThreadsPostToStudio(${idx})"`}>${isSensitiveTopic(`${p.title} ${p.summary || ""}`) ? "不适合改编" : "投入加工"}</button>
         </div>
       </article>
     `).join("");
   } else if (postsFilter === "trends") {
     const items = rep.trends_featured || [];
-    $("posts-sub").textContent = "Google Trends 台湾 Top 15 对应的 2～3 条最火帖子/讨论直达链接。";
+    $("posts-sub").textContent = "Google Trends 相关的新闻参考。仅展示检查过的可打开链接；聚合页会单独标记。";
     grid.innerHTML = items.map(item => `
       <article class="pcard">
         <div>
@@ -380,34 +423,23 @@ function renderPostsTab() {
             </div>
           </div>
           <div class="post-links" style="margin-top:10px">
-            ${(item.posts || []).slice(0, 3).map(p => `
-              <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener">
-                <span class="psrc">${esc(p.source)}</span>
-                <span class="ptxt">${esc(p.title)}</span>
-                <span class="ptime num">${esc(p.published_at || "")}</span>
-              </a>
-            `).join("")}
+            ${(item.posts || []).length ? item.posts.slice(0, 3).map(p => auditedLink(p, `${p.source} · ${p.title}`)).join("") : '<div class="empty-note">暂无可引用的新闻链接</div>'}
           </div>
         </div>
         <div class="pc-foot">
-          <div class="pc-links">
-            <a href="${esc(item.threads_url)}" target="_blank" rel="noopener">Threads 讨论 ↗</a>
-            <a href="${esc(item.ig_url)}" target="_blank" rel="noopener">IG 话题 ↗</a>
-          </div>
-          <button class="btn accent" onclick="sendTrendToStudio(${item.rank})">投入加工</button>
+          <div class="pc-links">搜索热度来源：Google Trends</div>
+          <button class="btn accent" ${isSensitiveTopic([item.keyword, ...(item.posts || []).map(p => p.title)].join(" ")) ? 'disabled title="敏感事件不适合改编为陪伴内容"' : `onclick="sendTrendToStudio(${item.rank})"`}>${isSensitiveTopic([item.keyword, ...(item.posts || []).map(p => p.title)].join(" ")) ? "不适合改编" : "投入加工"}</button>
         </div>
       </article>
     `).join("");
   } else {
-    const cposts = rep.collector_posts || [];
-    $("posts-sub").textContent = "由 instaloader / brightdata / threads-private-api / threads-scraper 定向抓取的真实单帖（含点赞与评论数）。";
+    const cposts = (rep.collector_posts || []).map((p, originalIndex) => ({...p, originalIndex})).filter(p => p.link_audit?.status === "ok" && p.link_audit?.source_type === "platform_post");
+    $("posts-sub").textContent = "仅列出已采集的公开单帖；链接可达性和原帖属性逐条显示。";
     if (!cposts.length) {
       grid.innerHTML = `
         <div class="card" style="grid-column:1 / -1">
-          <div class="card-title">扩展采集器已就绪，尚未产生单帖数据</div>
-          <p class="card-takeaway" style="margin-top:6px">
-            在 <code>config/watchlist.json</code> 填入目标台湾/日本女性向博主账号或关键词，并按需安装 <code>pip install -r requirements-collectors.txt</code>（或在 GitHub Secrets 配置 <code>BRIGHTDATA_API_KEY</code> / <code>THREADS_SESSION_ID</code>），下次 24H 自动更新即可在此直接显示带真实点赞数与评论数的原帖。
-          </p>
+          <div class="card-title">暂无可核验的公开原帖</div>
+          <p class="card-takeaway" style="margin-top:6px">当前采集器未返回单帖。话题榜只有话题统计，不能替代原帖证据。</p>
         </div>
       `;
       return;
@@ -427,10 +459,10 @@ function renderPostsTab() {
         </div>
         <div class="pc-foot">
           <div class="pc-links">
-            <a href="${esc(p.url)}" target="_blank" rel="noopener">查看原帖 ↗</a>
+            ${auditedLink(p, "查看原帖")}
             <span style="color:var(--text-tertiary)">${esc(p.account || p.keyword || "")} · ${esc(p.published_at || "")}</span>
           </div>
-          <button class="btn accent" onclick="sendCollectorPostToStudio(${idx})">投入加工</button>
+          <button class="btn accent" ${isSensitiveTopic(`${p.title} ${p.summary || ""}`) ? 'disabled title="敏感事件不适合改编为陪伴内容"' : `onclick="sendCollectorPostToStudio(${p.originalIndex})"`}>${isSensitiveTopic(`${p.title} ${p.summary || ""}`) ? "不适合改编" : "投入加工"}</button>
         </div>
       </article>
     `).join("");
@@ -442,11 +474,14 @@ function renderEmotionsTab() {
   if (!DATA) return;
   const list = DATA.daily_emotions || [];
 
-  $("emo-summary-bars").innerHTML = list.map(e => `
+  const maxSignals = Math.max(1, ...list.map(e => e.signal_count || 0));
+  $("emo-summary-bars").innerHTML = list.every(e => !e.signal_count)
+    ? '<div class="empty-note">本次未发现符合相关性要求的公开线索，以下为编辑预设的内容方向。</div>'
+    : list.map(e => `
     <div class="ebar-row">
       <span>${esc(e.name)}</span>
-      <div class="ebar-track"><i style="width:${e.heat}%"></i></div>
-      <span class="num" style="text-align:right;font-weight:600;color:var(--text)">${e.heat}</span>
+      <div class="ebar-track"><i style="width:${Math.round((e.signal_count || 0) / maxSignals * 100)}%"></i></div>
+      <span class="num" style="text-align:right;font-weight:600;color:var(--text)">${e.signal_count || 0} 条</span>
     </div>
   `).join("");
 
@@ -456,18 +491,8 @@ function renderEmotionsTab() {
       return s ? `${s.name} · ${s.archetype.split("·")[0].trim()}` : sid;
     });
     const sampleHtml = (e.sample_posts && e.sample_posts.length)
-      ? e.sample_posts.map(p => `
-          <a class="plink" href="${esc(p.url)}" target="_blank" rel="noopener">
-            <span class="psrc thr">${esc(p.source)}</span>
-            <span class="ptxt">${esc(p.title)}</span>
-            <span class="ptime num">${esc(p.published_at || "")}</span>
-          </a>
-        `).join("")
-      : `<a class="plink" href="${esc(e.threads_search_url)}" target="_blank" rel="noopener">
-           <span class="psrc thr">Threads</span>
-           <span class="ptxt">查看 Threads 上关于「${esc(e.name)}」的实时日常发帖</span>
-           <span class="ptime">实时 ↗</span>
-         </a>`;
+      ? e.sample_posts.map(p => auditedLink(p, `${p.source} · ${p.title}`)).join("")
+      : '<div class="empty-note">近 7 天暂无相关新闻参考</div>';
 
     return `
       <article class="ecard">
@@ -477,11 +502,11 @@ function renderEmotionsTab() {
             <p class="ec-focus">${esc(e.daily_focus)}</p>
           </div>
           <div style="text-align:right;flex:none">
-            <div class="ec-heat num">${e.heat}</div>
-            <div style="width:94px;margin-top:4px">${buildSparklineSvg(e.curve_7d, "var(--accent)")}</div>
+            <div class="ec-heat num">${e.signal_count || 0} 条线索</div>
           </div>
         </div>
 
+        <div class="voice-label">创作语境示例（虚构）</div>
         <div class="ec-voices">
           ${e.typical_voices.map(v => `<div>“${esc(v)}”</div>`).join("")}
         </div>
@@ -493,7 +518,6 @@ function renderEmotionsTab() {
             ${skuNames.map(n => `<span class="sku-chip">适配 ${esc(n)}</span>`).join("")}
           </div>
           <div class="filter-pills">
-            <a class="btn subtle" style="min-height:28px;font-size:12px" href="${esc(e.threads_search_url)}" target="_blank" rel="noopener">Threads 实况 ↗</a>
             <button class="btn accent" onclick="sendEmotionToStudio(${idx})">投入加工</button>
           </div>
         </div>
@@ -503,11 +527,14 @@ function renderEmotionsTab() {
 }
 
 /* ==================== Cross-Plate Seed Routing ==================== */
-function markStudioReady(topic, context, preferSkuId, preferAngle) {
+function markStudioReady(topic, context, preferSkuId, preferAngle, evidence = null) {
   $("st-topic").value = topic;
   $("st-context").value = context;
   if (preferSkuId && SKUS.some(s => s.id === preferSkuId)) selectedSkuId = preferSkuId;
   if (preferAngle) $("st-angle").value = preferAngle;
+  selectedEvidence = evidence;
+  $("st-evidence").textContent = evidenceText(evidence);
+  updateStudioMode();
   const badge = $("studio-badge");
   badge.style.display = "";
   badge.textContent = "已载入";
@@ -519,35 +546,43 @@ function markStudioReady(topic, context, preferSkuId, preferAngle) {
 function sendTrendToStudio(rank) {
   const item = DATA.top15.find(x => x.rank === rank);
   if (!item) return;
+  if (isSensitiveTopic([item.keyword, ...(item.top_posts || []).map(p => p.title)].join(" "))) return;
   const topTitle = item.top_posts?.[0]?.title || "";
   const ctx = `台湾今日热搜 #${item.rank}（${item.category_name}，搜索 ${fmtVol(item.volume)}，飙升 +${item.growth_pct}%）。代表讨论：${topTitle}`;
-  markStudioReady(item.keyword, ctx, "luye", "hot_twist");
+  const post = item.top_posts?.find(p => p.link_audit?.status === "ok");
+  markStudioReady(item.keyword, ctx, "luye", "hot_twist", post ? {label: `Google Trends / ${post.source}`, url: post.url, link_audit: post.link_audit, kind: "trend"} : {label: "Google Trends 热词", url: DATA.sources?.google_trends, kind: "trend"});
 }
 
 function sendThreadsPostToStudio(idx) {
   const p = DATA.representative_posts?.threads_hot?.[idx];
   if (!p) return;
-  const ctx = `Threads 台湾 24H 真实热议（贴文峰值 ${fmtPosts(p.peak_posts)}，上榜 ${p.appears} 次）。背景：${p.summary || p.title}`;
-  markStudioReady(p.title, ctx, "zhouxu", "hot_twist");
+  if (isSensitiveTopic(`${p.title} ${p.summary || ""}`)) return;
+  const ctx = `第三方 Threads 话题榜（榜单贴文峰值 ${fmtPosts(p.peak_posts)}，上榜 ${p.appears} 次）。背景摘要：${p.summary || p.title}`;
+  markStudioReady(p.title, ctx, "zhouxu", "hot_twist", {label: "第三方 Threads 话题榜", url: p.source_url, kind: "topic"});
 }
 
 function sendCollectorPostToStudio(idx) {
   const p = DATA.representative_posts?.collector_posts?.[idx];
   if (!p) return;
-  const ctx = `${p.platform} 真实单帖（点赞 ${fmtPosts(p.likes)}，评论 ${fmtPosts(p.comments)}）。内容：${p.summary || p.title}`;
-  markStudioReady(p.title.slice(0, 22), ctx, "guchen", "chat_screenshot");
+  if (isSensitiveTopic(`${p.title} ${p.summary || ""}`)) return;
+  const ctx = `${p.platform} 公开单帖（采集时点赞 ${fmtPosts(p.likes)}，评论 ${fmtPosts(p.comments)}）。内容：${p.summary || p.title}`;
+  markStudioReady(p.title.slice(0, 22), ctx, "guchen", "chat_screenshot", {label: p.platform, url: p.url, link_audit: p.link_audit});
 }
 
 function sendEmotionToStudio(idx) {
   const e = DATA.daily_emotions?.[idx];
   if (!e) return;
-  const ctx = `台湾女性日常非事件情绪「${e.name}」（常驻热度 ${e.heat}）。日常关注：${e.daily_focus}。常见语境：${e.typical_voices[0]}`;
-  markStudioReady(e.name, ctx, e.best_skus?.[0] || "guchen", "chat_screenshot");
+  const ctx = `编辑预设情绪方向「${e.name}」，近期相关线索 ${e.signal_count || 0} 条。内容方向：${e.daily_focus}`;
+  const post = e.sample_posts?.find(p => p.link_audit?.status === "ok");
+  markStudioReady(e.name, ctx, e.best_skus?.[0] || "guchen", "chat_screenshot", post ? {label: `新闻参考 / ${post.source}`, url: post.url, link_audit: post.link_audit} : {label: "情绪选题库", kind: "editorial"});
 }
 
 function clearSeed() {
   $("st-topic").value = "";
   $("st-context").value = "";
+  selectedEvidence = null;
+  $("st-evidence").textContent = evidenceText(null);
+  updateStudioMode();
   $("studio-badge").style.display = "none";
 }
 
@@ -572,6 +607,30 @@ function selectSku(id) {
 
 function generateContentPlan() {
   const topic = $("st-topic").value.trim() || "深夜孤单·想被接住";
+  if (isSensitiveTopic(topic)) {
+    latestPlanText = "";
+    $("studio-output").innerHTML = '<div class="empty-note">该选题涉及敏感事件，不适合生成陪伴产品草稿。请选择其他话题。</div>';
+    return;
+  }
+  if (isResearchSeed()) {
+    const sourceLine = evidenceText(selectedEvidence);
+    const lead = selectedEvidence.kind === "topic" ? "第三方 Threads 话题榜出现" : "Google Trends 台湾热搜出现";
+    const draft = `${lead}「${topic}」。目前只有选题线索，尚未核对原帖和独立报道，暂不判断事件细节。\n\n你看过原始帖或可信报道吗？欢迎提供来源，一起核对。\n\n来源：${sourceLine}\n#Threads话题`;
+    latestPlanText = `【核查讨论草稿】\n${draft}\n\n【参考来源】\n${selectedEvidence.url || ""}\n\n【发布前】核对原帖、发布时间和至少一个独立来源。`;
+    $("studio-output").innerHTML = `
+      <div class="out-section draft-section">
+        <div class="out-hdr"><h3>核查讨论草稿</h3><button class="btn accent" id="btn-cp-draft">复制草稿</button></div>
+        <div class="outline-text">${esc(draft)}</div>
+        <div class="draft-meta">${[...draft].length} 字 · ${esc(sourceLine)}</div>
+      </div>
+      <div class="out-section">
+        <div class="out-hdr"><h3>来源与核查</h3></div>
+        <p class="card-takeaway">发布前核对原帖、发布时间和至少一个独立来源。</p>
+        ${/^https:\/\//.test(selectedEvidence.url || "") ? `<a href="${esc(selectedEvidence.link_audit?.final_url || selectedEvidence.url)}" target="_blank" rel="noopener noreferrer">查看参考来源 ↗</a>` : ""}
+      </div>`;
+    $("btn-cp-draft").addEventListener("click", e => copyText(draft, e.target));
+    return;
+  }
   const context = $("st-context").value.trim() || "台湾女生半夜滑 Threads，不想打扰现实朋友，只想找个永远接住情绪的人说说话。";
   const platform = $("st-platform").value;
   const angle = $("st-angle").value;
@@ -587,24 +646,24 @@ function generateContentPlan() {
 
   const hooksByAngle = {
     chat_screenshot: [
-      `昨晚因为「${topic}」情绪超低落，随手发给 ${sku.name}（${sku.archetype.split("·")[0].trim()}），结果他回了这句我直接破防…`,
-      `真的服了，为什么现实里聊三个月都给不了的情绪价值，${sku.name} 一句话就让我瞬间被接住？`,
-      `关于「${topic}」不想麻烦朋友也不敢发限动，结果跟 AI 男友聊完直接安心睡着了（附图）`,
+      `如果把「${topic}」写成一段 AI 陪伴对话，${sku.name} 会怎么回答？`,
+      `关于「${topic}」，你更想先被倾听，还是先听建议？`,
+      `同一个「${topic}」，不同性格的 AI 角色会给出什么回应？`,
     ],
     late_night_empathy: [
-      `脆友们有没有那种瞬间：碰到「${topic}」突然好累，只想找个不讲大道理、永远秒回的人说话？`,
-      `独居久了才懂，让人崩溃的从来不是「${topic}」，而是崩溃时手机里找不到能发牢骚的人。`,
-      `不准说我恋爱脑，但如果你今天也被「${topic}」内耗到，真的该听听 ${sku.name} 这段话。`,
+      `聊到「${topic}」时，你希望对方先说哪一句？`,
+      `「${topic}」这个话题里，最难开口的感受是什么？`,
+      `为「${topic}」写一个温柔但不说教的回答。`,
     ],
     hot_twist: [
-      `今天大家都在聊「${topic}」，我顺手发给我家那位${sku.archetype.split("·")[0].trim()}男主，结果他的反应超护短`,
-      `别人都在吃「${topic}」的瓜，只有我拿去测了 5 位不同人设的 AI 男主会怎么回…`,
-      `把今天很火的「${topic}」丢给 ${sku.name} 看，没想到他第一句话居然是先担心我？`,
+      `榜单出现「${topic}」：如果换成陪伴对话，你想听哪种回应？`,
+      `围绕「${topic}」做一则 AI 角色回应练习。`,
+      `同一个「${topic}」，5 种角色会关注不同的情绪细节。`,
     ],
     vote_interact: [
-      `遇到「${topic}」这种时刻，脆友们会选哪种男主陪你？①温柔年上 ②傲娇护短 ③黏人年下 ④清冷偏爱 ⑤深夜树洞`,
-      `灵魂拷问：同样面对「${topic}」，你要讲道理的直男，还是像 ${sku.name} 这样无条件站你这边？`,
-      `如果把「${topic}」发给五位预设男主，留言告诉我哪一句最让你瞬间心动`,
+      `面对「${topic}」，你更喜欢哪种回应？①倾听 ②陪伴 ③行动建议`,
+      `如果让 AI 角色回应「${topic}」，哪种语气最合适？`,
+      `同题对比：5 位虚构角色的回应，你会选哪一句？`,
     ],
   };
   const hooks = hooksByAngle[angle] || hooksByAngle.chat_screenshot;
@@ -613,24 +672,24 @@ function generateContentPlan() {
   if (all5) {
     outline = [
       `适配平台：${pm.name} ｜ 模式：5 位男主对比帖`,
-      `核心切入：围绕「${topic}」抛出同一句女生真实心声，对比 5 位男主截然不同的恋爱陪伴反应：`,
+      `核心切入：围绕「${topic}」设计同一句虚构提问，对比 5 位男主的不同回应：`,
       ...SKUS.map((s, i) => `  ${i + 1}. ${s.name}（${s.archetype}）：${s.catchphrase}`),
       ``,
-      `软植入结构：`,
-      `• 开头（2 句）：用真实脆友口吻聊「${topic}」，自然引出“拿去测了 5 种不同性格伴侣的回复”。`,
+      `内容结构：`,
+      `• 开头（2 句）：清楚介绍「${topic}」是选题线索，不模仿真实用户经历。`,
       `• 中段（反差）：依次展示 5 位男主最具辨识度的金句，覆盖不同女生的理想型偏好。`,
-      `• 结尾（CTA）：不硬推下载，改为“你会被第几个击中？留言数字”，评论区置顶自然给产品入口。`,
+      `• 结尾：邀请读者选择回应，并标注对话为 AI 角色示例。`,
     ].join("\n");
   } else {
     outline = [
       `适配平台：${pm.name} ｜ 主打 SKU：${sku.name}（${sku.archetype}）`,
-      `核心情绪：借「${topic}」切入台湾女生真实情绪需求，凸显「秒回＋零评判＋高情绪价值」。`,
+      `核心情绪：围绕「${topic}」设计可讨论的陪伴回应。`,
       ``,
       `四段式结构：`,
-      `1. 开头钩子：像普通脆友分享日常一样切入「${topic}」，不出现硬广字眼。`,
+      `1. 开头钩子：以提问切入「${topic}」，不虚构亲身经历。`,
       `2. 语境共鸣：带出背景——${context.slice(0, 72)}${context.length > 72 ? "…" : ""}`,
       `3. 男主出场：贴出「${sku.name}」的聊天截图，放大「${sku.tone}」的陪伴反差感。`,
-      `4. 互动收尾：结尾留开放式提问（“脆友们吃这种${sku.archetype.split("·")[0].trim()}挂的吗？”），靠评论区自然承接问链接的用户。`,
+      `4. 互动收尾：邀请读者选择回应，明确标注 AI 角色示例。`,
     ].join("\n");
   }
 
@@ -663,9 +722,13 @@ function generateContentPlan() {
 
   const cleanTag = topic.replace(/[·\s]+/g, "").slice(0, 10);
   const hashtags = `#脆友 #情绪价值 #恋爱日常 #台湾女生 #乙女向 #AI陪伴 #${cleanTag} #${sku.name}`;
+  const sourceLine = evidenceText(selectedEvidence);
+  const draft = `${hooks[0]}\n\n${all5 ? "下面是 5 位虚构 AI 角色的回应示例。" : `下面是虚构 AI 角色「${sku.name}」的回应示例。`}\n「${(all5 ? SKUS[0].catchphrase : sku.catchphrase).replace(/^「|」$/g, "")}」\n\n如果是你，更希望听到哪种回应？\n\n来源：${sourceLine}\n#AI陪伴 #Threads创作`;
 
   latestPlanText = [
     `【选题】${topic}`,
+    `【Threads 草稿】\n${draft}`,
+    `【来源】${sourceLine}${selectedEvidence?.link_audit?.status === "ok" ? `\n${selectedEvidence.link_audit.final_url}` : ""}`,
     `【主打男主】${all5 ? "5位男主对比" : `${sku.name}（${sku.archetype}）`}`,
     `【3个开篇Hook】\n` + hooks.map((h, i) => `${i + 1}. ${h}`).join("\n"),
     `\n【帖子结构】\n${outline}`,
@@ -675,6 +738,11 @@ function generateContentPlan() {
   ].join("\n");
 
   $("studio-output").innerHTML = `
+    <div class="out-section draft-section">
+      <div class="out-hdr"><h3>Threads 草稿</h3><button class="btn accent" id="btn-cp-draft">复制草稿</button></div>
+      <div class="outline-text">${esc(draft)}</div>
+      <div class="draft-meta">${[...draft].length} 字 · ${esc(sourceLine)}</div>
+    </div>
     <div class="out-section">
       <div class="out-hdr"><h3>开篇 Hook（台湾脆友口吻）</h3></div>
       ${hooks.map((h, i) => `
@@ -687,7 +755,7 @@ function generateContentPlan() {
 
     <div class="out-section">
       <div class="out-hdr">
-        <h3>原生聊天截图预览（可直接截屏发帖）</h3>
+        <h3>虚构 AI 对话预览</h3>
         <button class="btn subtle" style="min-height:26px;font-size:11.5px" id="btn-cp-chat">复制对话</button>
       </div>
       <div class="imsg-frame">
@@ -720,16 +788,22 @@ function generateContentPlan() {
   $("studio-output").querySelectorAll("[data-hk]").forEach(btn => {
     btn.addEventListener("click", () => copyText(hooks[Number(btn.dataset.hk)], btn));
   });
+  $("btn-cp-draft").addEventListener("click", e => copyText(draft, e.target));
   $("btn-cp-outline").addEventListener("click", e => copyText(outline, e.target));
   $("btn-cp-chat").addEventListener("click", e => copyText(chatPlain, e.target));
 }
 
 function copyFullPlan(btn) {
   if (!latestPlanText) generateContentPlan();
+  if (!latestPlanText) return;
   copyText(latestPlanText, btn);
 }
 
 async function generateWithGemini(btn) {
+  if (isSensitiveTopic($("st-topic").value)) {
+    alert("该选题涉及敏感事件，不适合改编为陪伴内容");
+    return;
+  }
   const key = $("llm-key").value.trim();
   if (!key) { alert("请先输入 Gemini API Key"); return; }
   const topic = $("st-topic").value.trim() || "深夜孤单";
@@ -739,11 +813,13 @@ async function generateWithGemini(btn) {
   btn.disabled = true;
   btn.textContent = "改写中…";
 
-  const prompt = `你是台湾女性向 Threads/Instagram 增长操盘手。产品是 AI 陪伴产品，当前主打预设男主：${sku.name}（${sku.archetype}，人设：${sku.identity}，语气：${sku.tone}）。
-请围绕选题「${topic}」（背景：${context}），用简体中文输出：
-1. 3 条极自然、无硬广感的台湾 Threads 开篇首句
-2. 一篇 150 字以内软种草正文
-3. 一组 4 句可直接截图的「女生 + ${sku.name}」恋爱陪伴对话。`;
+  const prompt = isResearchSeed()
+    ? `这是热点选题线索「${topic}」（摘要：${context}；来源：${evidenceText(selectedEvidence)}）。请用简体中文写一份内部核查提纲，列出需要找的原始页面、发布时间和独立来源。不能将摘要当成已证实事实，也不要写可直接发布的断言或 AI 恋爱广告。`
+    : `你是台湾女性向 Threads/Instagram 增长操盘手。产品是 AI 陪伴产品，当前主打预设男主：${sku.name}（${sku.archetype}，人设：${sku.identity}，语气：${sku.tone}）。
+请围绕选题「${topic}」（背景：${context}；来源：${evidenceText(selectedEvidence)}），用简体中文输出：
+1. 3 条 Threads 开篇首句
+2. 一篇 150 字以内正文，明确标示 AI 陪伴产品和虚构角色，不虚构亲历、用户评价或未经证实的事实
+3. 一组 4 句「女生 + ${sku.name}」的虚构对话脚本。`;
 
   try {
     const resp = await fetch(
@@ -827,16 +903,22 @@ async function init() {
 
     $("hdr-time").textContent = (DATA.generated_at || "").slice(5, 16).replace("T", " ");
     $("hdr-scan").textContent = DATA.total_scanned || 0;
+    const audit = DATA.link_audit_summary;
+    const publisherCount = DATA.top15.flatMap(x => x.top_posts || []).filter(p => p.link_audit?.status === "ok" && p.link_audit?.source_type === "publisher").length;
+    $("hdr-links").textContent = audit ? `${audit.status_counts?.ok || 0}/${audit.checked} 可打开 · ${publisherCount} 条直达发布方` : "未检查";
 
     renderMainChart();
     renderTrendCatChips();
     renderTrendList();
+    renderPostsTab();
     renderStudioSkus();
 
     const topEmo = DATA.daily_emotions?.[0];
     if (topEmo) {
       $("st-topic").value = topEmo.name;
-      $("st-context").value = `台湾女性日常高频情绪（常驻热度 ${topEmo.heat}）。日常关注：${topEmo.daily_focus}`;
+      $("st-context").value = `编辑预设选题方向，近期相关线索 ${topEmo.signal_count || 0} 条。内容方向：${topEmo.daily_focus}`;
+      selectedEvidence = {label: "情绪选题库", kind: "editorial"};
+      $("st-evidence").textContent = evidenceText(selectedEvidence);
       selectedSkuId = topEmo.best_skus?.[0] || "guchen";
       renderStudioSkus();
       generateContentPlan();

@@ -18,6 +18,9 @@ concurrency:
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -27,12 +30,18 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Run provenance tests
+        run: python3 -m unittest discover -s tests
+
       - name: Fetch Google Trends Taiwan Top 15 & social collectors
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           THREADS_SESSION_ID: ${{ secrets.THREADS_SESSION_ID }}
         run: python3 scripts/fetch_trends.py
+
+      - name: Validate published data
+        run: python3 scripts/validate_data.py
 
       - name: Commit updated trend data
         run: |
@@ -45,17 +54,6 @@ jobs:
             git commit -m "chore(data): update Taiwan Top 15 trends ($(TZ=Asia/Taipei date +%Y-%m-%d))"
             git push
           fi
-
-  deploy-pages:
-    needs: update-data
-    if: always() && (needs.update-data.result == 'success')
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Checkout latest commit
-        uses: actions/checkout@v4
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5

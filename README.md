@@ -1,32 +1,37 @@
-# 情绪增长工作台 · 台湾趋势与女性情绪增长面板 (v3.0 Apple Design)
+# 台湾热点与 Threads 内容工作台
 
-> 遵循 [dickwu/apple-design-skill](https://github.com/dickwu/apple-design-skill)（Apple Human Interface Guidelines）重新设计，面向 **AI 陪伴产品（5 位预设男主恋爱与陪伴体验）** 的极简四板块增长工作台。每 24 小时通过 GitHub Actions 自动更新，零成本部署至 GitHub Pages。
+静态网站，用台湾搜索热点和第三方 Threads 话题榜辅助选题，并生成简体中文 Threads 草稿。首页是 Threads 话题榜。热点生成待核查讨论草稿，编辑预设的情绪方向生成 AI 角色示例。界面保留来源原文标题，其他界面文案使用简体中文。
 
-## 设计与产品架构
+## 三轮优化
 
-- **Apple Design System（v3.0）**：自动适配系统浅色 / 深色外观（`prefers-color-scheme`），Liquid Glass 仅用于浮动导航层，内容区采用高对比度 Apple Inset Grouped 实心卡片，并内建原生 Apple Messages 聊天截图预览卡。
-- **四大核心板块**：
-  1. **热点趋势**：Google Trends 台湾 Top 15、24H 交互折线图（附结论标题与 Top 3 对比 / 单话题聚焦），每条关键词直接露出 2～3 条最火帖子链接。
-  2. **代表帖子**：整合 Threads 台湾 24H 真实热议帖（含贴文峰值与上榜次数）、Top 15 代表讨论帖，以及 4 个开源采集器的扩展单帖视图。
-  3. **情绪热度（台湾女性日常・非事件性质）**：剥离突发新闻，聚焦 10 大台湾女性常驻日常情绪（附 7 日趋势、典型脆友语境、实时样本帖与适配男主；已预留日本区切换位）。
-  4. **内容加工（AI 男主 SKU 工坊）**：支持一键投入前三个板块的选题，内置 5 位可自定义预设男主（保存在本地），即时产出开篇 Hook、软植入结构与可直接截屏发图的原生聊天对话预览。
+| 轮次 | 目标 | 已实现 | 验收方式 |
+| --- | --- | --- | --- |
+| 1. 来源与链接 | 让每条参考链接有可追溯来源 | 每次采集检查 HTTP 可达性、最终域名、平台原帖 / 搜索页 / 聚合页 / 发布方页面；无法打开的链接禁用 | `python3 scripts/validate_data.py`，页面逐条显示状态 |
+| 2. Threads 创作 | 用热点线索生成可审阅草稿 | 话题榜、新闻、公开原帖分栏；热点生成核查讨论草稿，情绪方向生成标注虚构的 AI 角色示例；敏感事件不进入陪伴模板 | 从各栏投入选题，检查来源说明和草稿 |
+| 3. 自动化质量门槛 | 更新失败时避免发布误导数据 | 每日采集前运行单元测试，采集后校验来源字段，通过后提交数据并部署同一工作区快照 | GitHub Actions 运行记录，`python3 -m unittest discover -s tests` |
 
-## 已集成的 4 个 GitHub 开源采集扩展
+## 来源边界
 
-配置文件位于 [`config/watchlist.json`](config/watchlist.json)，主采集脚本 [`scripts/fetch_trends.py`](scripts/fetch_trends.py) 零依赖运行，同时模块化集成了以下 4 套开源方案（均在 [`scripts/collectors/`](scripts/collectors/) 下）：
+- [Google Trends 台湾](https://trends.google.com/trending?geo=TW&hl=zh-TW)：搜索热词、搜索量与增长数据。页面的 24 小时曲线由起始时间和当前指标估计，**不是** Google 提供的历史实测序列。
+- [tools.ccea.tw Threads 话题榜](https://tools.ccea.tw/threadscount/data/live_24h.json)：第三方话题聚合统计。贴文峰值、上榜次数与权重来自该提供方，话题搜索入口**不是** Threads 原帖。
+- Google Trends 附带新闻与 [Google News](https://news.google.com/)：新闻参考。Google News 链接可能仍停留在聚合页，页面会标记；新闻标题不能当作 Threads 用户帖或女性群体调查。
+- 可选采集器产出的 Threads / Instagram 单帖，只有链接检查通过且最终地址匹配平台原帖路径，才出现在“公开原帖”栏。
+- 平台可能限制自动访问。`访问受限` 或 `未能验证` 不等于内容不存在，但页面不会将其标为可核验原帖。
+- 10 个情绪方向是编辑预设。显示的线索条数是新闻参考与今日热词匹配数量，不是群体情绪热度。
 
-| 开源项目 | 定位 | 启用方式 |
-| :--- | :--- | :--- |
-| [instaloader/instaloader](https://github.com/instaloader/instaloader) | 定向盯盘台湾/日本女性向 IG 博主公开贴文（含真实点赞/评论数） | `pip install -r requirements-collectors.txt`，在 `config/watchlist.json` 维护 `instagram_accounts` |
-| [brightdata/instagram-scraper](https://github.com/brightdata/instagram-scraper) | 免登录批量采集 IG 公开贴文与 Reels | 在 GitHub Secrets 或本地环境变量配置 `BRIGHTDATA_API_KEY` |
-| [molkex/threads-private-api](https://github.com/molkex/threads-private-api) | Threads 关键词精抓与实时热帖雷达 | 按仓库安装并配置 `THREADS_SESSION_ID`，开启 `threads_private_api_enabled` |
-| [omkarcloud/threads-scraper](https://github.com/omkarcloud/threads-scraper) | 免官方 API Key 采集 Threads 公开贴文与回复 | 按仓库安装并在 `config/watchlist.json` 开启 `threads_scraper_enabled` |
-
-## 本机预览与自动更新
+## 本地运行
 
 ```bash
+python3 -m unittest discover -s tests
 python3 scripts/fetch_trends.py
+python3 scripts/validate_data.py
 python3 -m http.server 8891 --bind 127.0.0.1
 ```
 
-`.github/workflows/update-trends.yml` 每天 08:00（+08:00）自动更新数据并同步发布到 GitHub Pages。
+打开 `http://127.0.0.1:8891/`。`data/latest.json` 是页面数据，`data/archive/` 保留每日快照。链接检查并发执行，网络较慢时采集可能耗时几分钟。
+
+`.github/workflows/update-trends.yml` 每天 08:00（台湾时间）自动运行，也支持手动触发。需要在 GitHub 仓库设置中启用 Pages 的 GitHub Actions 部署方式。
+
+## 可选采集器
+
+`config/watchlist.json` 控制 Instagram 和 Threads 扩展采集；未安装或未配置的采集器不会产生原帖。`requirements-collectors.txt` 包含可直接安装的依赖。第三方 Threads 库需要按各自项目说明安装，且接口可能变化；它们不是官方 Threads 数据源。Gemini 改写需要用户在浏览器手动输入自己的 API Key，Key 不由站点服务器保存。
