@@ -30,7 +30,7 @@ python3 -m http.server 8891 --bind 127.0.0.1
 
 打开 `http://127.0.0.1:8891/`。`data/latest.json` 是页面数据，`data/archive/` 保留每日快照。链接检查并发执行，网络较慢时采集可能耗时几分钟。
 
-`.github/workflows/update-trends.yml` 每天 08:00（台湾时间）自动运行，也支持手动触发。需要在 GitHub 仓库设置中启用 Pages 的 GitHub Actions 部署方式。
+`.github/workflows/update-trends.yml` 在推送 `main`、每天 08:00（台湾时间）自动运行，也支持手动触发。需要在 GitHub 仓库设置中启用 Pages 的 GitHub Actions 部署方式。
 
 ## 可选采集器
 

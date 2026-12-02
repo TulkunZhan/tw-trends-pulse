@@ -1,6 +1,8 @@
 name: Daily Taiwan Trends Top 15 Update & Deploy
 
 on:
+  push:
+    branches: [main]
   schedule:
     # 每天台灣時間早上 08:00 (UTC 00:00) 自動更新一次（每 24 小時）
     - cron: '0 0 * * *'
