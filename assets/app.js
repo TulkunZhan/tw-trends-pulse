@@ -94,10 +94,12 @@ function auditedLink(post, label) {
   const text = label || post?.title || "查看来源";
   const url = audit.final_url || post?.url || "";
   const safe = audit.status === "ok" && /^https:\/\//i.test(url);
-  const body = `<span class="ptxt">${esc(text)}</span><span class="link-state">${esc(audit.domain || "未知域名")} · ${esc(source)} · ${esc(state)}</span>`;
+  const detail = `${audit.domain || "未知域名"} · ${source} · ${state}`;
+  const badge = audit.status === "ok" ? source : state;
+  const body = `<span class="psrc">${esc(post?.source || post?.platform || "参考")}</span><span class="ptxt">${esc(text)}</span><span class="link-state ${esc(audit.source_type || "unknown")}" title="${esc(detail)}">${esc(badge)}</span>`;
   return safe
-    ? `<a class="plink" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(audit.domain || "")}">${body}</a>`
-    : `<div class="plink disabled" title="${esc(post?.url || "")}">${body}</div>`;
+    ? `<a class="plink" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(detail)}">${body}</a>`
+    : `<div class="plink disabled" title="${esc(detail)}">${body}</div>`;
 }
 
 function evidenceText(source) {
@@ -324,7 +326,7 @@ function renderTrendList() {
     const isSel = chartMode === "single" && selectedRank === item.rank;
     const sensitive = isSensitiveTopic([item.keyword, ...(item.top_posts || []).map(p => p.title)].join(" "));
     const postLinks = (item.top_posts || []).slice(0, 3).map(p => {
-      return auditedLink(p, `${p.source} · ${p.title}`);
+      return auditedLink(p);
     }).join("");
 
     return `
@@ -423,7 +425,7 @@ function renderPostsTab() {
             </div>
           </div>
           <div class="post-links" style="margin-top:10px">
-            ${(item.posts || []).length ? item.posts.slice(0, 3).map(p => auditedLink(p, `${p.source} · ${p.title}`)).join("") : '<div class="empty-note">暂无可引用的新闻链接</div>'}
+            ${(item.posts || []).length ? item.posts.slice(0, 3).map(p => auditedLink(p)).join("") : '<div class="empty-note">暂无可引用的新闻链接</div>'}
           </div>
         </div>
         <div class="pc-foot">
@@ -491,7 +493,7 @@ function renderEmotionsTab() {
       return s ? `${s.name} · ${s.archetype.split("·")[0].trim()}` : sid;
     });
     const sampleHtml = (e.sample_posts && e.sample_posts.length)
-      ? e.sample_posts.map(p => auditedLink(p, `${p.source} · ${p.title}`)).join("")
+      ? e.sample_posts.map(p => auditedLink(p)).join("")
       : '<div class="empty-note">近 7 天暂无相关新闻参考</div>';
 
     return `
