@@ -3,8 +3,8 @@
   "source_url": "https://social.ifans.one/threads-trends/daily?open_in_browser=true",
   "date": "2026-12-03",
   "source_time": "2026/12/3 16:47（台湾时间）",
-  "collected_at": "2026-12-03T17:00:13+08:00",
-  "last_attempt_at": "2026-12-03T17:00:13+08:00",
+  "collected_at": "2026-12-03T17:06:04+08:00",
+  "last_attempt_at": "2026-12-03T17:06:04+08:00",
   "fetch_status": "ok",
   "access_note": "公开页面快照；排名与互动数据由 iFans 提供，并非 Threads 官方统计。",
   "top_posts": [
@@ -619,9 +619,9 @@
       "posts": 157,
       "likes": 61000,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E6%B4%BE%E5%A4%A7%E4%B8%B2%E8%81%AF",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E6%B4%BE%E5%A4%A7%E4%B8%B2%E8%81%AF"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 2,
@@ -630,9 +630,9 @@
       "posts": 115,
       "likes": 191,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E8%82%B2%E5%85%92%E6%97%A5%E5%B8%B8",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E8%82%B2%E5%85%92%E6%97%A5%E5%B8%B8"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 3,
@@ -641,9 +641,9 @@
       "posts": 114,
       "likes": 845,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E8%B2%93%E5%92%AA%E6%97%A5%E5%B8%B8",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E8%B2%93%E5%92%AA%E6%97%A5%E5%B8%B8"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 4,
@@ -652,9 +652,9 @@
       "posts": 92,
       "likes": 707,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%89%B5%E6%A5%AD%E6%97%A5%E8%A8%98",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%89%B5%E6%A5%AD%E6%97%A5%E8%A8%98"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 5,
@@ -663,9 +663,9 @@
       "posts": 91,
       "likes": 3224,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E8%82%A1",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E8%82%A1"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 6,
@@ -674,9 +674,9 @@
       "posts": 80,
       "likes": 2921,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%AF%B6%E5%8F%AF%E5%A4%A2",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%AF%B6%E5%8F%AF%E5%A4%A2"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 7,
@@ -685,9 +685,9 @@
       "posts": 79,
       "likes": 5020,
       "source_url": "https://social.ifans.one/threads-trends/tag/Pokemon%20Threads",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/Pokemon%20Threads"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 8,
@@ -696,9 +696,9 @@
       "posts": 73,
       "likes": 3202,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E4%BA%94%E6%9C%88%E5%A4%A9",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E4%BA%94%E6%9C%88%E5%A4%A9"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 9,
@@ -707,9 +707,9 @@
       "posts": 62,
       "likes": 2344,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E6%B5%B7%E5%B7%A1",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E6%B5%B7%E5%B7%A1"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 10,
@@ -718,9 +718,9 @@
       "posts": 61,
       "likes": 1332,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%82%B3%E8%AA%AA%E5%B0%8D%E6%B1%BA",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%82%B3%E8%AA%AA%E5%B0%8D%E6%B1%BA"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 11,
@@ -729,9 +729,9 @@
       "posts": 56,
       "likes": 1617,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%90%89%E4%BC%8A%E5%8D%A1%E5%93%87%20%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%20Chiikawa",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%90%89%E4%BC%8A%E5%8D%A1%E5%93%87%20%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F%20Chiikawa"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 12,
@@ -740,9 +740,9 @@
       "posts": 55,
       "likes": 5557,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E6%97%A5%E5%B8%B8",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E6%97%A5%E5%B8%B8"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 13,
@@ -751,9 +751,9 @@
       "posts": 54,
       "likes": 2869,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E7%89%B9%E6%88%B0%E8%8B%B1%E8%B1%AA",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E7%89%B9%E6%88%B0%E8%8B%B1%E8%B1%AA"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 14,
@@ -762,9 +762,9 @@
       "posts": 52,
       "likes": 3906,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E5%8D%97",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E5%8F%B0%E5%8D%97"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 15,
@@ -784,9 +784,9 @@
       "posts": 51,
       "likes": 252,
       "source_url": "https://social.ifans.one/threads-trends/tag/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4",
-      "link_status": "ok",
-      "http_status": 200,
-      "final_url": "https://social.ifans.one/threads-trends/tag/%E6%8E%92%E7%90%83%E5%B0%91%E5%B9%B4"
+      "link_status": "restricted",
+      "http_status": 429,
+      "final_url": null
     },
     {
       "rank": 17,
