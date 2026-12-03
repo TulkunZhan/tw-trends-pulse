@@ -221,7 +221,11 @@ function dailyRow(p, kind) {
 
 function verifiedTagUrl(tag) {
   const url = tag.final_url || tag.source_url || "";
-  return tag.link_status === "ok" && /^https:\/\/social\.ifans\.one\/threads-trends\/tag\//.test(url) ? url : "";
+  return ["ok", "cached_ok"].includes(tag.link_status) && /^https:\/\/social\.ifans\.one\/threads-trends\/tag\//.test(url) ? url : "";
+}
+
+function tagVerificationNote(tag) {
+  return tag.link_status === "cached_ok" ? `上次验证：${tag.verified_at || "时间未知"}` : tag.link_status === "ok" ? "本次已验证" : "链接待核验";
 }
 
 function renderDailyList() {
@@ -234,7 +238,7 @@ function renderDailyList() {
   $("daily-list-count").textContent = `${filtered.length} 条`;
   $("daily-search").placeholder = dailyView === "tags" ? "筛选话题或类别" : "筛选作者或内容";
   $("daily-list").innerHTML = filtered.length ? filtered.map(item => dailyView === "tags"
-    ? `<${verifiedTagUrl(item) ? "a" : "span"} class="daily-tag-row${verifiedTagUrl(item) ? "" : " unverified"}" ${verifiedTagUrl(item) ? `href="${esc(verifiedTagUrl(item))}" target="_blank" rel="noopener noreferrer"` : 'title="链接待核验"'}><span class="daily-rank ${item.rank <= 3 ? "leading" : ""}">${item.rank}</span><strong>${esc(item.name)}</strong><span class="daily-tag-category">${esc(item.category || "未分类")}</span><b>${fmtPosts(item.posts)} 篇</b><span class="daily-arrow">${verifiedTagUrl(item) ? "↗" : "·"}</span></${verifiedTagUrl(item) ? "a" : "span"}>`
+    ? `<${verifiedTagUrl(item) ? "a" : "span"} class="daily-tag-row${verifiedTagUrl(item) ? "" : " unverified"}" title="${esc(tagVerificationNote(item))}" ${verifiedTagUrl(item) ? `href="${esc(verifiedTagUrl(item))}" target="_blank" rel="noopener noreferrer"` : ""}><span class="daily-rank ${item.rank <= 3 ? "leading" : ""}">${item.rank}</span><strong>${esc(item.name)}</strong><span class="daily-tag-category">${esc(item.category || "未分类")}</span><b>${fmtPosts(item.posts)} 篇</b><span class="daily-arrow">${verifiedTagUrl(item) ? "↗" : "·"}</span></${verifiedTagUrl(item) ? "a" : "span"}>`
     : dailyRow(item, dailyView)).join("") : '<div class="daily-empty">没有符合条件的条目</div>';
 }
 
@@ -249,11 +253,11 @@ function renderDaily() {
     ["榜单帖子", `${(IFANS.top_posts || []).length} 条`, "已收录的公开排名"],
     ["最高赞数", lead ? `${fmtPosts(lead.likes)} 赞` : "—", lead?.author || ""],
     ["上升观察", `${(IFANS.rising_posts || []).length} 条`, "按源榜增长排序"],
-    ["热门话题", `${(IFANS.tags || []).length} 个`, `${(IFANS.tags || []).filter(x => verifiedTagUrl(x)).length} 个链接已验证`],
+    ["热门话题", `${(IFANS.tags || []).length} 个`, `${(IFANS.tags || []).filter(x => x.link_status === "ok").length} 个本次验证 · ${(IFANS.tags || []).filter(x => x.link_status === "cached_ok").length} 个上次验证`],
   ].map(([label, value, note]) => `<div class="daily-metric"><span>${label}</span><strong>${esc(value)}</strong><small>${esc(note)}</small></div>`).join("");
   $("daily-rising-preview").innerHTML = (IFANS.rising_posts || []).slice(0, 5).map(x => `<div class="daily-mini"><span>${x.rank}</span><strong>${esc(x.author)}</strong><b>+${fmtPosts(x.rate_per_hour)}/时</b></div>`).join("");
   $("daily-tags-preview").innerHTML = (IFANS.tags || []).slice(0, 6).map(x => verifiedTagUrl(x)
-    ? `<a class="daily-mini" href="${esc(verifiedTagUrl(x))}" target="_blank" rel="noopener noreferrer"><span>${x.rank}</span><strong>${esc(x.name)}</strong><b>${fmtPosts(x.posts)} 篇</b></a>`
+    ? `<a class="daily-mini" href="${esc(verifiedTagUrl(x))}" title="${esc(tagVerificationNote(x))}" target="_blank" rel="noopener noreferrer"><span>${x.rank}</span><strong>${esc(x.name)}</strong><b>${fmtPosts(x.posts)} 篇</b></a>`
     : `<span class="daily-mini" title="链接待核验"><span>${x.rank}</span><strong>${esc(x.name)}</strong><b>待核验</b></span>`).join("");
   renderDailyList();
 }

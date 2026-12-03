@@ -1,5 +1,6 @@
 """Check that the public ranking parser preserves its date and attribution."""
 
+import datetime as dt
 import sys
 import unittest
 from pathlib import Path
@@ -7,7 +8,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from collectors.ifans_daily import SOURCE_URL, number, parse_daily, verify_tag
+from collectors.ifans_daily import SOURCE_URL, number, parse_daily, retain_recent_verification, verify_tag
 
 
 SAMPLE = """
@@ -61,6 +62,18 @@ class IfansDailyTests(unittest.TestCase):
             result = verify_tag({"source_url": "https://social.ifans.one/threads-trends/tag/example"})
         self.assertEqual(result["link_status"], "unavailable")
         self.assertIsNone(result["final_url"])
+
+    def test_recent_verification_survives_temporary_restriction(self):
+        now = dt.datetime(2026, 12, 3, 17, tzinfo=dt.timezone(dt.timedelta(hours=8)))
+        url = "https://social.ifans.one/threads-trends/tag/example"
+        current = {"link_status": "restricted", "source_url": url}
+        previous = {"link_status": "ok", "final_url": url, "verified_at": now.isoformat()}
+        result = retain_recent_verification(current, previous, now)
+        self.assertEqual(result["link_status"], "cached_ok")
+        self.assertEqual(result["last_check_status"], "restricted")
+        self.assertEqual(result["final_url"], url)
+        previous["verified_at"] = (now - dt.timedelta(days=8)).isoformat()
+        self.assertEqual(retain_recent_verification(current, previous, now)["link_status"], "restricted")
 
 
 if __name__ == "__main__":

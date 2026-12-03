@@ -122,6 +122,7 @@ def verify_tag(tag: dict) -> dict:
     tag["link_status"] = "unavailable"
     tag["http_status"] = None
     tag["final_url"] = None
+    tag["verified_at"] = None
     try:
         request = urllib.request.Request(tag["source_url"], headers={"User-Agent": USER_AGENT}, method="GET")
         with urllib.request.urlopen(request, timeout=10) as response:
@@ -130,6 +131,7 @@ def verify_tag(tag: dict) -> dict:
             if urllib.parse.urlsplit(final_url).hostname == "social.ifans.one" and 200 <= response.status < 400:
                 tag["link_status"] = "ok"
                 tag["final_url"] = final_url
+                tag["verified_at"] = dt.datetime.now(TW).isoformat(timespec="seconds")
     except urllib.error.HTTPError as exc:
         tag["http_status"] = exc.code
         tag["link_status"] = "restricted" if exc.code in (403, 429) else "unavailable"
@@ -138,8 +140,31 @@ def verify_tag(tag: dict) -> dict:
     return tag
 
 
+def retain_recent_verification(tag: dict, previous: dict, now: dt.datetime) -> dict:
+    tag = tag.copy()
+    if tag["link_status"] == "ok" or previous.get("link_status") not in {"ok", "cached_ok"}:
+        return tag
+    verified_at = previous.get("verified_at") or previous.get("collected_at")
+    final_url = previous.get("final_url")
+    if not verified_at or not final_url or not final_url.startswith("https://social.ifans.one/threads-trends/tag/"):
+        return tag
+    try:
+        age = now - dt.datetime.fromisoformat(verified_at)
+    except ValueError:
+        return tag
+    if not dt.timedelta(0) <= age <= dt.timedelta(days=7):
+        return tag
+    tag["last_check_status"] = tag["link_status"]
+    tag["link_status"] = "cached_ok"
+    tag["final_url"] = final_url
+    tag["verified_at"] = verified_at
+    return tag
+
+
 def update(output: Path = OUTPUT) -> dict:
-    attempted_at = dt.datetime.now(TW).isoformat(timespec="seconds")
+    now = dt.datetime.now(TW)
+    attempted_at = now.isoformat(timespec="seconds")
+    previous = json.loads(output.read_text(encoding="utf-8")) if output.exists() else {}
     try:
         request = urllib.request.Request(SOURCE_URL, headers={"User-Agent": USER_AGENT, "Accept-Language": "zh-TW,zh;q=0.9"})
         with urllib.request.urlopen(request, timeout=20) as response:
@@ -147,8 +172,10 @@ def update(output: Path = OUTPUT) -> dict:
         data = parse_daily(page, attempted_at)
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
             data["tags"] = list(pool.map(verify_tag, data["tags"]))
+        prior_tags = {tag["source_url"]: {**tag, "collected_at": previous.get("collected_at")} for tag in previous.get("tags", [])}
+        data["tags"] = [retain_recent_verification(tag, prior_tags.get(tag["source_url"], {}), now) for tag in data["tags"]]
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError) as exc:
-        data = json.loads(output.read_text(encoding="utf-8")) if output.exists() else {
+        data = previous or {
             "source": "iFans Threads 日榜（第三方）", "source_url": SOURCE_URL,
             "date": None, "top_posts": [], "rising_posts": [], "tags": [],
         }

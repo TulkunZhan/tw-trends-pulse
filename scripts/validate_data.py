@@ -54,10 +54,12 @@ def validate_ifans(data: dict) -> list[str]:
     for tag in data.get("tags", []):
         if not tag.get("source_url", "").startswith("https://social.ifans.one/threads-trends/tag/"):
             errors.append("iFans tag has an unexpected source URL")
-        if tag.get("link_status") not in {"ok", "restricted", "unavailable", "unknown"}:
+        if tag.get("link_status") not in {"ok", "cached_ok", "restricted", "unavailable", "unknown"}:
             errors.append("iFans tag has no link verification status")
-        if tag.get("link_status") == "ok" and not tag.get("final_url", "").startswith("https://social.ifans.one/threads-trends/tag/"):
+        if tag.get("link_status") in {"ok", "cached_ok"} and not (tag.get("final_url") or "").startswith("https://social.ifans.one/threads-trends/tag/"):
             errors.append("iFans verified tag redirected outside the source")
+        if tag.get("link_status") == "cached_ok" and not tag.get("verified_at"):
+            errors.append("iFans cached tag has no verification time")
     return errors
 
 
