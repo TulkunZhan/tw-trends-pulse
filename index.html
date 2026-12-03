@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>台湾热点与 Threads 内容工作台</title>
+  <title>Threads 热榜与内容工作台</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -18,13 +18,17 @@
 
       <div class="sb-section-lbl">工作板块</div>
       <nav class="nav-list" id="navtabs">
-        <button class="nav-btn on" data-tab="trends">
+        <button class="nav-btn on" data-tab="daily">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h3l3-6 4 3 4-8 4 2"/><path d="M3 21h18"/></svg>
+          <span>Threads 日榜</span>
+        </button>
+        <button class="nav-btn" data-tab="trends">
           <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
           <span>热点趋势</span>
         </button>
         <button class="nav-btn" data-tab="posts">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-          <span>Threads 话题</span>
+          <span>话题线索</span>
         </button>
         <button class="nav-btn" data-tab="emotions">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
@@ -61,8 +65,42 @@
   <!-- 右侧主内容区（Solid Opaque Content Layer） -->
   <main class="main-area">
 
+    <section id="sec-daily">
+      <div class="daily-heading">
+        <div>
+          <div class="daily-eyebrow">台湾地区 / 公开内容观察</div>
+          <h1 class="page-title">Threads 每日热榜</h1>
+          <p class="page-desc">按赞数与增长查看第三方日榜，结合话题寻找内容切入点。</p>
+        </div>
+        <a class="btn accent" id="daily-source-link" href="https://social.ifans.one/threads-trends/daily?open_in_browser=true" target="_blank" rel="noopener noreferrer">查看 iFans 源榜 ↗</a>
+      </div>
+      <div class="daily-status" id="daily-status" role="status">正在读取日榜…</div>
+      <div class="daily-metrics" id="daily-metrics"></div>
+      <div class="daily-toolbar">
+        <div class="daily-tabs" role="tablist" aria-label="日榜视图">
+          <button class="on" data-daily-view="top">赞数排行</button>
+          <button data-daily-view="rising">上升最快</button>
+          <button data-daily-view="tags">热门话题</button>
+        </div>
+        <input class="input daily-search" id="daily-search" type="search" aria-label="筛选日榜" placeholder="筛选作者或内容">
+      </div>
+      <div class="daily-layout">
+        <div class="daily-primary">
+          <div class="daily-section-head"><h2 id="daily-list-title">赞数排行</h2><span id="daily-list-count"></span></div>
+          <div class="daily-list" id="daily-list"></div>
+        </div>
+        <aside class="daily-aside">
+          <div class="daily-aside-head"><h2>上升最快</h2><button class="text-action" data-open-daily="rising">查看全部 ↗</button></div>
+          <div id="daily-rising-preview"></div>
+          <div class="daily-aside-head"><h2>热门话题</h2><button class="text-action" data-open-daily="tags">查看全部 ↗</button></div>
+          <div id="daily-tags-preview"></div>
+        </aside>
+      </div>
+      <p class="daily-footnote">榜单和互动指标由 iFans 整理，并非 Threads 官方数据。摘要仅供选题参考；涉及事实与观点请到原文核查。</p>
+    </section>
+
     <!-- ========== 板块一：热点趋势 ========== -->
-    <section id="sec-trends">
+    <section id="sec-trends" style="display:none">
       <div class="page-hdr">
         <div>
           <h1 class="page-title">热点趋势</h1>
@@ -96,7 +134,7 @@
     <section id="sec-posts" style="display:none">
       <div class="page-hdr">
         <div>
-          <h1 class="page-title">Threads 话题</h1>
+          <h1 class="page-title">话题线索</h1>
           <p class="page-desc" id="posts-sub">第三方话题榜与可核验的公开原帖分开显示。</p>
         </div>
         <div class="segmented" id="posts-filter-bar" role="tablist" aria-label="帖子来源筛选">

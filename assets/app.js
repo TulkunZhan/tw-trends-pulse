@@ -2,6 +2,8 @@
 const $ = id => document.getElementById(id);
 
 let DATA = null;
+let IFANS = null;
+let dailyView = "top";
 let chartMode = "top3";
 let selectedRank = 1;
 let activeTrendCat = "all";
@@ -170,7 +172,7 @@ function fallbackCopy(text, cb) {
 
 /* ==================== Navigation ==================== */
 function showTab(tab) {
-  ["trends", "posts", "emotions", "studio"].forEach(k => {
+  ["daily", "trends", "posts", "emotions", "studio"].forEach(k => {
     const el = $("sec-" + k);
     if (el) el.style.display = k === tab ? "" : "none";
   });
@@ -185,6 +187,83 @@ function showTab(tab) {
 document.querySelectorAll("#navtabs button[data-tab]").forEach(b => {
   b.addEventListener("click", () => showTab(b.dataset.tab));
 });
+
+function setDailyView(view) {
+  dailyView = view;
+  document.querySelectorAll("[data-daily-view]").forEach(b => b.classList.toggle("on", b.dataset.dailyView === view));
+  renderDailyList();
+}
+
+document.querySelectorAll("[data-daily-view]").forEach(b => b.addEventListener("click", () => setDailyView(b.dataset.dailyView)));
+document.querySelectorAll("[data-open-daily]").forEach(b => b.addEventListener("click", () => {
+  setDailyView(b.dataset.openDaily);
+  $("sec-daily").scrollIntoView({behavior: "smooth"});
+}));
+$("daily-search").addEventListener("input", renderDailyList);
+
+function dailyRow(p, kind) {
+  const direct = p.original_url && /^https:\/\/www\.threads\.com\/@[^/]+\/post\//.test(p.original_url);
+  const source = p.source_url || IFANS.source_url;
+  const score = kind === "rising" ? `${fmtPosts(p.rate_per_hour)} /时` : `${fmtPosts(p.likes)} 赞`;
+  const summary = p.excerpt || "来源未提供摘要";
+  const safe = !isSensitiveTopic(summary);
+  return `<article class="daily-row">
+    <div class="daily-rank ${p.rank <= 3 ? "leading" : ""}">${p.rank}</div>
+    <div class="daily-row-content">
+      <div class="daily-row-top"><strong>${esc(p.author)}</strong><span>${esc(p.posted_time || "")} ${p.region_basis?.includes("推估") ? "· 地区推估" : ""}</span></div>
+      <p>${esc(summary)}</p>
+      <div class="daily-row-meta"><span>赞 ${fmtPosts(p.likes)}</span><span>回复 ${fmtPosts(p.replies)}</span>${p.growth ? `<span>增长 +${fmtPosts(p.growth)}</span>` : ""}</div>
+      <div class="daily-row-actions"><a href="${esc(source)}" target="_blank" rel="noopener noreferrer">第三方榜单 ↗</a>${direct ? `<a href="${esc(p.original_url)}" target="_blank" rel="noopener noreferrer">Threads 原文 ↗</a>` : '<span>原文链接待核验</span>'}${safe ? `<button onclick="sendIfansToStudio(${p.rank}, '${kind}')">加入创作</button>` : '<span>敏感话题</span>'}</div>
+    </div>
+    <div class="daily-score">${esc(score)}</div>
+  </article>`;
+}
+
+function verifiedTagUrl(tag) {
+  const url = tag.final_url || tag.source_url || "";
+  return tag.link_status === "ok" && /^https:\/\/social\.ifans\.one\/threads-trends\/tag\//.test(url) ? url : "";
+}
+
+function renderDailyList() {
+  if (!IFANS) return;
+  const query = $("daily-search").value.trim().toLowerCase();
+  const titles = {top: "赞数排行", rising: "上升最快", tags: "热门话题"};
+  $("daily-list-title").textContent = titles[dailyView];
+  const items = (dailyView === "top" ? IFANS.top_posts : dailyView === "rising" ? IFANS.rising_posts : IFANS.tags) || [];
+  const filtered = items.filter(x => `${x.author || ""} ${x.excerpt || ""} ${x.name || ""} ${x.category || ""}`.toLowerCase().includes(query));
+  $("daily-list-count").textContent = `${filtered.length} 条`;
+  $("daily-search").placeholder = dailyView === "tags" ? "筛选话题或类别" : "筛选作者或内容";
+  $("daily-list").innerHTML = filtered.length ? filtered.map(item => dailyView === "tags"
+    ? `<${verifiedTagUrl(item) ? "a" : "span"} class="daily-tag-row${verifiedTagUrl(item) ? "" : " unverified"}" ${verifiedTagUrl(item) ? `href="${esc(verifiedTagUrl(item))}" target="_blank" rel="noopener noreferrer"` : 'title="链接待核验"'}><span class="daily-rank ${item.rank <= 3 ? "leading" : ""}">${item.rank}</span><strong>${esc(item.name)}</strong><span class="daily-tag-category">${esc(item.category || "未分类")}</span><b>${fmtPosts(item.posts)} 篇</b><span class="daily-arrow">${verifiedTagUrl(item) ? "↗" : "·"}</span></${verifiedTagUrl(item) ? "a" : "span"}>`
+    : dailyRow(item, dailyView)).join("") : '<div class="daily-empty">没有符合条件的条目</div>';
+}
+
+function renderDaily() {
+  if (!IFANS) return;
+  const today = new Date().toLocaleDateString("en-CA", {timeZone: "Asia/Taipei"});
+  const stale = IFANS.date !== today;
+  const status = IFANS.fetch_status === "ok" || IFANS.fetch_status === "browser_verified" ? "来源已读取" : "自动采集受限";
+  $("daily-status").innerHTML = `<strong>${esc(IFANS.date || "无榜单日期")}${stale ? " · 历史快照" : " · 当日榜单"}</strong><span>${esc(status)} · iFans 第三方数据 · 来源时间 ${esc(IFANS.source_time || IFANS.collected_at || "未知")}</span>${stale || status === "自动采集受限" ? `<em>${esc(IFANS.access_note || "请查看源站获取实时排名")}</em>` : ""}`;
+  const lead = IFANS.top_posts?.[0];
+  $("daily-metrics").innerHTML = [
+    ["榜单帖子", `${(IFANS.top_posts || []).length} 条`, "已收录的公开排名"],
+    ["最高赞数", lead ? `${fmtPosts(lead.likes)} 赞` : "—", lead?.author || ""],
+    ["上升观察", `${(IFANS.rising_posts || []).length} 条`, "按源榜增长排序"],
+    ["热门话题", `${(IFANS.tags || []).length} 个`, `${(IFANS.tags || []).filter(x => verifiedTagUrl(x)).length} 个链接已验证`],
+  ].map(([label, value, note]) => `<div class="daily-metric"><span>${label}</span><strong>${esc(value)}</strong><small>${esc(note)}</small></div>`).join("");
+  $("daily-rising-preview").innerHTML = (IFANS.rising_posts || []).slice(0, 5).map(x => `<div class="daily-mini"><span>${x.rank}</span><strong>${esc(x.author)}</strong><b>+${fmtPosts(x.rate_per_hour)}/时</b></div>`).join("");
+  $("daily-tags-preview").innerHTML = (IFANS.tags || []).slice(0, 6).map(x => verifiedTagUrl(x)
+    ? `<a class="daily-mini" href="${esc(verifiedTagUrl(x))}" target="_blank" rel="noopener noreferrer"><span>${x.rank}</span><strong>${esc(x.name)}</strong><b>${fmtPosts(x.posts)} 篇</b></a>`
+    : `<span class="daily-mini" title="链接待核验"><span>${x.rank}</span><strong>${esc(x.name)}</strong><b>待核验</b></span>`).join("");
+  renderDailyList();
+}
+
+function sendIfansToStudio(rank, kind) {
+  const post = (kind === "rising" ? IFANS.rising_posts : IFANS.top_posts)?.find(x => x.rank === rank);
+  if (!post || isSensitiveTopic(post.excerpt)) return;
+  const source = post.original_url || post.source_url || IFANS.source_url;
+  markStudioReady(`${post.author} 的热帖线索`, `iFans ${IFANS.date} 第三方榜单：${post.excerpt}。采样时 ${fmtPosts(post.likes)} 赞、${fmtPosts(post.replies)} 回复。`, "zhouxu", "hot_twist", {label: post.original_url ? "iFans 榜单 / Threads 原文" : "iFans 第三方榜单", url: source, kind: "topic"});
+}
 
 $("st-topic").addEventListener("input", () => {
   if (isResearchSeed()) $("st-context").value = "";
@@ -898,6 +977,15 @@ function resetDefaultSkus() {
 
 /* ==================== Init ==================== */
 async function init() {
+  try {
+    const dailyResponse = await fetch(`data/ifans_daily.json?t=${Date.now() >> 16}`);
+    if (!dailyResponse.ok) throw new Error("日榜数据不可用");
+    IFANS = await dailyResponse.json();
+    renderDaily();
+  } catch (err) {
+    $("daily-status").textContent = `日榜暂时不可用：${err.message}`;
+    $("daily-list").innerHTML = '<div class="daily-empty">请查看 iFans 源榜获取实时数据。</div>';
+  }
   try {
     const res = await fetch(`data/latest.json?t=${Date.now() >> 16}`);
     if (!res.ok) throw new Error("读取 data/latest.json 失败");

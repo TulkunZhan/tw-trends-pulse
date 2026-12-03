@@ -32,6 +32,9 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install public ranking parser
+        run: python3 -m pip install 'beautifulsoup4>=4.13,<5'
+
       - name: Run provenance tests
         run: python3 -m unittest discover -s tests
 
@@ -41,6 +44,9 @@ jobs:
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           THREADS_SESSION_ID: ${{ secrets.THREADS_SESSION_ID }}
         run: python3 scripts/fetch_trends.py
+
+      - name: Fetch iFans Threads daily ranking
+        run: python3 scripts/collectors/ifans_daily.py
 
       - name: Validate published data
         run: python3 scripts/validate_data.py

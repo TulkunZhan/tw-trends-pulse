@@ -1,6 +1,12 @@
 # 台湾热点与 Threads 内容工作台
 
-静态网站，用台湾搜索热点和第三方 Threads 话题榜辅助选题，并生成简体中文 Threads 草稿。首页展示趋势图和关键词列表，Threads 话题可从侧边导航进入。热点生成待核查讨论草稿，编辑预设的情绪方向生成 AI 角色示例。界面保留来源原文标题，其他界面文案使用简体中文。
+静态网站，以 [iFans Threads 日榜](https://social.ifans.one/threads-trends/daily?open_in_browser=true)作为首页主要线索，按赞数、增速和话题浏览；Google Trends、第三方话题榜、情绪选题和 Threads 草稿放在次级视图。iFans 是第三方统计来源，并非 Threads/Meta 官方数据。页面保存短摘要和来源链接，不搬运原帖全文。热点生成待核查讨论草稿，编辑预设的情绪方向生成 AI 角色示例。来源原文保留原语言，网站界面文案使用简体中文。
+
+## iFans 日榜采集
+
+`python3 -m pip install 'beautifulsoup4>=4.13,<5'` 后运行 `python3 scripts/collectors/ifans_daily.py`。采集器解析公开日榜 HTML，保存来源日期、来源时间、榜单摘要、赞数排行、上升最快和热门话题到 `data/ifans_daily.json`。它逐条验证话题页是否可打开且最终仍在 iFans 域名，未验证的链接不提供跳转。iFans 页面标为第三方榜单，未取得 Threads 原文地址的条目明确显示“原文链接待核验”。
+
+源站可能对部分请求返回 HTTP 403；2026-12-03 的 Python 采集已成功取得 30 条赞数排行、10 条上升排行和 20 个话题。自动任务每日尝试更新。若源站限制访问，任务保留快照日期并写入受限状态，界面不会标为实时榜单。
 
 ## 三轮优化
 

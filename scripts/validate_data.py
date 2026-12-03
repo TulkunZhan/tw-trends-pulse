@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from link_audit import is_public_https, iter_posts, source_type
 
@@ -36,9 +37,34 @@ def validate(data: dict) -> list[str]:
     return errors
 
 
+def validate_ifans(data: dict) -> list[str]:
+    errors = []
+    if not data.get("date") or not data.get("source_time"):
+        errors.append("iFans ranking has no source date or time")
+    if urlsplit(data.get("source_url", "")).hostname != "social.ifans.one":
+        errors.append("iFans ranking has an unexpected source host")
+    if not data.get("top_posts") or not data.get("tags"):
+        errors.append("iFans ranking has no posts or tags")
+    for post in data.get("top_posts", []) + data.get("rising_posts", []):
+        if urlsplit(post.get("source_url", data.get("source_url", ""))).hostname != "social.ifans.one":
+            errors.append("iFans post has an unexpected ranking source")
+        original = post.get("original_url")
+        if original and (not is_public_https(original) or source_type(original) != "platform_post"):
+            errors.append("iFans post has an invalid original Threads URL")
+    for tag in data.get("tags", []):
+        if not tag.get("source_url", "").startswith("https://social.ifans.one/threads-trends/tag/"):
+            errors.append("iFans tag has an unexpected source URL")
+        if tag.get("link_status") not in {"ok", "restricted", "unavailable", "unknown"}:
+            errors.append("iFans tag has no link verification status")
+        if tag.get("link_status") == "ok" and not tag.get("final_url", "").startswith("https://social.ifans.one/threads-trends/tag/"):
+            errors.append("iFans verified tag redirected outside the source")
+    return errors
+
+
 if __name__ == "__main__":
     path = Path(__file__).resolve().parent.parent / "data" / "latest.json"
     errors = validate(json.loads(path.read_text(encoding="utf-8")))
+    errors.extend(validate_ifans(json.loads((path.parent / "ifans_daily.json").read_text(encoding="utf-8"))))
     if errors:
         raise SystemExit("\n".join(errors))
     print("Data provenance checks passed")
