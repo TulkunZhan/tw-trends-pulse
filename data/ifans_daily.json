@@ -4,9 +4,9 @@
   "date": "2026-12-05",
   "source_time": "2026/12/5 12:27（台湾时间）",
   "collected_at": "2026-12-05T12:50:42+08:00",
-  "last_attempt_at": "2026-12-05T12:50:42+08:00",
-  "fetch_status": "ok",
-  "access_note": "公开页面快照；排名与互动数据由 iFans 提供，并非 Threads 官方统计。",
+  "last_attempt_at": "2026-12-06T12:26:23+08:00",
+  "fetch_status": "restricted",
+  "access_note": "本次采集受限（HTTPError）；显示 2026-12-05 的已标注快照。",
   "top_posts": [
     {
       "rank": 1,
