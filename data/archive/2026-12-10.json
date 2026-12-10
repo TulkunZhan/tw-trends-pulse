@@ -1,0 +1,2923 @@
+{
+  "schema_version": "3.0",
+  "region": "TW",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:41:40.240884+08:00",
+  "next_update_hint": "2026-12-11 19:41 +08:00",
+  "total_scanned": 136,
+  "top15": [
+    {
+      "rank": 1,
+      "keyword": "muse",
+      "volume": 50000,
+      "growth_pct": 1000,
+      "composite_score": 99.9,
+      "is_active": true,
+      "category_id": "tech",
+      "category_name": "科技数码",
+      "category_color": "#34E5FF",
+      "related_queries": [
+        "meta muse"
+      ],
+      "started_at": "2026-12-10T02:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 4.5
+        },
+        {
+          "label": "23:00",
+          "value": 5.2
+        },
+        {
+          "label": "01:00",
+          "value": 6.0
+        },
+        {
+          "label": "03:00",
+          "value": 31.8
+        },
+        {
+          "label": "05:00",
+          "value": 45.7
+        },
+        {
+          "label": "07:00",
+          "value": 56.3
+        },
+        {
+          "label": "09:00",
+          "value": 65.4
+        },
+        {
+          "label": "11:00",
+          "value": 73.4
+        },
+        {
+          "label": "13:00",
+          "value": 80.8
+        },
+        {
+          "label": "15:00",
+          "value": 87.6
+        },
+        {
+          "label": "17:00",
+          "value": 93.9
+        },
+        {
+          "label": "19:00",
+          "value": 99.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "Meta Muse來台啦！怎麼下載、有沒有收費、五大實用指令「手把手教學」一次看",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Meta 旗下 Muse 正式登陸 Apple CarPlay，正面迎戰 Gemini 與 ChatGPT",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZeUhqZG1hNHpUSnBwRmlyVFdTTHctSnBfclZTZnQ2QXpVMmx2ekUyVHMzODFQdHZZNUdQdkNleE9tdk9FVG5WNDhNRGFxRWRaTlE?oc=5",
+          "source": "電腦王阿達",
+          "platform": "新闻参考",
+          "published_at": "12-09 09:40",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZeUhqZG1hNHpUSnBwRmlyVFdTTHctSnBfclZTZnQ2QXpVMmx2ekUyVHMzODFQdHZZNUdQdkNleE9tdk9FVG5WNDhNRGFxRWRaTlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Muse是什麼？實測Meta爆紅AI助理：免費額度大方，3個玩法比ChatGPT更像助理！",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGRtQzBXZXBHZFRyWHdvN2dmVzFiX2o2cWg1YU5jZHB5d0pPZ2hXRUIyblJZVWFpQ1VmX2RkVkVlVktQUHY1ZEFLbFE5ZFlkcHV6TTcxZ0p6Rzh1X0tHMC1oUi1aN3hlakNmTkpn?oc=5",
+          "source": "數位時代",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:36",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGRtQzBXZXBHZFRyWHdvN2dmVzFiX2o2cWg1YU5jZHB5d0pPZ2hXRUIyblJZVWFpQ1VmX2RkVkVlVktQUHY1ZEFLbFE5ZFlkcHV6TTcxZ0p6Rzh1X0tHMC1oUi1aN3hlakNmTkpn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=muse",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=muse",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=muse"
+    },
+    {
+      "rank": 2,
+      "keyword": "張忠謀",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 89.3,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [],
+      "started_at": "2026-12-09T23:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 5.4
+        },
+        {
+          "label": "23:00",
+          "value": 18.3
+        },
+        {
+          "label": "01:00",
+          "value": 32.7
+        },
+        {
+          "label": "03:00",
+          "value": 42.5
+        },
+        {
+          "label": "05:00",
+          "value": 50.5
+        },
+        {
+          "label": "07:00",
+          "value": 57.5
+        },
+        {
+          "label": "09:00",
+          "value": 63.7
+        },
+        {
+          "label": "11:00",
+          "value": 69.5
+        },
+        {
+          "label": "13:00",
+          "value": 74.9
+        },
+        {
+          "label": "15:00",
+          "value": 79.9
+        },
+        {
+          "label": "17:00",
+          "value": 84.7
+        },
+        {
+          "label": "19:00",
+          "value": 89.3
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "張忠謀坦言台積電出海是因「台灣缺電」？經濟部急發聲：未有聽聞",
+          "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNWjJ2ekxzUWtEakthVWdiR2FRbTBjYXZYOGpyRzNid2dhTFZ3eGVpOGVCVVU1czVUS2JNWnZsa3NWWm8ySUlmTGd6VHA0OTA1dEVHbTdrc0NMSUR3M29xNVd1RXFseHhFYVZBRm5IZTVERDd3c056Tl9IamQ4YUJoOW5MVnZ6M0t6MGl0T0hIcGh2VnBrT1dUVGdWTExHSFlvU3BSWjNCMXdwMkRUUkMyWG1EZ0FzRFhGM0haTnlmVW1jUlctSFhrcG5LMXhPcTlDTFBVanlhLXJrU2twUUtHaHNBMTJoR2tqdVhpREtFZF9lNUF4OGJXMmRmQ1VOeXlaNVI3VkRfdldKeEFRbnNFOXgybXJKVlFRR1ZQTDdJQ1pNV1REVUV6cDV5eDBWU0VJSDNsb3lVYWhQXzZtNV9pVVhoNzRkOTRoUzNoNFBGRjZTMVQ3VHJodGM1XzYtdDBVd2hSdDl1V19pX0lzN2F3QWpib1Fhc2pyTlhpT3FPN29halBvSjVBT0hPZWp5OEJjc211NzVhdzFscVotOXU1X3lwanEtXy1KSklQcTBzQl9CY291dkVKYjA1dTM4QXhaT1Vr?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-10 13:53",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNWjJ2ekxzUWtEakthVWdiR2FRbTBjYXZYOGpyRzNid2dhTFZ3eGVpOGVCVVU1czVUS2JNWnZsa3NWWm8ySUlmTGd6VHA0OTA1dEVHbTdrc0NMSUR3M29xNVd1RXFseHhFYVZBRm5IZTVERDd3c056Tl9IamQ4YUJoOW5MVnZ6M0t6MGl0T0hIcGh2VnBrT1dUVGdWTExHSFlvU3BSWjNCMXdwMkRUUkMyWG1EZ0FzRFhGM0haTnlmVW1jUlctSFhrcG5LMXhPcTlDTFBVanlhLXJrU2twUUtHaHNBMTJoR2tqdVhpREtFZF9lNUF4OGJXMmRmQ1VOeXlaNVI3VkRfdldKeEFRbnNFOXgybXJKVlFRR1ZQTDdJQ1pNV1REVUV6cDV5eDBWU0VJSDNsb3lVYWhQXzZtNV9pVVhoNzRkOTRoUzNoNFBGRjZTMVQ3VHJodGM1XzYtdDBVd2hSdDl1V19pX0lzN2F3QWpib1Fhc2pyTlhpT3FPN29halBvSjVBT0hPZWp5OEJjc211NzVhdzFscVotOXU1X3lwanEtXy1KSklQcTBzQl9CY291dkVKYjA1dTM4QXhaT1Vr?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "張忠謀不認同「台積電是台灣矽盾」 談海外設廠吐實：台灣缺電",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdVFnQnNteGphdmJzcThlT1BlLWRHSUl6WGdLa251NTdWSktKRVRCSy1STnJ1Ujd6cGxqOVV0WlRTWWlhRE9NTmp2S3NXb0tlODhjYzNUV3AzXzQ?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "platform": "新闻参考",
+          "published_at": "12-10 06:58",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdVFnQnNteGphdmJzcThlT1BlLWRHSUl6WGdLa251NTdWSktKRVRCSy1STnJ1Ujd6cGxqOVV0WlRTWWlhRE9NTmp2S3NXb0tlODhjYzNUV3AzXzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "張忠謀哈佛商業評論專訪：台積電營運核心當然在台灣| 產經",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Y3A3bVF0dnBOTmlPclZFNEtteDBCMG5jeW1YWWlFbENFNHVYUUNZcmJtdnFteHV0R0ZLWEVCRTFjb18yZkRiT0twVlBYd2lUZDE1RllmTlBjZVd6RHc?oc=5",
+          "source": "中央社 CNA",
+          "platform": "新闻参考",
+          "published_at": "12-10 01:30",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Y3A3bVF0dnBOTmlPclZFNEtteDBCMG5jeW1YWWlFbENFNHVYUUNZcmJtdnFteHV0R0ZLWEVCRTFjb18yZkRiT0twVlBYd2lUZDE1RllmTlBjZVd6RHc?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%BC%B5%E5%BF%A0%E8%AC%80",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BC%B5%E5%BF%A0%E8%AC%80",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%BC%B5%E5%BF%A0%E8%AC%80"
+    },
+    {
+      "rank": 3,
+      "keyword": "駕駛",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 87.1,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [],
+      "started_at": "2026-12-10T17:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.9
+        },
+        {
+          "label": "23:00",
+          "value": 4.5
+        },
+        {
+          "label": "01:00",
+          "value": 4.2
+        },
+        {
+          "label": "03:00",
+          "value": 3.5
+        },
+        {
+          "label": "05:00",
+          "value": 3.4
+        },
+        {
+          "label": "07:00",
+          "value": 4.1
+        },
+        {
+          "label": "09:00",
+          "value": 4.5
+        },
+        {
+          "label": "11:00",
+          "value": 4.1
+        },
+        {
+          "label": "13:00",
+          "value": 3.4
+        },
+        {
+          "label": "15:00",
+          "value": 5.2
+        },
+        {
+          "label": "17:00",
+          "value": 39.8
+        },
+        {
+          "label": "19:00",
+          "value": 87.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "韓國真航空機師降落前起衝突 毆打副駕駛2人均遭停飛",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oaWNrYnZZdEFpUk5hZ2dCUkF2VEZHU21XMVFYQUVEX1BRaFFUY1RRWlVkODA1RW5TYTFmejh2TDkzaTVjNldON3JId09TbjQ?oc=5",
+          "source": "公視新聞",
+          "platform": "新闻参考",
+          "published_at": "12-09 19:43",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oaWNrYnZZdEFpUk5hZ2dCUkF2VEZHU21XMVFYQUVEX1BRaFFUY1RRWlVkODA1RW5TYTFmejh2TDkzaTVjNldON3JId09TbjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "特斯拉無人駕駛計程車Cybercab在台亮相 前衛造型蝴蝶門無方向盤踏板",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pS0UxcXdTRDRzeVVNUmNCTnN4ek1fRHRjQUhERThhV0Fmek53NER2Q2szYnQ1YlhZbXpfMmNCUE9NU3NUOGtVbFlyZ3VrZ011dGJ3?oc=5",
+          "source": "中央社 CNA",
+          "platform": "新闻参考",
+          "published_at": "12-09 17:59",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pS0UxcXdTRDRzeVVNUmNCTnN4ek1fRHRjQUhERThhV0Fmek53NER2Q2szYnQ1YlhZbXpfMmNCUE9NU3NUOGtVbFlyZ3VrZ011dGJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "75歲以上駕駛換照再增新門檻！違規肇事須自費重回駕訓班擬12月31日上路",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LZ2dEb0NzWWFyQzJuUFVhV2xRcWJYTHl1WEluTDhwTF8tcW1KVk5pTDFvWTdFT2pLMk02U29vczMxNzZ4ZGpjelo1Skw?oc=5",
+          "source": "地球黃金線",
+          "platform": "新闻参考",
+          "published_at": "12-09 17:27",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LZ2dEb0NzWWFyQzJuUFVhV2xRcWJYTHl1WEluTDhwTF8tcW1KVk5pTDFvWTdFT2pLMk02U29vczMxNzZ4ZGpjelo1Skw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%A7%95%E9%A7%9B",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%A7%95%E9%A7%9B",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%A7%95%E9%A7%9B"
+    },
+    {
+      "rank": 4,
+      "keyword": "muse是什麼",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 84.0,
+      "is_active": true,
+      "category_id": "tech",
+      "category_name": "科技数码",
+      "category_color": "#34E5FF",
+      "related_queries": [
+        "muse 邀請碼",
+        "muse ai 是 什麼",
+        "muse 台灣"
+      ],
+      "started_at": "2026-12-10T10:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.8
+        },
+        {
+          "label": "23:00",
+          "value": 4.4
+        },
+        {
+          "label": "01:00",
+          "value": 4.1
+        },
+        {
+          "label": "03:00",
+          "value": 3.4
+        },
+        {
+          "label": "05:00",
+          "value": 3.2
+        },
+        {
+          "label": "07:00",
+          "value": 3.9
+        },
+        {
+          "label": "09:00",
+          "value": 5.0
+        },
+        {
+          "label": "11:00",
+          "value": 32.4
+        },
+        {
+          "label": "13:00",
+          "value": 50.0
+        },
+        {
+          "label": "15:00",
+          "value": 63.2
+        },
+        {
+          "label": "17:00",
+          "value": 74.2
+        },
+        {
+          "label": "19:00",
+          "value": 84.0
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "Meta Muse台灣怎麼用？AI代理申請步驟、免費額度與10億代幣領取一次看",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTFE4YXNDaUlzV1N1V19sZHB5T0ZHWFZYYzdrVVhRV3l3R1hoMHo1a3JBQnpQU21uNS1uUnl4cldiRmVlVmcxX2wzbFZWS0JmOVdhYmFqY0pPSGw4SmFqQ3JHNFltUnc?oc=5",
+          "source": "104職場力",
+          "platform": "新闻参考",
+          "published_at": "12-10 10:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTFE4YXNDaUlzV1N1V19sZHB5T0ZHWFZYYzdrVVhRV3l3R1hoMHo1a3JBQnpQU21uNS1uUnl4cldiRmVlVmcxX2wzbFZWS0JmOVdhYmFqY0pPSGw4SmFqQ3JHNFltUnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Meta Muse AI是什麼、怎麼用？6大功能、下載方式與海外評價一次看",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NU16emJmNUtnRDJzUVV1N0JpRmNwVGVEY2VhSjlIS29HUUhXaVlaR19wNXVVT2dIQXlYbk1wSDFIUFROZERmVUhsNFBPV1JtcjBJOHF2U1p5enZnUnBMcw?oc=5",
+          "source": "Marie Claire 美麗佳人",
+          "platform": "新闻参考",
+          "published_at": "12-10 13:43",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NU16emJmNUtnRDJzUVV1N0JpRmNwVGVEY2VhSjlIS29HUUhXaVlaR19wNXVVT2dIQXlYbk1wSDFIUFROZERmVUhsNFBPV1JtcjBJOHF2U1p5enZnUnBMcw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Muse AI是什麼？跟ChatGPT差在哪？台灣免費下載、3大逆天玩法曝",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXc0xBY0E0cTRRUk1keTVkSFdCOEpLVE1oV2dmdWQ5TG1mSDJVWWMtWE9nM1ltSlJmSnpMdm4wY0dENUVocVZxU05tbFrSAVJBVV95cUxQZS1TaTRaekdzbVVrcEVLUU01blpZTUhQU0Y5OTdMWks1d1VaNVNLTWpRM1kwRlJtOVFxc2VLc0l2bWVLOVMzOXZWNkNOcEdNX0VR?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 09:52",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXc0xBY0E0cTRRUk1keTVkSFdCOEpLVE1oV2dmdWQ5TG1mSDJVWWMtWE9nM1ltSlJmSnpMdm4wY0dENUVocVZxU05tbFrSAVJBVV95cUxQZS1TaTRaekdzbVVrcEVLUU01blpZTUhQU0Y5OTdMWks1d1VaNVNLTWpRM1kwRlJtOVFxc2VLc0l2bWVLOVMzOXZWNkNOcEdNX0VR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=muse%E6%98%AF%E4%BB%80%E9%BA%BC",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=muse%E6%98%AF%E4%BB%80%E9%BA%BC",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=muse%E6%98%AF%E4%BB%80%E9%BA%BC"
+    },
+    {
+      "rank": 5,
+      "keyword": "孟耿如",
+      "volume": 2000,
+      "growth_pct": 800,
+      "composite_score": 82.2,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "周丹薇"
+      ],
+      "started_at": "2026-12-09T22:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 4.9
+        },
+        {
+          "label": "23:00",
+          "value": 19.6
+        },
+        {
+          "label": "01:00",
+          "value": 31.5
+        },
+        {
+          "label": "03:00",
+          "value": 40.1
+        },
+        {
+          "label": "05:00",
+          "value": 47.2
+        },
+        {
+          "label": "07:00",
+          "value": 53.5
+        },
+        {
+          "label": "09:00",
+          "value": 59.1
+        },
+        {
+          "label": "11:00",
+          "value": 64.3
+        },
+        {
+          "label": "13:00",
+          "value": 69.2
+        },
+        {
+          "label": "15:00",
+          "value": 73.7
+        },
+        {
+          "label": "17:00",
+          "value": 78.1
+        },
+        {
+          "label": "19:00",
+          "value": 82.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "孟耿如赴英國生活多時 大咖乾媽曝真實近況！「明年有機會過去」",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wamM0REJvWF9KVHNBZUxUM1FPZ2NOTkhxRmZ4c0ZoRmV5bm4tUkdtcGNWcjhsTGVaUnc1SWlyNHdvOVNyYk5yQmVR?oc=5",
+          "source": "娛樂星聞",
+          "platform": "新闻参考",
+          "published_at": "12-09 17:35",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wamM0REJvWF9KVHNBZUxUM1FPZ2NOTkhxRmZ4c0ZoRmV5bm4tUkdtcGNWcjhsTGVaUnc1SWlyNHdvOVNyYk5yQmVR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "孟耿如斷開黃子佼後住英國！乾媽周丹薇揭私下互動",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSzM2YURKVDJRdUZsdW1oUkdkZFlCa1NGY21uUGkzLU52WDZTX0luaVJ5RHdHSTk4MWFuLUxpNUFLQm81cTQ2T1JzMnNMeGV5MDdBU1JfSmxLM1hDMXI1REoyck56TnNzcHVoWk9jZ3YxeWdEX05GRU1aMTFUUXJEMWVLWnBFeFQyeklIV0p5QnZQYnJzMzFqUGg1aV9taXNKZUNYOVlCNEFVY3d5SzVRMFZTSElzTmNUQ2tkbFRVSmpIRFNDX0JSNGIyOW0yNTFBbmY4VVB2c1o4SlFpd3lSV0x6b3FNS3dyVjlpajFjZnp0NmFybUxiaDY2Q0dzOUlDS2t1eVZYOHduTk84YTZGY3Z6MXNvTUdvYWhZWmZucFBwejY5T1hOa3VZRVN1SzcyUlQ4TURDU3daR0tBUjFOMnlaWUpXV2JXLVl1T2ZYSW5qRkRVVkI3Y1hNSkQ?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-09 23:00",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSzM2YURKVDJRdUZsdW1oUkdkZFlCa1NGY21uUGkzLU52WDZTX0luaVJ5RHdHSTk4MWFuLUxpNUFLQm81cTQ2T1JzMnNMeGV5MDdBU1JfSmxLM1hDMXI1REoyck56TnNzcHVoWk9jZ3YxeWdEX05GRU1aMTFUUXJEMWVLWnBFeFQyeklIV0p5QnZQYnJzMzFqUGg1aV9taXNKZUNYOVlCNEFVY3d5SzVRMFZTSElzTmNUQ2tkbFRVSmpIRFNDX0JSNGIyOW0yNTFBbmY4VVB2c1o4SlFpd3lSV0x6b3FNS3dyVjlpajFjZnp0NmFybUxiaDY2Q0dzOUlDS2t1eVZYOHduTk84YTZGY3Z6MXNvTUdvYWhZWmZucFBwejY5T1hOa3VZRVN1SzcyUlQ4TURDU3daR0tBUjFOMnlaWUpXV2JXLVl1T2ZYSW5qRkRVVkI3Y1hNSkQ?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "孟耿如離婚1年半近況曝光！69歲大咖乾媽揭私下互動 鬆口明年飛英國探望",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xa3B1dGZrcWhzNmdpb1p1VmVPT2V2UkhTTnFySm9XU1BQTUx1b3BRakR0R3hJNXpXWjRzMmVET2dsVlZwanpyWk8tQ3R6SFdFVU13?oc=5",
+          "source": "鏡報",
+          "platform": "新闻参考",
+          "published_at": "12-10 08:39",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xa3B1dGZrcWhzNmdpb1p1VmVPT2V2UkhTTnFySm9XU1BQTUx1b3BRakR0R3hJNXpXWjRzMmVET2dsVlZwanpyWk8tQ3R6SFdFVU13?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%AD%9F%E8%80%BF%E5%A6%82",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%AD%9F%E8%80%BF%E5%A6%82",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%AD%9F%E8%80%BF%E5%A6%82"
+    },
+    {
+      "rank": 6,
+      "keyword": "台積電 11 月 營 收",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 80.2,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [
+        "台積電營收",
+        "台積電11月營收",
+        "台積電除息日"
+      ],
+      "started_at": "2026-12-10T15:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.6
+        },
+        {
+          "label": "23:00",
+          "value": 4.2
+        },
+        {
+          "label": "01:00",
+          "value": 3.9
+        },
+        {
+          "label": "03:00",
+          "value": 3.2
+        },
+        {
+          "label": "05:00",
+          "value": 3.1
+        },
+        {
+          "label": "07:00",
+          "value": 3.7
+        },
+        {
+          "label": "09:00",
+          "value": 4.2
+        },
+        {
+          "label": "11:00",
+          "value": 3.8
+        },
+        {
+          "label": "13:00",
+          "value": 4.8
+        },
+        {
+          "label": "15:00",
+          "value": 27.9
+        },
+        {
+          "label": "17:00",
+          "value": 59.5
+        },
+        {
+          "label": "19:00",
+          "value": 80.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "台積電11月營收月減！仍飆破5619億元 寫史上最強11月、單月次高",
+          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNbVJzNzdkdHplblFSek5PTmZiWE4tdFBQUmVtWGxZaEtuczNkUTl6QmJUdGtCZERiX0ZjaG5NcFcwVzJyU29tcE5QbDFxQW1WLUhtMnB0NXN1NFpqaEJNNkF4SGJxbERwSTBsMDhvOGZqTTVJM0Y0S2VKTUhTXzkwWlBXRURqRVVxemt2U0JyVklhR3JRbFpEdjhuUFEwNjJLX19OdnY0YkZ4dm9NamNhMGFSazFRX1ZYc054WXBTaURfaTdZZ3g4VU5nUjBBRlNvQlB2b0I4VC1FZ0lFVWU2MjM4eVpsbEdwUTRCUDJESm42U21HcGl1bFhzT2hyQ2dkSWJSMVBYQkE3MU14QjB4dTFoUEZsbUpodjh2U1ZSNDZ6UGRPMUVrWTVSQ0QyaEdOWGlHTFp6U0hPRVVndVpYakpYT0tBajVYVXZhVDlJcGJRRXpYWGJYb0JiUTdwRXpLR0FvQVNiTU81dUZEeFdwaDBHbWpPQmV4bTJNM1A0NFY4Ny15UWMzZGVQekJxMmhWNy1B?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-10 14:39",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNbVJzNzdkdHplblFSek5PTmZiWE4tdFBQUmVtWGxZaEtuczNkUTl6QmJUdGtCZERiX0ZjaG5NcFcwVzJyU29tcE5QbDFxQW1WLUhtMnB0NXN1NFpqaEJNNkF4SGJxbERwSTBsMDhvOGZqTTVJM0Y0S2VKTUhTXzkwWlBXRURqRVVxemt2U0JyVklhR3JRbFpEdjhuUFEwNjJLX19OdnY0YkZ4dm9NamNhMGFSazFRX1ZYc054WXBTaURfaTdZZ3g4VU5nUjBBRlNvQlB2b0I4VC1FZ0lFVWU2MjM4eVpsbEdwUTRCUDJESm42U21HcGl1bFhzT2hyQ2dkSWJSMVBYQkE3MU14QjB4dTFoUEZsbUpodjh2U1ZSNDZ6UGRPMUVrWTVSQ0QyaEdOWGlHTFp6U0hPRVVndVpYakpYT0tBajVYVXZhVDlJcGJRRXpYWGJYb0JiUTdwRXpLR0FvQVNiTU81dUZEeFdwaDBHbWpPQmV4bTJNM1A0NFY4Ny15UWMzZGVQekJxMmhWNy1B?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "【即時新聞】台積電11月營收突破5619億大關！前11月累計破5兆元創歷史新高",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJKVldYTk5UMmNraDZCb1VPMEFCZzBON1gtY0ZyQXFGNzk5OU1SMHN5YnI2R080YzctM254RVhEYjF5dEY3Y2VKM2tNVl84cHhIMDZNTXkzTmZ1ZzRvQWJ0Smkwa05zOV9YLUc2NmsxWmI1ZXF6TkVMSk52dVhybkQ3Y192a21fM0NySlpvZkY?oc=5",
+          "source": "CMoney投資網誌",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:54",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJKVldYTk5UMmNraDZCb1VPMEFCZzBON1gtY0ZyQXFGNzk5OU1SMHN5YnI2R080YzctM254RVhEYjF5dEY3Y2VKM2tNVl84cHhIMDZNTXkzTmZ1ZzRvQWJ0Smkwa05zOV9YLUc2NmsxWmI1ZXF6TkVMSk52dVhybkQ3Y192a21fM0NySlpvZkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "台積電營收／11月營收5,619億元、年增63.5%創同期新高，前11月衝破5兆大關、Q4財測達標近七成｜股市話題",
+          "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxONzdEMVRwWEdidXVpc1Yzd1R5bTV6OUx4bkxNemlzLWhiZ3Y4NkVGUGF5X09RRW1NM0pIeE1ueHg0U2V2eGYwSXBja3lLVXZieXZrTVBzYTdMSXIzRGgtNDdXb2hjeFZSdGtTb2NmZ01jczctU1VnX054NkdSTTdGd1UtQzJUU1ZkRDczaDdlMXRCaUdvYk5ZN005UkdXYXQwX1RZUWNSbkFxV3Q2VGptU3FGMS1ONERjZVA5cThya3pheUJoOXVsRHFrQW9IUVdOcE1zSGRFS1BBRDdSRUFWMFJUTU9lSUYta18yZzV4eTgyYWk4TnEyaU1fbEJoZzRlemtIN1ZtaGdEaUJxNzlzd1hjaGc4aUF5ZzViMkxkS2hFb1dEY21INGZKRExJdFQyWU51cTF0aXNkTjRiMmFSTzl3N0hOUjllSUlZdmwwbENkRHNadHRMOXJTLWxFckx4OE1DLTNkMWFISV9sVUNNYWZpTWxLcWJaU0JBMjIyNmttOFBoUWozSWVNN29XRkNQRkdFc0xoZ01EYjYwd0hWU2ZERlh1N2c1d09GbGIxd3NhcTlfU1VGVFltenYtWU9SeDd5eXYycThxaC1hQUM2SGxNZkVTc18zQnlVMGZsYlFCenNVekt2LXk0bjM4dkNjQmVCQXNQQmdEZVFLeXZnU1FJNjJEb0lCekl3YXRGcTRGdWRFYTdoN0liSEFTakdpZ1NsaXdlem1yOGJ1X1dqeTRZMXFqVVRQMzFUemVB?oc=5",
+          "source": "永豐金證券",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:48",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxONzdEMVRwWEdidXVpc1Yzd1R5bTV6OUx4bkxNemlzLWhiZ3Y4NkVGUGF5X09RRW1NM0pIeE1ueHg0U2V2eGYwSXBja3lLVXZieXZrTVBzYTdMSXIzRGgtNDdXb2hjeFZSdGtTb2NmZ01jczctU1VnX054NkdSTTdGd1UtQzJUU1ZkRDczaDdlMXRCaUdvYk5ZN005UkdXYXQwX1RZUWNSbkFxV3Q2VGptU3FGMS1ONERjZVA5cThya3pheUJoOXVsRHFrQW9IUVdOcE1zSGRFS1BBRDdSRUFWMFJUTU9lSUYta18yZzV4eTgyYWk4TnEyaU1fbEJoZzRlemtIN1ZtaGdEaUJxNzlzd1hjaGc4aUF5ZzViMkxkS2hFb1dEY21INGZKRExJdFQyWU51cTF0aXNkTjRiMmFSTzl3N0hOUjllSUlZdmwwbENkRHNadHRMOXJTLWxFckx4OE1DLTNkMWFISV9sVUNNYWZpTWxLcWJaU0JBMjIyNmttOFBoUWozSWVNN29XRkNQRkdFc0xoZ01EYjYwd0hWU2ZERlh1N2c1d09GbGIxd3NhcTlfU1VGVFltenYtWU9SeDd5eXYycThxaC1hQUM2SGxNZkVTc18zQnlVMGZsYlFCenNVekt2LXk0bjM4dkNjQmVCQXNQQmdEZVFLeXZnU1FJNjJEb0lCekl3YXRGcTRGdWRFYTdoN0liSEFTakdpZ1NsaXdlem1yOGJ1X1dqeTRZMXFqVVRQMzFUemVB?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%2011%20%E6%9C%88%20%E7%87%9F%20%E6%94%B6",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%2011%20%E6%9C%88%20%E7%87%9F%20%E6%94%B6",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%2011%20%E6%9C%88%20%E7%87%9F%20%E6%94%B6"
+    },
+    {
+      "rank": 7,
+      "keyword": "kelsey grammer",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 79.1,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [],
+      "started_at": "2026-12-10T13:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.6
+        },
+        {
+          "label": "23:00",
+          "value": 4.1
+        },
+        {
+          "label": "01:00",
+          "value": 3.9
+        },
+        {
+          "label": "03:00",
+          "value": 3.2
+        },
+        {
+          "label": "05:00",
+          "value": 3.1
+        },
+        {
+          "label": "07:00",
+          "value": 3.7
+        },
+        {
+          "label": "09:00",
+          "value": 4.1
+        },
+        {
+          "label": "11:00",
+          "value": 3.7
+        },
+        {
+          "label": "13:00",
+          "value": 4.7
+        },
+        {
+          "label": "15:00",
+          "value": 44.3
+        },
+        {
+          "label": "17:00",
+          "value": 63.8
+        },
+        {
+          "label": "19:00",
+          "value": 79.1
+        }
+      ],
+      "top_posts": [],
+      "threads_url": "https://www.threads.net/search?q=kelsey%20grammer",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=kelsey%20grammer",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=kelsey%20grammer"
+    },
+    {
+      "rank": 8,
+      "keyword": "江俊翰",
+      "volume": 2000,
+      "growth_pct": 800,
+      "composite_score": 77.1,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [],
+      "started_at": "2026-12-10T08:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.5
+        },
+        {
+          "label": "23:00",
+          "value": 4.0
+        },
+        {
+          "label": "01:00",
+          "value": 3.8
+        },
+        {
+          "label": "03:00",
+          "value": 3.1
+        },
+        {
+          "label": "05:00",
+          "value": 3.0
+        },
+        {
+          "label": "07:00",
+          "value": 4.6
+        },
+        {
+          "label": "09:00",
+          "value": 25.8
+        },
+        {
+          "label": "11:00",
+          "value": 41.0
+        },
+        {
+          "label": "13:00",
+          "value": 52.1
+        },
+        {
+          "label": "15:00",
+          "value": 61.5
+        },
+        {
+          "label": "17:00",
+          "value": 69.7
+        },
+        {
+          "label": "19:00",
+          "value": 77.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "江俊翰欠百萬又被《豆腐媽媽》停工 王瞳為了他罕見借錢原因超暖",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQbXF4TnpxYk9LUm9jdURhN2M1VEQydHBrcEd2U2FVWENXQWtLUGxxVzNXWVAyRnVoWVdNS3NfM3QzeW9WTG95aFJ0MFpMRWVwdXhGeXF3TTJodE9FS0VGQjd0NEwzRmlseDlzaWc0a1AxY0d0VEhTMkp2a00xX3h5WWNoTlMzUkdxdDZnM2JrRHYwWktSMVRIVFB5YmM4TTczQVFpRjMzNEZQU2xMNC1rM2dfMzZMSENQdTZ0cXp5NEZCb2ltLTdfNWQtV0dLSGo1d3h2UVF1QkFOME9hclUtQjl0bHJXcE5IczUtUDNrYi1WUXhoRDZIdlFvcWVqdEpIaGUxS2pSVG9iemk4b0liLXNCTW5UR0hPTmFQWmlDRU90SGlmb2tMRmZUUmY3UFVpM0tFYTMyWW1lQlBIRHJYajZKS1BwU1RrQk93V3BubGhIZmY2b2JRRUZuWGZOT3U1ajI5VmJzcWpHR0hjS1Z0eVRVVDlaWHl1cUZfcHFMRUZOUWxzLXJoM0lhdXJpcEZhM29rVWFTX0tFSG8?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-09 19:17",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQbXF4TnpxYk9LUm9jdURhN2M1VEQydHBrcEd2U2FVWENXQWtLUGxxVzNXWVAyRnVoWVdNS3NfM3QzeW9WTG95aFJ0MFpMRWVwdXhGeXF3TTJodE9FS0VGQjd0NEwzRmlseDlzaWc0a1AxY0d0VEhTMkp2a00xX3h5WWNoTlMzUkdxdDZnM2JrRHYwWktSMVRIVFB5YmM4TTczQVFpRjMzNEZQU2xMNC1rM2dfMzZMSENQdTZ0cXp5NEZCb2ltLTdfNWQtV0dLSGo1d3h2UVF1QkFOME9hclUtQjl0bHJXcE5IczUtUDNrYi1WUXhoRDZIdlFvcWVqdEpIaGUxS2pSVG9iemk4b0liLXNCTW5UR0hPTmFQWmlDRU90SGlmb2tMRmZUUmY3UFVpM0tFYTMyWW1lQlBIRHJYajZKS1BwU1RrQk93V3BubGhIZmY2b2JRRUZuWGZOT3U1ajI5VmJzcWpHR0hjS1Z0eVRVVDlaWHl1cUZfcHFMRUZOUWxzLXJoM0lhdXJpcEZhM29rVWFTX0tFSG8?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "江俊翰是誰？2度染毒、負債百萬　北藝大畢業組男團「三片吐司」",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeFhoVmZmcW1GSFloTFlKRUV3czYyZTZjcXg1U1JMU1NOT3o1M3BXT1FWUDFOa0UxNUZsX2dMZmhWa0JCTW9zeFlhdFp0X3MzbUHSAVJBVV95cUxPQXhYaFZmZnFtRkhZaExZSkVFd3M2MmU2Y3F4NVNSTFNTTk96NTNwV09RVlAxTmtFMTVGbF9nTGZoVmtCQk1vc3hZYXRadF9zM21B?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 12:27",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeFhoVmZmcW1GSFloTFlKRUV3czYyZTZjcXg1U1JMU1NOT3o1M3BXT1FWUDFOa0UxNUZsX2dMZmhWa0JCTW9zeFlhdFp0X3MzbUHSAVJBVV95cUxPQXhYaFZmZnFtRkhZaExZSkVFd3M2MmU2Y3F4NVNSTFNTTk96NTNwV09RVlAxTmtFMTVGbF9nTGZoVmtCQk1vc3hZYXRadF9zM21B?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "江俊翰負債百萬 哽咽謝王瞳破例解囊相助",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUW9iWjdmeEc0UHVQYXVMU20tNXk2ekduaW9ZX1RYTDZyMl85cGpGWS1GeHJtaV82NlRpUUR2eURJeXZ5eTR2MDFxWFRBSUVPYkhKLXhPQzN2eGpfelFndWJPcXpoQTDSAWdBVV95cUxOclFvYlo3ZnhHNFB1UGF1TFNtLTV5NnpHbmlvWV9UWEw2cjJfOXBqRlktRnhybWlfNjZUaVFEdnlESXl2eXk0djAxcVhUQUlFT2JISi14T0MzdnhqX3pRZ3ViT3F6aEEw?oc=5",
+          "source": "大紀元",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:55",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUW9iWjdmeEc0UHVQYXVMU20tNXk2ekduaW9ZX1RYTDZyMl85cGpGWS1GeHJtaV82NlRpUUR2eURJeXZ5eTR2MDFxWFRBSUVPYkhKLXhPQzN2eGpfelFndWJPcXpoQTDSAWdBVV95cUxOclFvYlo3ZnhHNFB1UGF1TFNtLTV5NnpHbmlvWV9UWEw2cjJfOXBqRlktRnhybWlfNjZUaVFEdnlESXl2eXk0djAxcVhUQUlFT2JISi14T0MzdnhqX3pRZ3ViT3F6aEEw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%B1%9F%E4%BF%8A%E7%BF%B0",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B1%9F%E4%BF%8A%E7%BF%B0",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%B1%9F%E4%BF%8A%E7%BF%B0"
+    },
+    {
+      "rank": 9,
+      "keyword": "蔡依林演唱會門票",
+      "volume": 10000,
+      "growth_pct": 400,
+      "composite_score": 74.4,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "蔡依林演唱會",
+        "蔡依林",
+        "遠大",
+        "遠大售票",
+        "蔡依林 演唱 會",
+        "蔡依林 演唱 會 門票"
+      ],
+      "started_at": "2026-12-10T17:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 8.9
+        },
+        {
+          "label": "23:00",
+          "value": 10.3
+        },
+        {
+          "label": "01:00",
+          "value": 9.7
+        },
+        {
+          "label": "03:00",
+          "value": 7.9
+        },
+        {
+          "label": "05:00",
+          "value": 7.7
+        },
+        {
+          "label": "07:00",
+          "value": 9.2
+        },
+        {
+          "label": "09:00",
+          "value": 10.4
+        },
+        {
+          "label": "11:00",
+          "value": 9.4
+        },
+        {
+          "label": "13:00",
+          "value": 7.7
+        },
+        {
+          "label": "15:00",
+          "value": 7.8
+        },
+        {
+          "label": "17:00",
+          "value": 14.1
+        },
+        {
+          "label": "19:00",
+          "value": 74.4
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "2027蔡依林演唱會12/10凱基優先購！遠大售票時間、票價、台北大巨蛋座位圖、實名制一次看－活動旅遊全攻略",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVzRqaldUZy1nc002MVVXaFA1MXA3UHhtcnMtb1BoOXlreGI4cHdsREdHQ3U3endYZkN1OTA0ZUJWeUxWWUJUemdMLVM3TmlFbGg4WXRSRlFmenM4c0EwUzd3?oc=5",
+          "source": "商業周刊",
+          "platform": "新闻参考",
+          "published_at": "12-10 18:14",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVzRqaldUZy1nc002MVVXaFA1MXA3UHhtcnMtb1BoOXlreGI4cHdsREdHQ3U3endYZkN1OTA0ZUJWeUxWWUJUemdMLVM3TmlFbGg4WXRSRlFmenM4c0EwUzd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "蔡依林大巨蛋演唱會2027懶人包》遠大售票／凱基卡友優先購票／搶票時間／門票票價／座位圖／歌單， 實名制攻略一次看",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zVUVCLVZJakpJZ0VQZldBWWp4TWlDZWtUbHVQUVNlU1RCWjJWaGNGOVJzcXJ3MzFYdExQWXNGdGt0em5LU1dCYzBjcTQ4OHdh?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-10 18:01",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zVUVCLVZJakpJZ0VQZldBWWp4TWlDZWtUbHVQUVNlU1RCWjJWaGNGOVJzcXJ3MzFYdExQWXNGdGt0em5LU1dCYzBjcTQ4OHdh?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "蔡依林演唱會12/14全面開賣！大巨蛋連唱6場、票價990元起，12/10優先購票，實名制規定一次看",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWY3YjNQbTZlQ1E2eURSVjJqdmpBZlNSNFpXMzZONkx2YU5GbGRsODdrWWtjV3p2T3liaXVNMUZRUzNNT0ZsZEVHWmJxeU1KcGtVRVdvYjVmQTBDSDZYQWI5ZWlGeUVmTlVuV1ZZV21OS0trX1BXeVhfb0p4MDR5R1gwREpWaEU?oc=5",
+          "source": "Women's Health",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:37",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWY3YjNQbTZlQ1E2eURSVjJqdmpBZlNSNFpXMzZONkx2YU5GbGRsODdrWWtjV3p2T3liaXVNMUZRUzNNT0ZsZEVHWmJxeU1KcGtVRVdvYjVmQTBDSDZYQWI5ZWlGeUVmTlVuV1ZZV21OS0trX1BXeVhfb0p4MDR5R1gwREpWaEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%94%A1%E4%BE%9D%E6%9E%97%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%94%A1%E4%BE%9D%E6%9E%97%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%94%A1%E4%BE%9D%E6%9E%97%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8"
+    },
+    {
+      "rank": 10,
+      "keyword": "cpi",
+      "volume": 2000,
+      "growth_pct": 200,
+      "composite_score": 71.9,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-09T20:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 16.8
+        },
+        {
+          "label": "23:00",
+          "value": 23.9
+        },
+        {
+          "label": "01:00",
+          "value": 29.9
+        },
+        {
+          "label": "03:00",
+          "value": 35.4
+        },
+        {
+          "label": "05:00",
+          "value": 40.6
+        },
+        {
+          "label": "07:00",
+          "value": 45.5
+        },
+        {
+          "label": "09:00",
+          "value": 50.2
+        },
+        {
+          "label": "11:00",
+          "value": 54.8
+        },
+        {
+          "label": "13:00",
+          "value": 59.2
+        },
+        {
+          "label": "15:00",
+          "value": 63.5
+        },
+        {
+          "label": "17:00",
+          "value": 67.8
+        },
+        {
+          "label": "19:00",
+          "value": 71.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "實時更新：聯儲局加息後，交易員爲迎接CPI數據做準備，比特幣跌破4.8萬美元關口",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0pOMGF2ZHRTOGRNTlB0bFcxVURvVjBja0dGRXJ1U1lEcTg1U1JlN1lhX3RIRGNva3prTEppazQ5Y2JSQ0tKQUNMVngxcXNJVVdiMXZNVFBBdHF2NDdlOGJqNmI0ajBXakpaajdhU2dTdHBrRlBMQXZCOTQzb2VZdkk3ckNHcHVUbFBHbEtENnZYSk1mLUpTcFNvYk1QLTJkYWsxMW50OTRwQ21h?oc=5",
+          "source": "Moomoo",
+          "platform": "新闻参考",
+          "published_at": "12-10 17:52",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0pOMGF2ZHRTOGRNTlB0bFcxVURvVjBja0dGRXJ1U1lEcTg1U1JlN1lhX3RIRGNva3prTEppazQ5Y2JSQ0tKQUNMVngxcXNJVVdiMXZNVFBBdHF2NDdlOGJqNmI0ajBXakpaajdhU2dTdHBrRlBMQXZCOTQzb2VZdkk3ckNHcHVUbFBHbEtENnZYSk1mLUpTcFNvYk1QLTJkYWsxMW50OTRwQ21h?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "《匯市簡訊》英鎊/美元在1.30關口徘徊，靜待美國CPI數據出爐",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FMHoyQXM2Y29PU3AxbUJFU2VaaUFFNUZIYnB4SVgyMGhqTUkwbEpZNmNpejJSbzlWR05kbFVjZktBb0lURzV4bDF2UnBYMzVrYkdiU3lQbEQtWi1FQVlkODNEWVpkYzdQTzllNHJpN1dGQVR6QzhB?oc=5",
+          "source": "TradingView",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:42",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FMHoyQXM2Y29PU3AxbUJFU2VaaUFFNUZIYnB4SVgyMGhqTUkwbEpZNmNpejJSbzlWR05kbFVjZktBb0lURzV4bDF2UnBYMzVrYkdiU3lQbEQtWi1FQVlkODNEWVpkYzdQTzllNHJpN1dGQVR6QzhB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Euro struggles against Canadian Dollar following softer German final CPI data",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3o3aXUyMmpiX3FsRGQzVkNsMm1CQnI1YWFoc24yVHRhNDU0YnpQNzM3bXJUQ3RLaXBpbWo5Q25tVm1nNXZoeEo4bm1FeWpUQVpQOWlFbW1jZXBZOE1tNzJhQUw3Z0tJWnBmOWwwUVpTZEFacmluUjU5djFOTkc2VzVwaDJrTF9ENUFkRXhuWFZlRHZWdEZxMkFDUlZpT2lEcDNYZnRINkh0YWxvR21mb3BtMnIyQ1phWHVQS2lrM3Y5X2JoUzlieHQ0X1phUk1KaENXMWJwTTJSd1FQUFUySVBR?oc=5",
+          "source": "tmgm.com",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:14",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3o3aXUyMmpiX3FsRGQzVkNsMm1CQnI1YWFoc24yVHRhNDU0YnpQNzM3bXJUQ3RLaXBpbWo5Q25tVm1nNXZoeEo4bm1FeWpUQVpQOWlFbW1jZXBZOE1tNzJhQUw3Z0tJWnBmOWwwUVpTZEFacmluUjU5djFOTkc2VzVwaDJrTF9ENUFkRXhuWFZlRHZWdEZxMkFDUlZpT2lEcDNYZnRINkh0YWxvR21mb3BtMnIyQ1phWHVQS2lrM3Y5X2JoUzlieHQ0X1phUk1KaENXMWJwTTJSd1FQUFUySVBR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=cpi",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=cpi",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=cpi"
+    },
+    {
+      "rank": 11,
+      "keyword": "蕭淑慎",
+      "volume": 1000,
+      "growth_pct": 800,
+      "composite_score": 71.7,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "梁軒安"
+      ],
+      "started_at": "2026-12-10T13:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.2
+        },
+        {
+          "label": "23:00",
+          "value": 3.7
+        },
+        {
+          "label": "01:00",
+          "value": 3.5
+        },
+        {
+          "label": "03:00",
+          "value": 2.9
+        },
+        {
+          "label": "05:00",
+          "value": 2.8
+        },
+        {
+          "label": "07:00",
+          "value": 3.3
+        },
+        {
+          "label": "09:00",
+          "value": 3.7
+        },
+        {
+          "label": "11:00",
+          "value": 3.4
+        },
+        {
+          "label": "13:00",
+          "value": 14.3
+        },
+        {
+          "label": "15:00",
+          "value": 42.4
+        },
+        {
+          "label": "17:00",
+          "value": 58.7
+        },
+        {
+          "label": "19:00",
+          "value": 71.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "蕭淑慎無預警宣布要離婚！怒控小15歲尪耍無賴 135字全文曝光",
+          "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNcFlqaG45S09PYnV1QV9Da1dGYlBlMEQxTUQwZEtUV0EydnE3TUJPV0FhMHhGSGVxYWFFOU03dW9uQy1BY1ZTOHBsRnJ3T0pRc01yMmpxVFdKVWRRbjBkY1gxQVI2QXA0MmR5WnQ1UW85SDVxSE1zU2JhZFh5dlV2TG5uT1hkeklkSTNRa1pwRWFFU1JxbzNLQW9SSEltYThsOFdhQXhGYWtPMU9KNnZsTGxqUzZjbGprclJuUHBJUWpWakhydjNuc0NsTkJPdDJSUlJidUZuM2kzbGZWdDhkZTgzV0RkdmUxYl9ISHIyRWgxLW5DR0ttWXppR2hPWHVBdEF2Y2F3S1Q3MVJTMDRfQ1JEUjhaOURXMmhGaXlDY2w3WUxsSHlJX1E0VWxkaFM0SUx2ZlN5SkUzYmtGMVBqUlJycDB5Y0dKTDNZc2hPR3psSEdzaFZaYU5vM0p1b0h2SjNKYmtnb0hQVUxLclpjUFo0djUyZ0xLcFBlQw?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 12:37",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNcFlqaG45S09PYnV1QV9Da1dGYlBlMEQxTUQwZEtUV0EydnE3TUJPV0FhMHhGSGVxYWFFOU03dW9uQy1BY1ZTOHBsRnJ3T0pRc01yMmpxVFdKVWRRbjBkY1gxQVI2QXA0MmR5WnQ1UW85SDVxSE1zU2JhZFh5dlV2TG5uT1hkeklkSTNRa1pwRWFFU1JxbzNLQW9SSEltYThsOFdhQXhGYWtPMU9KNnZsTGxqUzZjbGprclJuUHBJUWpWakhydjNuc0NsTkJPdDJSUlJidUZuM2kzbGZWdDhkZTgzV0RkdmUxYl9ISHIyRWgxLW5DR0ttWXppR2hPWHVBdEF2Y2F3S1Q3MVJTMDRfQ1JEUjhaOURXMmhGaXlDY2w3WUxsSHlJX1E0VWxkaFM0SUx2ZlN5SkUzYmtGMVBqUlJycDB5Y0dKTDNZc2hPR3psSEdzaFZaYU5vM0p1b0h2SjNKYmtnb0hQVUxLclpjUFo0djUyZ0xLcFBlQw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "蕭淑慎無預警喊離婚梁軒安！求助發文接連遭刪除",
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPeDJoYk5QcGlFUFQ5MFVqRjlBNldZeXNPd04zWlA0dC1XSlM3Q1B4NFNoa2xpV0NubXZvdFBHWW42TEFTdVFiSG1zeDZmYlZPckhBazdUemJDU3Z6OVZSYkVRTnpTSGVQVjB5MTVFdXdnQXJyR2Y4ZFFNUF85LUI3LTFBanZOdzEwXzF0dG96Y2lITjcxeEJ2WHoxYzFPSUw1Z3VQcEFLbmtmOGFFRndWNkFCZVFjdEhQVnJvTGVWNUVocFFKOXFMWHlBNGtISUJ5dXR1STBYTmhnVmZiaVdSblZEeFlKVGFKS19qZFEtMXQ3ZGRONFZPSy1NdnViWmwwb0Uyb3ZDajlpa0pQek50ZzhWbVdOLXRkZ01uX2dLSGJNRUFFZHExWmFVZVNXWUpINFdqZ1FWZFRqQjZpSWVmSlhBNXdDTG1tU09UVHU5aTZLTnl3NDlRaE1sYw?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 18:54",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPeDJoYk5QcGlFUFQ5MFVqRjlBNldZeXNPd04zWlA0dC1XSlM3Q1B4NFNoa2xpV0NubXZvdFBHWW42TEFTdVFiSG1zeDZmYlZPckhBazdUemJDU3Z6OVZSYkVRTnpTSGVQVjB5MTVFdXdnQXJyR2Y4ZFFNUF85LUI3LTFBanZOdzEwXzF0dG96Y2lITjcxeEJ2WHoxYzFPSUw1Z3VQcEFLbmtmOGFFRndWNkFCZVFjdEhQVnJvTGVWNUVocFFKOXFMWHlBNGtISUJ5dXR1STBYTmhnVmZiaVdSblZEeFlKVGFKS19qZFEtMXQ3ZGRONFZPSy1NdnViWmwwb0Uyb3ZDajlpa0pQek50ZzhWbVdOLXRkZ01uX2dLSGJNRUFFZHExWmFVZVNXWUpINFdqZ1FWZFRqQjZpSWVmSlhBNXdDTG1tU09UVHU5aTZLTnl3NDlRaE1sYw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "蕭淑慎9年婚姻撕破臉！小15歲尪同意離婚　高調宣布單身徵友 | 娛樂 | CTWANT",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYcGRpT19tc05TMnVLbzNWZGxUVHZwNk5FcTM3dXJKTngzNVk1ZXZPSjdveE1zQ25vR0tuclk3azQ2REZSanIyOUNmS2M1N03SAVRBVV95cUxQMXpHajhub283OERFaFVWUUNKWlhpSEdfWTRuTVJoU3UzM2pxNU1qemxPamVfUlZmZ2IwTVFXR0hqTzNFN1d6R0k5d01vUlNwWmFORmQ?oc=5",
+          "source": "CTWANT",
+          "platform": "新闻参考",
+          "published_at": "12-10 14:49",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYcGRpT19tc05TMnVLbzNWZGxUVHZwNk5FcTM3dXJKTngzNVk1ZXZPSjdveE1zQ25vR0tuclk3azQ2REZSanIyOUNmS2M1N03SAVRBVV95cUxQMXpHajhub283OERFaFVWUUNKWlhpSEdfWTRuTVJoU3UzM2pxNU1qemxPamVfUlZmZ2IwTVFXR0hqTzNFN1d6R0k5d01vUlNwWmFORmQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%95%AD%E6%B7%91%E6%85%8E",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%95%AD%E6%B7%91%E6%85%8E",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%95%AD%E6%B7%91%E6%85%8E"
+    },
+    {
+      "rank": 12,
+      "keyword": "許志豪",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 71.0,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [],
+      "started_at": "2026-12-10T18:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 3.2
+        },
+        {
+          "label": "23:00",
+          "value": 3.7
+        },
+        {
+          "label": "01:00",
+          "value": 3.5
+        },
+        {
+          "label": "03:00",
+          "value": 2.8
+        },
+        {
+          "label": "05:00",
+          "value": 2.7
+        },
+        {
+          "label": "07:00",
+          "value": 3.3
+        },
+        {
+          "label": "09:00",
+          "value": 3.7
+        },
+        {
+          "label": "11:00",
+          "value": 3.4
+        },
+        {
+          "label": "13:00",
+          "value": 2.8
+        },
+        {
+          "label": "15:00",
+          "value": 2.8
+        },
+        {
+          "label": "17:00",
+          "value": 4.3
+        },
+        {
+          "label": "19:00",
+          "value": 71.0
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "康康《一級棒》重現郭富城經典廣告台詞 遭許志豪吐槽：看不下去",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15VUJZYnNJcVFRNEFnY1RTR3BUZDlxTFpSY2tFamdybHJHZlJ4ZjJjbnlHSnQ1ai1pQ3YxX3lqZHJkRGNmMDhlblpmZUQ4UndGa0g0?oc=5",
+          "source": "中天新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:16",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15VUJZYnNJcVFRNEFnY1RTR3BUZDlxTFpSY2tFamdybHJHZlJ4ZjJjbnlHSnQ1ai1pQ3YxX3lqZHJkRGNmMDhlblpmZUQ4UndGa0g0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "才傳秘嫁許志豪！翁鈺鈞突露面爆甜蜜之舉：勾起滿滿回憶",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KbTFwNGVfWjRpVWJrbmxGSjF3cGZsUWtyZGRBekg4OTdGa0tCTktKSXRUMzFxZVpFQVBWUEFMM2VGUkJWbTkyQnRR?oc=5",
+          "source": "娛樂星聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:11",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KbTFwNGVfWjRpVWJrbmxGSjF3cGZsUWtyZGRBekg4OTdGa0tCTktKSXRUMzFxZVpFQVBWUEFMM2VGUkJWbTkyQnRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "康康模仿郭富城「重現經典台詞」！許志豪無情吐槽：看不下去",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xZTFUQlluY2UzWWYwcW01bHNSU1EtUkdRZjhNZkY0Ymxrc3FXYnZmT056N3k3OUJ5NEt3aDJVSERvUHFiTjc5eTgweTdTSldOb2pLTVRnSXlHaFJ6MXE2MzU0LTRIcVdyWWNUckFB?oc=5",
+          "source": "中時新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-10 11:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xZTFUQlluY2UzWWYwcW01bHNSU1EtUkdRZjhNZkY0Ymxrc3FXYnZmT056N3k3OUJ5NEt3aDJVSERvUHFiTjc5eTgweTdTSldOb2pLTVRnSXlHaFJ6MXE2MzU0LTRIcVdyWWNUckFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%A8%B1%E5%BF%97%E8%B1%AA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%A8%B1%E5%BF%97%E8%B1%AA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%A8%B1%E5%BF%97%E8%B1%AA"
+    },
+    {
+      "rank": 13,
+      "keyword": "星巴克矮袋鼠",
+      "volume": 2000,
+      "growth_pct": 400,
+      "composite_score": 67.5,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "dinotaeng",
+        "星巴克 dinotaeng",
+        "dinotaeng 星巴克"
+      ],
+      "started_at": "2026-12-10T07:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 8.1
+        },
+        {
+          "label": "23:00",
+          "value": 9.3
+        },
+        {
+          "label": "01:00",
+          "value": 8.8
+        },
+        {
+          "label": "03:00",
+          "value": 7.2
+        },
+        {
+          "label": "05:00",
+          "value": 7.0
+        },
+        {
+          "label": "07:00",
+          "value": 10.8
+        },
+        {
+          "label": "09:00",
+          "value": 24.2
+        },
+        {
+          "label": "11:00",
+          "value": 34.4
+        },
+        {
+          "label": "13:00",
+          "value": 43.5
+        },
+        {
+          "label": "15:00",
+          "value": 51.9
+        },
+        {
+          "label": "17:00",
+          "value": 59.9
+        },
+        {
+          "label": "19:00",
+          "value": 67.5
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "星巴克聯名矮袋鼠周邊！嚴立婷一大早搶到了 炫耀戰利品：太欠買",
+          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPTUpib1dEUEdCc2xMMHFYUnpoQjRiUXNydE5yLWNzOG0tcGg5VkhZNmRDam1xbFVuZnpQVWcxLVY3Xy1SbEowRjVlZGVCMjJPMW9sNDhVREhCUEZxV05faHBHMUFRS0tQWmdaSVZEajI4dmlHQ3djWS0tQ1JDMkRETmhUa2dFTFBIVU1JZHpkSmVGZGowcEtxckZJSHpObmxhUmx3VnVPRGh1OUpacGZyMmYxd0d3TkktYjViZVhyQ3M1QVNwX2NWOHlFZ2tEM0QyQUZHXzJpbGpaZnBkTlRKd1I5NlRqSEhUOUR4X25JMDhKcFUydW5YQzNBRnVhZkwySVY3Y0FaQmpGS3d4OFdmckRqaUlZVTNNWlNqNklVNGx2cWNSWUk1OVJnMWFHdmNReFo4U1FuTHIwV3hEVnB1aGtrdWJnQVZuaFRrMXNJX1NxcGpha3UyN25NY0Rmc3poUEQ0c1AyeUNtazcxMEIxT2R1SDNub2VnZU9fWFFLWXV1U3Fva3MyS0NpcGNubjFY?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 11:49",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPTUpib1dEUEdCc2xMMHFYUnpoQjRiUXNydE5yLWNzOG0tcGg5VkhZNmRDam1xbFVuZnpQVWcxLVY3Xy1SbEowRjVlZGVCMjJPMW9sNDhVREhCUEZxV05faHBHMUFRS0tQWmdaSVZEajI4dmlHQ3djWS0tQ1JDMkRETmhUa2dFTFBIVU1JZHpkSmVGZGowcEtxckZJSHpObmxhUmx3VnVPRGh1OUpacGZyMmYxd0d3TkktYjViZVhyQ3M1QVNwX2NWOHlFZ2tEM0QyQUZHXzJpbGpaZnBkTlRKd1I5NlRqSEhUOUR4X25JMDhKcFUydW5YQzNBRnVhZkwySVY3Y0FaQmpGS3d4OFdmckRqaUlZVTNNWlNqNklVNGx2cWNSWUk1OVJnMWFHdmNReFo4U1FuTHIwV3hEVnB1aGtrdWJnQVZuaFRrMXNJX1NxcGpha3UyN25NY0Rmc3poUEQ0c1AyeUNtazcxMEIxT2R1SDNub2VnZU9fWFFLWXV1U3Fva3MyS0NpcGNubjFY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "星巴克矮袋鼠變色杯+棉花糖摩卡今開賣！DINOTAENG周邊價格一次看",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14WGU5c0tyM3JjaDlSVWwwZF96X3NXbjNXS0YxN1Z0aFUwR0NNM3c5YXcwWFVXZlpaV1ZqTWdUZHBBX29jVjg4M0h0bXnSAVJBVV95cUxNZEJrNFduSDV2Mk5RdUxXanBJZ0x2R2E3UWdxSVVmSS1peTBRRFRQc1lqeHFzZXZCcmZfcS1YNTVVeUNsUEUwenhkbV81UmNXdXRn?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 05:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14WGU5c0tyM3JjaDlSVWwwZF96X3NXbjNXS0YxN1Z0aFUwR0NNM3c5YXcwWFVXZlpaV1ZqTWdUZHBBX29jVjg4M0h0bXnSAVJBVV95cUxNZEJrNFduSDV2Mk5RdUxXanBJZ0x2R2E3UWdxSVVmSS1peTBRRFRQc1lqeHFzZXZCcmZfcS1YNTVVeUNsUEUwenhkbV81UmNXdXRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "星巴克xDINOTAENG聯名今天會員開賣！17款限定周邊一次看，限量棉花糖摩卡開喝",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlNVaURCWlViLTFzZXI0NWRjZTk1akhMRUFjT3ZyWkR1RE5JYkQ0WGVwZzZxcjZsaVNTQVBPbUdoQmRXeGVoUWtaeC10Y0FWU2N4Z3JjMGI4V2RnUWc1X2NaUDJJclFtNjFsTlhPbGJnNnFtblFicjgxR0gzNUNjMWNrUnY?oc=5",
+          "source": "ELLE",
+          "platform": "新闻参考",
+          "published_at": "12-10 09:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlNVaURCWlViLTFzZXI0NWRjZTk1akhMRUFjT3ZyWkR1RE5JYkQ0WGVwZzZxcjZsaVNTQVBPbUdoQmRXeGVoUWtaeC10Y0FWU2N4Z3JjMGI4V2RnUWc1X2NaUDJJclFtNjFsTlhPbGJnNnFtblFicjgxR0gzNUNjMWNrUnY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B%E7%9F%AE%E8%A2%8B%E9%BC%A0",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%98%9F%E5%B7%B4%E5%85%8B%E7%9F%AE%E8%A2%8B%E9%BC%A0",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%98%9F%E5%B7%B4%E5%85%8B%E7%9F%AE%E8%A2%8B%E9%BC%A0"
+    },
+    {
+      "rank": 14,
+      "keyword": "meta",
+      "volume": 1000,
+      "growth_pct": 200,
+      "composite_score": 64.2,
+      "is_active": true,
+      "category_id": "tech",
+      "category_name": "科技数码",
+      "category_color": "#34E5FF",
+      "related_queries": [],
+      "started_at": "2026-12-10T09:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 7.7
+        },
+        {
+          "label": "23:00",
+          "value": 8.9
+        },
+        {
+          "label": "01:00",
+          "value": 8.3
+        },
+        {
+          "label": "03:00",
+          "value": 6.9
+        },
+        {
+          "label": "05:00",
+          "value": 6.6
+        },
+        {
+          "label": "07:00",
+          "value": 10.3
+        },
+        {
+          "label": "09:00",
+          "value": 15.5
+        },
+        {
+          "label": "11:00",
+          "value": 28.0
+        },
+        {
+          "label": "13:00",
+          "value": 38.2
+        },
+        {
+          "label": "15:00",
+          "value": 47.4
+        },
+        {
+          "label": "17:00",
+          "value": 56.0
+        },
+        {
+          "label": "19:00",
+          "value": 64.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5",
+          "source": "INSIDE",
+          "platform": "新闻参考",
+          "published_at": "12-10 09:59",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Threads上討論的Muse是什麼？ Meta全新AI助理正式登台| 新趨勢",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMXh3cEhuOUlmWGs1X2M3M2daT0pFZEh6NHRFWGRRZGZTV21sdnNMeGxubng5eWllRzREaXFWUWVURndjR2ZORFpuOGRxRmJvMUgyMEp6b0pHdw?oc=5",
+          "source": "newsworld.com.tw",
+          "platform": "新闻参考",
+          "published_at": "12-10 14:19",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMXh3cEhuOUlmWGs1X2M3M2daT0pFZEh6NHRFWGRRZGZTV21sdnNMeGxubng5eWllRzREaXFWUWVURndjR2ZORFpuOGRxRmJvMUgyMEp6b0pHdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "Meta Muse來台啦！怎麼下載、有沒有收費、五大實用指令「手把手教學」一次看",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-10 16:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=meta",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=meta",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=meta"
+    },
+    {
+      "rank": 15,
+      "keyword": "新冠",
+      "volume": 500,
+      "growth_pct": 300,
+      "composite_score": 59.6,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "新冠變異"
+      ],
+      "started_at": "2026-12-10T12:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "21:00",
+          "value": 7.2
+        },
+        {
+          "label": "23:00",
+          "value": 8.3
+        },
+        {
+          "label": "01:00",
+          "value": 7.7
+        },
+        {
+          "label": "03:00",
+          "value": 6.4
+        },
+        {
+          "label": "05:00",
+          "value": 6.1
+        },
+        {
+          "label": "07:00",
+          "value": 7.4
+        },
+        {
+          "label": "09:00",
+          "value": 8.3
+        },
+        {
+          "label": "11:00",
+          "value": 9.5
+        },
+        {
+          "label": "13:00",
+          "value": 23.0
+        },
+        {
+          "label": "15:00",
+          "value": 36.7
+        },
+        {
+          "label": "17:00",
+          "value": 48.6
+        },
+        {
+          "label": "19:00",
+          "value": 59.6
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "新冠新病毒超可怕 發燒、狂咳、皮膚像火燒？PJ.2.1 11月就已侵台，4症狀大公開",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qLWExbnF3QWlLUVJYZm96dTJkd1RuWGhPNVFqZ1NNNUFlNVNpY0JVMjNNRS1hSHhUY2stOVBYQnhkamdLXzZRcTZIVmh2dVJnTjZV?oc=5",
+          "source": "TVBS 健康2.0",
+          "platform": "新闻参考",
+          "published_at": "12-10 15:33",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qLWExbnF3QWlLUVJYZm96dTJkd1RuWGhPNVFqZ1NNNUFlNVNpY0JVMjNNRS1hSHhUY2stOVBYQnhkamdLXzZRcTZIVmh2dVJnTjZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "新冠疫情引發全球瘋買黃金淘金熱卻讓礦區結核病蔓延| 紐時政經",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FYmhfcXN6WUsyb1pGOEN0ZUhDYVFWTFEtTnlBdVVTZ2pfU01YS3RPZHM5UGpfVFlBWmJqeTNSTVFTMUN5NnZIWEJ6T2EyMVhsZGcwS2NuUQ?oc=5",
+          "source": "聯合報數位版",
+          "platform": "新闻参考",
+          "published_at": "12-09 12:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FYmhfcXN6WUsyb1pGOEN0ZUhDYVFWTFEtTnlBdVVTZ2pfU01YS3RPZHM5UGpfVFlBWmJqeTNSTVFTMUN5NnZIWEJ6T2EyMVhsZGcwS2NuUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        },
+        {
+          "title": "新冠又有新變異株「PJ.2.1」！全球占比飆升 疾管署籲儘早打疫苗",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wQmFhaVEzWmhscFUwZkdCMVd0dWJPNW1ZY2VTaW85Vi1lMzE4SURSQ29oeHlQdEhXODNYVnJCMnBwb1lOaDktaWFSS1o?oc=5",
+          "source": "三立新聞",
+          "platform": "新闻参考",
+          "published_at": "12-07 14:01",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wQmFhaVEzWmhscFUwZkdCMVd0dWJPNW1ZY2VTaW85Vi1lMzE4SURSQ29oeHlQdEhXODNYVnJCMnBwb1lOaDktaWFSS1o?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-10T11:41:43+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%96%B0%E5%86%A0",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%B0%E5%86%A0",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%96%B0%E5%86%A0"
+    }
+  ],
+  "representative_posts": {
+    "threads_live_updated": "2026-12-10T19:35:01+08:00",
+    "threads_live_snapshots": 48,
+    "threads_hot": [
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台灣樂高北捷車廂送積木",
+        "summary": "台灣樂高在板南線列車拉環設置積木聖誕吊卡，供通勤乘客免費領取限量禮物",
+        "keyword": "台灣樂高北捷車廂送積木",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E7%81%A3%E6%A8%82%E9%AB%98%E5%8C%97%E6%8D%B7%E8%BB%8A%E5%BB%82%E9%80%81%E7%A9%8D%E6%9C%A8",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E7%81%A3%E6%A8%82%E9%AB%98%E5%8C%97%E6%8D%B7%E8%BB%8A%E5%BB%82%E9%80%81%E7%A9%8D%E6%9C%A8",
+        "peak_posts": 131,
+        "appears": 13,
+        "weighted": 38.3,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-10 15:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "Meta在台推出Muse",
+        "summary": "Meta個人AI代理Muse在台推出，攜手KKday等品牌提供跨平台比價與行程規劃服務",
+        "keyword": "Meta在台推出Muse",
+        "url": "https://www.threads.net/search?q=Meta%E5%9C%A8%E5%8F%B0%E6%8E%A8%E5%87%BAMuse",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=Meta%E5%9C%A8%E5%8F%B0%E6%8E%A8%E5%87%BAMuse",
+        "peak_posts": 20000,
+        "appears": 6,
+        "weighted": 17.2,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-10 17:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台灣首度檢出PJ.2.1變異株",
+        "summary": "自印尼入境個案確診新冠PJ.2.1變異株，民眾互相提醒戴口罩勤洗手防護",
+        "keyword": "台灣首度檢出PJ.2.1變異株",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%A6%E6%AA%A2%E5%87%BAPJ.2.1%E8%AE%8A%E7%95%B0%E6%A0%AA",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%A6%E6%AA%A2%E5%87%BAPJ.2.1%E8%AE%8A%E7%95%B0%E6%A0%AA",
+        "peak_posts": 3000,
+        "appears": 6,
+        "weighted": 17.2,
+        "best_rank": 2,
+        "trend": "new",
+        "last_seen": "12-10 17:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "ABO心理性別測試掀熱潮",
+        "summary": "許多人參與ABO心理性別線上測驗，分享Alpha、Beta與Omega比例結果",
+        "keyword": "ABO心理性別測試掀熱潮",
+        "url": "https://www.threads.net/search?q=ABO%E5%BF%83%E7%90%86%E6%80%A7%E5%88%A5%E6%B8%AC%E8%A9%A6%E6%8E%80%E7%86%B1%E6%BD%AE",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=ABO%E5%BF%83%E7%90%86%E6%80%A7%E5%88%A5%E6%B8%AC%E8%A9%A6%E6%8E%80%E7%86%B1%E6%BD%AE",
+        "peak_posts": 18,
+        "appears": 7,
+        "weighted": 16.5,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-10 05:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "Meta在台開放Muse下載",
+        "summary": "Meta個人AI代理Muse在台灣開放，能在背景自主執行查資料與比價等任務",
+        "keyword": "Meta在台開放Muse下載",
+        "url": "https://www.threads.net/search?q=Meta%E5%9C%A8%E5%8F%B0%E9%96%8B%E6%94%BEMuse%E4%B8%8B%E8%BC%89",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=Meta%E5%9C%A8%E5%8F%B0%E9%96%8B%E6%94%BEMuse%E4%B8%8B%E8%BC%89",
+        "peak_posts": 10000,
+        "appears": 4,
+        "weighted": 12.4,
+        "best_rank": 2,
+        "trend": "new",
+        "last_seen": "12-10 12:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "檢調查中捷採購弊案",
+        "summary": "台中捷運傳出耗材提早替換等採購弊案疑雲，檢調已介入調卷調查",
+        "keyword": "檢調查中捷採購弊案",
+        "url": "https://www.threads.net/search?q=%E6%AA%A2%E8%AA%BF%E6%9F%A5%E4%B8%AD%E6%8D%B7%E6%8E%A1%E8%B3%BC%E5%BC%8A%E6%A1%88",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%AA%A2%E8%AA%BF%E6%9F%A5%E4%B8%AD%E6%8D%B7%E6%8E%A1%E8%B3%BC%E5%BC%8A%E6%A1%88",
+        "peak_posts": 2000,
+        "appears": 4,
+        "weighted": 12.1,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-10 19:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "蔣萬安否認選後致電感謝網紅",
+        "summary": "針對選後致電名嘴與網紅的傳聞，台北市長蔣萬安表示不知從何而來",
+        "keyword": "蔣萬安否認選後致電感謝網紅",
+        "url": "https://www.threads.net/search?q=%E8%94%A3%E8%90%AC%E5%AE%89%E5%90%A6%E8%AA%8D%E9%81%B8%E5%BE%8C%E8%87%B4%E9%9B%BB%E6%84%9F%E8%AC%9D%E7%B6%B2%E7%B4%85",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%94%A3%E8%90%AC%E5%AE%89%E5%90%A6%E8%AA%8D%E9%81%B8%E5%BE%8C%E8%87%B4%E9%9B%BB%E6%84%9F%E8%AC%9D%E7%B6%B2%E7%B4%85",
+        "peak_posts": 30000,
+        "appears": 4,
+        "weighted": 11.9,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-09 23:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "北模國寫以耳蟲現象入題",
+        "summary": "北北基第四次模擬考國寫以耳蟲為題幹，考生發揮記憶裡的旋律並融入流行歌曲",
+        "keyword": "北模國寫以耳蟲現象入題",
+        "url": "https://www.threads.net/search?q=%E5%8C%97%E6%A8%A1%E5%9C%8B%E5%AF%AB%E4%BB%A5%E8%80%B3%E8%9F%B2%E7%8F%BE%E8%B1%A1%E5%85%A5%E9%A1%8C",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8C%97%E6%A8%A1%E5%9C%8B%E5%AF%AB%E4%BB%A5%E8%80%B3%E8%9F%B2%E7%8F%BE%E8%B1%A1%E5%85%A5%E9%A1%8C",
+        "peak_posts": 85,
+        "appears": 4,
+        "weighted": 11.8,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-09 21:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "蔣萬安致電網紅張老大音檔曝光",
+        "summary": "蔣萬安否認選後致電感謝網紅，但網路流傳其親自致電張老大道謝的影音檔案",
+        "keyword": "蔣萬安致電網紅張老大音檔曝光",
+        "url": "https://www.threads.net/search?q=%E8%94%A3%E8%90%AC%E5%AE%89%E8%87%B4%E9%9B%BB%E7%B6%B2%E7%B4%85%E5%BC%B5%E8%80%81%E5%A4%A7%E9%9F%B3%E6%AA%94%E6%9B%9D%E5%85%89",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%94%A3%E8%90%AC%E5%AE%89%E8%87%B4%E9%9B%BB%E7%B6%B2%E7%B4%85%E5%BC%B5%E8%80%81%E5%A4%A7%E9%9F%B3%E6%AA%94%E6%9B%9D%E5%85%89",
+        "peak_posts": 30000,
+        "appears": 4,
+        "weighted": 11.8,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-09 22:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "沈伯洋作客《現在宅知道》",
+        "summary": "節目《現在宅知道》在雙平台直播，邀請沈伯洋與六嘆及鳥屎等人同台",
+        "keyword": "沈伯洋作客《現在宅知道》",
+        "url": "https://www.threads.net/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E4%BD%9C%E5%AE%A2%E3%80%8A%E7%8F%BE%E5%9C%A8%E5%AE%85%E7%9F%A5%E9%81%93%E3%80%8B",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E4%BD%9C%E5%AE%A2%E3%80%8A%E7%8F%BE%E5%9C%A8%E5%AE%85%E7%9F%A5%E9%81%93%E3%80%8B",
+        "peak_posts": 917,
+        "appears": 4,
+        "weighted": 11.8,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-09 22:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "陳以信指立委收抖內不合適",
+        "summary": "陳以信在節目指沈伯洋收抖內不合適，面對同黨立委亦收贊助時稱「不要為難我」",
+        "keyword": "陳以信指立委收抖內不合適",
+        "url": "https://www.threads.net/search?q=%E9%99%B3%E4%BB%A5%E4%BF%A1%E6%8C%87%E7%AB%8B%E5%A7%94%E6%94%B6%E6%8A%96%E5%85%A7%E4%B8%8D%E5%90%88%E9%81%A9",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%B3%E4%BB%A5%E4%BF%A1%E6%8C%87%E7%AB%8B%E5%A7%94%E6%94%B6%E6%8A%96%E5%85%A7%E4%B8%8D%E5%90%88%E9%81%A9",
+        "peak_posts": 868,
+        "appears": 4,
+        "weighted": 11.7,
+        "best_rank": 4,
+        "trend": "new",
+        "last_seen": "12-10 18:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台灣檢出首例PJ.2.1個案",
+        "summary": "疾管署公布台灣檢出首例印尼移入的新冠PJ.2.1個案，世衛評估其公衛風險為低",
+        "keyword": "台灣檢出首例PJ.2.1個案",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E7%81%A3%E6%AA%A2%E5%87%BA%E9%A6%96%E4%BE%8BPJ.2.1%E5%80%8B%E6%A1%88",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E7%81%A3%E6%AA%A2%E5%87%BA%E9%A6%96%E4%BE%8BPJ.2.1%E5%80%8B%E6%A1%88",
+        "peak_posts": 226,
+        "appears": 4,
+        "weighted": 11.6,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-10 13:30"
+      }
+    ],
+    "collector_posts": [],
+    "collector_statuses": {
+      "threads_private_api": "已预留接口（配置 molkex/threads-private-api 启用）",
+      "threads_scraper": "已预留接口（配置 omkarcloud/threads-scraper 启用）",
+      "instaloader": "未安装 instaloader（pip install instaloader 即可启用）",
+      "brightdata": "未配置 BRIGHTDATA_API_KEY（按需启用）"
+    },
+    "trends_featured": [
+      {
+        "rank": 1,
+        "keyword": "muse",
+        "category_name": "科技数码",
+        "category_color": "#34E5FF",
+        "volume": 50000,
+        "growth_pct": 1000,
+        "composite_score": 99.9,
+        "threads_url": "https://www.threads.net/search?q=muse",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=muse",
+        "posts": [
+          {
+            "title": "Meta Muse來台啦！怎麼下載、有沒有收費、五大實用指令「手把手教學」一次看",
+            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Meta 旗下 Muse 正式登陸 Apple CarPlay，正面迎戰 Gemini 與 ChatGPT",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZeUhqZG1hNHpUSnBwRmlyVFdTTHctSnBfclZTZnQ2QXpVMmx2ekUyVHMzODFQdHZZNUdQdkNleE9tdk9FVG5WNDhNRGFxRWRaTlE?oc=5",
+            "source": "電腦王阿達",
+            "platform": "新闻参考",
+            "published_at": "12-09 09:40",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZeUhqZG1hNHpUSnBwRmlyVFdTTHctSnBfclZTZnQ2QXpVMmx2ekUyVHMzODFQdHZZNUdQdkNleE9tdk9FVG5WNDhNRGFxRWRaTlE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Muse是什麼？實測Meta爆紅AI助理：免費額度大方，3個玩法比ChatGPT更像助理！",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGRtQzBXZXBHZFRyWHdvN2dmVzFiX2o2cWg1YU5jZHB5d0pPZ2hXRUIyblJZVWFpQ1VmX2RkVkVlVktQUHY1ZEFLbFE5ZFlkcHV6TTcxZ0p6Rzh1X0tHMC1oUi1aN3hlakNmTkpn?oc=5",
+            "source": "數位時代",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:36",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdGRtQzBXZXBHZFRyWHdvN2dmVzFiX2o2cWg1YU5jZHB5d0pPZ2hXRUIyblJZVWFpQ1VmX2RkVkVlVktQUHY1ZEFLbFE5ZFlkcHV6TTcxZ0p6Rzh1X0tHMC1oUi1aN3hlakNmTkpn?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "張忠謀",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 89.3,
+        "threads_url": "https://www.threads.net/search?q=%E5%BC%B5%E5%BF%A0%E8%AC%80",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BC%B5%E5%BF%A0%E8%AC%80",
+        "posts": [
+          {
+            "title": "張忠謀坦言台積電出海是因「台灣缺電」？經濟部急發聲：未有聽聞",
+            "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNWjJ2ekxzUWtEakthVWdiR2FRbTBjYXZYOGpyRzNid2dhTFZ3eGVpOGVCVVU1czVUS2JNWnZsa3NWWm8ySUlmTGd6VHA0OTA1dEVHbTdrc0NMSUR3M29xNVd1RXFseHhFYVZBRm5IZTVERDd3c056Tl9IamQ4YUJoOW5MVnZ6M0t6MGl0T0hIcGh2VnBrT1dUVGdWTExHSFlvU3BSWjNCMXdwMkRUUkMyWG1EZ0FzRFhGM0haTnlmVW1jUlctSFhrcG5LMXhPcTlDTFBVanlhLXJrU2twUUtHaHNBMTJoR2tqdVhpREtFZF9lNUF4OGJXMmRmQ1VOeXlaNVI3VkRfdldKeEFRbnNFOXgybXJKVlFRR1ZQTDdJQ1pNV1REVUV6cDV5eDBWU0VJSDNsb3lVYWhQXzZtNV9pVVhoNzRkOTRoUzNoNFBGRjZTMVQ3VHJodGM1XzYtdDBVd2hSdDl1V19pX0lzN2F3QWpib1Fhc2pyTlhpT3FPN29halBvSjVBT0hPZWp5OEJjc211NzVhdzFscVotOXU1X3lwanEtXy1KSklQcTBzQl9CY291dkVKYjA1dTM4QXhaT1Vr?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-10 13:53",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNWjJ2ekxzUWtEakthVWdiR2FRbTBjYXZYOGpyRzNid2dhTFZ3eGVpOGVCVVU1czVUS2JNWnZsa3NWWm8ySUlmTGd6VHA0OTA1dEVHbTdrc0NMSUR3M29xNVd1RXFseHhFYVZBRm5IZTVERDd3c056Tl9IamQ4YUJoOW5MVnZ6M0t6MGl0T0hIcGh2VnBrT1dUVGdWTExHSFlvU3BSWjNCMXdwMkRUUkMyWG1EZ0FzRFhGM0haTnlmVW1jUlctSFhrcG5LMXhPcTlDTFBVanlhLXJrU2twUUtHaHNBMTJoR2tqdVhpREtFZF9lNUF4OGJXMmRmQ1VOeXlaNVI3VkRfdldKeEFRbnNFOXgybXJKVlFRR1ZQTDdJQ1pNV1REVUV6cDV5eDBWU0VJSDNsb3lVYWhQXzZtNV9pVVhoNzRkOTRoUzNoNFBGRjZTMVQ3VHJodGM1XzYtdDBVd2hSdDl1V19pX0lzN2F3QWpib1Fhc2pyTlhpT3FPN29halBvSjVBT0hPZWp5OEJjc211NzVhdzFscVotOXU1X3lwanEtXy1KSklQcTBzQl9CY291dkVKYjA1dTM4QXhaT1Vr?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "張忠謀不認同「台積電是台灣矽盾」 談海外設廠吐實：台灣缺電",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdVFnQnNteGphdmJzcThlT1BlLWRHSUl6WGdLa251NTdWSktKRVRCSy1STnJ1Ujd6cGxqOVV0WlRTWWlhRE9NTmp2S3NXb0tlODhjYzNUV3AzXzQ?oc=5",
+            "source": "鏡週刊Mirror Media",
+            "platform": "新闻参考",
+            "published_at": "12-10 06:58",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wdVFnQnNteGphdmJzcThlT1BlLWRHSUl6WGdLa251NTdWSktKRVRCSy1STnJ1Ujd6cGxqOVV0WlRTWWlhRE9NTmp2S3NXb0tlODhjYzNUV3AzXzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "張忠謀哈佛商業評論專訪：台積電營運核心當然在台灣| 產經",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Y3A3bVF0dnBOTmlPclZFNEtteDBCMG5jeW1YWWlFbENFNHVYUUNZcmJtdnFteHV0R0ZLWEVCRTFjb18yZkRiT0twVlBYd2lUZDE1RllmTlBjZVd6RHc?oc=5",
+            "source": "中央社 CNA",
+            "platform": "新闻参考",
+            "published_at": "12-10 01:30",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Y3A3bVF0dnBOTmlPclZFNEtteDBCMG5jeW1YWWlFbENFNHVYUUNZcmJtdnFteHV0R0ZLWEVCRTFjb18yZkRiT0twVlBYd2lUZDE1RllmTlBjZVd6RHc?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "keyword": "駕駛",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 87.1,
+        "threads_url": "https://www.threads.net/search?q=%E9%A7%95%E9%A7%9B",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%A7%95%E9%A7%9B",
+        "posts": [
+          {
+            "title": "韓國真航空機師降落前起衝突 毆打副駕駛2人均遭停飛",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oaWNrYnZZdEFpUk5hZ2dCUkF2VEZHU21XMVFYQUVEX1BRaFFUY1RRWlVkODA1RW5TYTFmejh2TDkzaTVjNldON3JId09TbjQ?oc=5",
+            "source": "公視新聞",
+            "platform": "新闻参考",
+            "published_at": "12-09 19:43",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oaWNrYnZZdEFpUk5hZ2dCUkF2VEZHU21XMVFYQUVEX1BRaFFUY1RRWlVkODA1RW5TYTFmejh2TDkzaTVjNldON3JId09TbjQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "特斯拉無人駕駛計程車Cybercab在台亮相 前衛造型蝴蝶門無方向盤踏板",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pS0UxcXdTRDRzeVVNUmNCTnN4ek1fRHRjQUhERThhV0Fmek53NER2Q2szYnQ1YlhZbXpfMmNCUE9NU3NUOGtVbFlyZ3VrZ011dGJ3?oc=5",
+            "source": "中央社 CNA",
+            "platform": "新闻参考",
+            "published_at": "12-09 17:59",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pS0UxcXdTRDRzeVVNUmNCTnN4ek1fRHRjQUhERThhV0Fmek53NER2Q2szYnQ1YlhZbXpfMmNCUE9NU3NUOGtVbFlyZ3VrZ011dGJ3?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "75歲以上駕駛換照再增新門檻！違規肇事須自費重回駕訓班擬12月31日上路",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LZ2dEb0NzWWFyQzJuUFVhV2xRcWJYTHl1WEluTDhwTF8tcW1KVk5pTDFvWTdFT2pLMk02U29vczMxNzZ4ZGpjelo1Skw?oc=5",
+            "source": "地球黃金線",
+            "platform": "新闻参考",
+            "published_at": "12-09 17:27",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LZ2dEb0NzWWFyQzJuUFVhV2xRcWJYTHl1WEluTDhwTF8tcW1KVk5pTDFvWTdFT2pLMk02U29vczMxNzZ4ZGpjelo1Skw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "keyword": "muse是什麼",
+        "category_name": "科技数码",
+        "category_color": "#34E5FF",
+        "volume": 2000,
+        "growth_pct": 900,
+        "composite_score": 84.0,
+        "threads_url": "https://www.threads.net/search?q=muse%E6%98%AF%E4%BB%80%E9%BA%BC",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=muse%E6%98%AF%E4%BB%80%E9%BA%BC",
+        "posts": [
+          {
+            "title": "Meta Muse台灣怎麼用？AI代理申請步驟、免費額度與10億代幣領取一次看",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTFE4YXNDaUlzV1N1V19sZHB5T0ZHWFZYYzdrVVhRV3l3R1hoMHo1a3JBQnpQU21uNS1uUnl4cldiRmVlVmcxX2wzbFZWS0JmOVdhYmFqY0pPSGw4SmFqQ3JHNFltUnc?oc=5",
+            "source": "104職場力",
+            "platform": "新闻参考",
+            "published_at": "12-10 10:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTFE4YXNDaUlzV1N1V19sZHB5T0ZHWFZYYzdrVVhRV3l3R1hoMHo1a3JBQnpQU21uNS1uUnl4cldiRmVlVmcxX2wzbFZWS0JmOVdhYmFqY0pPSGw4SmFqQ3JHNFltUnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Meta Muse AI是什麼、怎麼用？6大功能、下載方式與海外評價一次看",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NU16emJmNUtnRDJzUVV1N0JpRmNwVGVEY2VhSjlIS29HUUhXaVlaR19wNXVVT2dIQXlYbk1wSDFIUFROZERmVUhsNFBPV1JtcjBJOHF2U1p5enZnUnBMcw?oc=5",
+            "source": "Marie Claire 美麗佳人",
+            "platform": "新闻参考",
+            "published_at": "12-10 13:43",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NU16emJmNUtnRDJzUVV1N0JpRmNwVGVEY2VhSjlIS29HUUhXaVlaR19wNXVVT2dIQXlYbk1wSDFIUFROZERmVUhsNFBPV1JtcjBJOHF2U1p5enZnUnBMcw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Muse AI是什麼？跟ChatGPT差在哪？台灣免費下載、3大逆天玩法曝",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXc0xBY0E0cTRRUk1keTVkSFdCOEpLVE1oV2dmdWQ5TG1mSDJVWWMtWE9nM1ltSlJmSnpMdm4wY0dENUVocVZxU05tbFrSAVJBVV95cUxQZS1TaTRaekdzbVVrcEVLUU01blpZTUhQU0Y5OTdMWks1d1VaNVNLTWpRM1kwRlJtOVFxc2VLc0l2bWVLOVMzOXZWNkNOcEdNX0VR?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 09:52",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXc0xBY0E0cTRRUk1keTVkSFdCOEpLVE1oV2dmdWQ5TG1mSDJVWWMtWE9nM1ltSlJmSnpMdm4wY0dENUVocVZxU05tbFrSAVJBVV95cUxQZS1TaTRaekdzbVVrcEVLUU01blpZTUhQU0Y5OTdMWks1d1VaNVNLTWpRM1kwRlJtOVFxc2VLc0l2bWVLOVMzOXZWNkNOcEdNX0VR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "keyword": "孟耿如",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 2000,
+        "growth_pct": 800,
+        "composite_score": 82.2,
+        "threads_url": "https://www.threads.net/search?q=%E5%AD%9F%E8%80%BF%E5%A6%82",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%AD%9F%E8%80%BF%E5%A6%82",
+        "posts": [
+          {
+            "title": "孟耿如赴英國生活多時 大咖乾媽曝真實近況！「明年有機會過去」",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wamM0REJvWF9KVHNBZUxUM1FPZ2NOTkhxRmZ4c0ZoRmV5bm4tUkdtcGNWcjhsTGVaUnc1SWlyNHdvOVNyYk5yQmVR?oc=5",
+            "source": "娛樂星聞",
+            "platform": "新闻参考",
+            "published_at": "12-09 17:35",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wamM0REJvWF9KVHNBZUxUM1FPZ2NOTkhxRmZ4c0ZoRmV5bm4tUkdtcGNWcjhsTGVaUnc1SWlyNHdvOVNyYk5yQmVR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "孟耿如斷開黃子佼後住英國！乾媽周丹薇揭私下互動",
+            "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSzM2YURKVDJRdUZsdW1oUkdkZFlCa1NGY21uUGkzLU52WDZTX0luaVJ5RHdHSTk4MWFuLUxpNUFLQm81cTQ2T1JzMnNMeGV5MDdBU1JfSmxLM1hDMXI1REoyck56TnNzcHVoWk9jZ3YxeWdEX05GRU1aMTFUUXJEMWVLWnBFeFQyeklIV0p5QnZQYnJzMzFqUGg1aV9taXNKZUNYOVlCNEFVY3d5SzVRMFZTSElzTmNUQ2tkbFRVSmpIRFNDX0JSNGIyOW0yNTFBbmY4VVB2c1o4SlFpd3lSV0x6b3FNS3dyVjlpajFjZnp0NmFybUxiaDY2Q0dzOUlDS2t1eVZYOHduTk84YTZGY3Z6MXNvTUdvYWhZWmZucFBwejY5T1hOa3VZRVN1SzcyUlQ4TURDU3daR0tBUjFOMnlaWUpXV2JXLVl1T2ZYSW5qRkRVVkI3Y1hNSkQ?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-09 23:00",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNSzM2YURKVDJRdUZsdW1oUkdkZFlCa1NGY21uUGkzLU52WDZTX0luaVJ5RHdHSTk4MWFuLUxpNUFLQm81cTQ2T1JzMnNMeGV5MDdBU1JfSmxLM1hDMXI1REoyck56TnNzcHVoWk9jZ3YxeWdEX05GRU1aMTFUUXJEMWVLWnBFeFQyeklIV0p5QnZQYnJzMzFqUGg1aV9taXNKZUNYOVlCNEFVY3d5SzVRMFZTSElzTmNUQ2tkbFRVSmpIRFNDX0JSNGIyOW0yNTFBbmY4VVB2c1o4SlFpd3lSV0x6b3FNS3dyVjlpajFjZnp0NmFybUxiaDY2Q0dzOUlDS2t1eVZYOHduTk84YTZGY3Z6MXNvTUdvYWhZWmZucFBwejY5T1hOa3VZRVN1SzcyUlQ4TURDU3daR0tBUjFOMnlaWUpXV2JXLVl1T2ZYSW5qRkRVVkI3Y1hNSkQ?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "孟耿如離婚1年半近況曝光！69歲大咖乾媽揭私下互動 鬆口明年飛英國探望",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xa3B1dGZrcWhzNmdpb1p1VmVPT2V2UkhTTnFySm9XU1BQTUx1b3BRakR0R3hJNXpXWjRzMmVET2dsVlZwanpyWk8tQ3R6SFdFVU13?oc=5",
+            "source": "鏡報",
+            "platform": "新闻参考",
+            "published_at": "12-10 08:39",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xa3B1dGZrcWhzNmdpb1p1VmVPT2V2UkhTTnFySm9XU1BQTUx1b3BRakR0R3hJNXpXWjRzMmVET2dsVlZwanpyWk8tQ3R6SFdFVU13?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "keyword": "台積電 11 月 營 收",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 900,
+        "composite_score": 80.2,
+        "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%2011%20%E6%9C%88%20%E7%87%9F%20%E6%94%B6",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E7%A9%8D%E9%9B%BB%2011%20%E6%9C%88%20%E7%87%9F%20%E6%94%B6",
+        "posts": [
+          {
+            "title": "台積電11月營收月減！仍飆破5619億元 寫史上最強11月、單月次高",
+            "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNbVJzNzdkdHplblFSek5PTmZiWE4tdFBQUmVtWGxZaEtuczNkUTl6QmJUdGtCZERiX0ZjaG5NcFcwVzJyU29tcE5QbDFxQW1WLUhtMnB0NXN1NFpqaEJNNkF4SGJxbERwSTBsMDhvOGZqTTVJM0Y0S2VKTUhTXzkwWlBXRURqRVVxemt2U0JyVklhR3JRbFpEdjhuUFEwNjJLX19OdnY0YkZ4dm9NamNhMGFSazFRX1ZYc054WXBTaURfaTdZZ3g4VU5nUjBBRlNvQlB2b0I4VC1FZ0lFVWU2MjM4eVpsbEdwUTRCUDJESm42U21HcGl1bFhzT2hyQ2dkSWJSMVBYQkE3MU14QjB4dTFoUEZsbUpodjh2U1ZSNDZ6UGRPMUVrWTVSQ0QyaEdOWGlHTFp6U0hPRVVndVpYakpYT0tBajVYVXZhVDlJcGJRRXpYWGJYb0JiUTdwRXpLR0FvQVNiTU81dUZEeFdwaDBHbWpPQmV4bTJNM1A0NFY4Ny15UWMzZGVQekJxMmhWNy1B?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-10 14:39",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNbVJzNzdkdHplblFSek5PTmZiWE4tdFBQUmVtWGxZaEtuczNkUTl6QmJUdGtCZERiX0ZjaG5NcFcwVzJyU29tcE5QbDFxQW1WLUhtMnB0NXN1NFpqaEJNNkF4SGJxbERwSTBsMDhvOGZqTTVJM0Y0S2VKTUhTXzkwWlBXRURqRVVxemt2U0JyVklhR3JRbFpEdjhuUFEwNjJLX19OdnY0YkZ4dm9NamNhMGFSazFRX1ZYc054WXBTaURfaTdZZ3g4VU5nUjBBRlNvQlB2b0I4VC1FZ0lFVWU2MjM4eVpsbEdwUTRCUDJESm42U21HcGl1bFhzT2hyQ2dkSWJSMVBYQkE3MU14QjB4dTFoUEZsbUpodjh2U1ZSNDZ6UGRPMUVrWTVSQ0QyaEdOWGlHTFp6U0hPRVVndVpYakpYT0tBajVYVXZhVDlJcGJRRXpYWGJYb0JiUTdwRXpLR0FvQVNiTU81dUZEeFdwaDBHbWpPQmV4bTJNM1A0NFY4Ny15UWMzZGVQekJxMmhWNy1B?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "【即時新聞】台積電11月營收突破5619億大關！前11月累計破5兆元創歷史新高",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJKVldYTk5UMmNraDZCb1VPMEFCZzBON1gtY0ZyQXFGNzk5OU1SMHN5YnI2R080YzctM254RVhEYjF5dEY3Y2VKM2tNVl84cHhIMDZNTXkzTmZ1ZzRvQWJ0Smkwa05zOV9YLUc2NmsxWmI1ZXF6TkVMSk52dVhybkQ3Y192a21fM0NySlpvZkY?oc=5",
+            "source": "CMoney投資網誌",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:54",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzJKVldYTk5UMmNraDZCb1VPMEFCZzBON1gtY0ZyQXFGNzk5OU1SMHN5YnI2R080YzctM254RVhEYjF5dEY3Y2VKM2tNVl84cHhIMDZNTXkzTmZ1ZzRvQWJ0Smkwa05zOV9YLUc2NmsxWmI1ZXF6TkVMSk52dVhybkQ3Y192a21fM0NySlpvZkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "台積電營收／11月營收5,619億元、年增63.5%創同期新高，前11月衝破5兆大關、Q4財測達標近七成｜股市話題",
+            "url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxONzdEMVRwWEdidXVpc1Yzd1R5bTV6OUx4bkxNemlzLWhiZ3Y4NkVGUGF5X09RRW1NM0pIeE1ueHg0U2V2eGYwSXBja3lLVXZieXZrTVBzYTdMSXIzRGgtNDdXb2hjeFZSdGtTb2NmZ01jczctU1VnX054NkdSTTdGd1UtQzJUU1ZkRDczaDdlMXRCaUdvYk5ZN005UkdXYXQwX1RZUWNSbkFxV3Q2VGptU3FGMS1ONERjZVA5cThya3pheUJoOXVsRHFrQW9IUVdOcE1zSGRFS1BBRDdSRUFWMFJUTU9lSUYta18yZzV4eTgyYWk4TnEyaU1fbEJoZzRlemtIN1ZtaGdEaUJxNzlzd1hjaGc4aUF5ZzViMkxkS2hFb1dEY21INGZKRExJdFQyWU51cTF0aXNkTjRiMmFSTzl3N0hOUjllSUlZdmwwbENkRHNadHRMOXJTLWxFckx4OE1DLTNkMWFISV9sVUNNYWZpTWxLcWJaU0JBMjIyNmttOFBoUWozSWVNN29XRkNQRkdFc0xoZ01EYjYwd0hWU2ZERlh1N2c1d09GbGIxd3NhcTlfU1VGVFltenYtWU9SeDd5eXYycThxaC1hQUM2SGxNZkVTc18zQnlVMGZsYlFCenNVekt2LXk0bjM4dkNjQmVCQXNQQmdEZVFLeXZnU1FJNjJEb0lCekl3YXRGcTRGdWRFYTdoN0liSEFTakdpZ1NsaXdlem1yOGJ1X1dqeTRZMXFqVVRQMzFUemVB?oc=5",
+            "source": "永豐金證券",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:48",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMivgRBVV95cUxONzdEMVRwWEdidXVpc1Yzd1R5bTV6OUx4bkxNemlzLWhiZ3Y4NkVGUGF5X09RRW1NM0pIeE1ueHg0U2V2eGYwSXBja3lLVXZieXZrTVBzYTdMSXIzRGgtNDdXb2hjeFZSdGtTb2NmZ01jczctU1VnX054NkdSTTdGd1UtQzJUU1ZkRDczaDdlMXRCaUdvYk5ZN005UkdXYXQwX1RZUWNSbkFxV3Q2VGptU3FGMS1ONERjZVA5cThya3pheUJoOXVsRHFrQW9IUVdOcE1zSGRFS1BBRDdSRUFWMFJUTU9lSUYta18yZzV4eTgyYWk4TnEyaU1fbEJoZzRlemtIN1ZtaGdEaUJxNzlzd1hjaGc4aUF5ZzViMkxkS2hFb1dEY21INGZKRExJdFQyWU51cTF0aXNkTjRiMmFSTzl3N0hOUjllSUlZdmwwbENkRHNadHRMOXJTLWxFckx4OE1DLTNkMWFISV9sVUNNYWZpTWxLcWJaU0JBMjIyNmttOFBoUWozSWVNN29XRkNQRkdFc0xoZ01EYjYwd0hWU2ZERlh1N2c1d09GbGIxd3NhcTlfU1VGVFltenYtWU9SeDd5eXYycThxaC1hQUM2SGxNZkVTc18zQnlVMGZsYlFCenNVekt2LXk0bjM4dkNjQmVCQXNQQmdEZVFLeXZnU1FJNjJEb0lCekl3YXRGcTRGdWRFYTdoN0liSEFTakdpZ1NsaXdlem1yOGJ1X1dqeTRZMXFqVVRQMzFUemVB?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "keyword": "kelsey grammer",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 1000,
+        "growth_pct": 1000,
+        "composite_score": 79.1,
+        "threads_url": "https://www.threads.net/search?q=kelsey%20grammer",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=kelsey%20grammer",
+        "posts": []
+      },
+      {
+        "rank": 8,
+        "keyword": "江俊翰",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 2000,
+        "growth_pct": 800,
+        "composite_score": 77.1,
+        "threads_url": "https://www.threads.net/search?q=%E6%B1%9F%E4%BF%8A%E7%BF%B0",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B1%9F%E4%BF%8A%E7%BF%B0",
+        "posts": [
+          {
+            "title": "江俊翰欠百萬又被《豆腐媽媽》停工 王瞳為了他罕見借錢原因超暖",
+            "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQbXF4TnpxYk9LUm9jdURhN2M1VEQydHBrcEd2U2FVWENXQWtLUGxxVzNXWVAyRnVoWVdNS3NfM3QzeW9WTG95aFJ0MFpMRWVwdXhGeXF3TTJodE9FS0VGQjd0NEwzRmlseDlzaWc0a1AxY0d0VEhTMkp2a00xX3h5WWNoTlMzUkdxdDZnM2JrRHYwWktSMVRIVFB5YmM4TTczQVFpRjMzNEZQU2xMNC1rM2dfMzZMSENQdTZ0cXp5NEZCb2ltLTdfNWQtV0dLSGo1d3h2UVF1QkFOME9hclUtQjl0bHJXcE5IczUtUDNrYi1WUXhoRDZIdlFvcWVqdEpIaGUxS2pSVG9iemk4b0liLXNCTW5UR0hPTmFQWmlDRU90SGlmb2tMRmZUUmY3UFVpM0tFYTMyWW1lQlBIRHJYajZKS1BwU1RrQk93V3BubGhIZmY2b2JRRUZuWGZOT3U1ajI5VmJzcWpHR0hjS1Z0eVRVVDlaWHl1cUZfcHFMRUZOUWxzLXJoM0lhdXJpcEZhM29rVWFTX0tFSG8?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-09 19:17",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQbXF4TnpxYk9LUm9jdURhN2M1VEQydHBrcEd2U2FVWENXQWtLUGxxVzNXWVAyRnVoWVdNS3NfM3QzeW9WTG95aFJ0MFpMRWVwdXhGeXF3TTJodE9FS0VGQjd0NEwzRmlseDlzaWc0a1AxY0d0VEhTMkp2a00xX3h5WWNoTlMzUkdxdDZnM2JrRHYwWktSMVRIVFB5YmM4TTczQVFpRjMzNEZQU2xMNC1rM2dfMzZMSENQdTZ0cXp5NEZCb2ltLTdfNWQtV0dLSGo1d3h2UVF1QkFOME9hclUtQjl0bHJXcE5IczUtUDNrYi1WUXhoRDZIdlFvcWVqdEpIaGUxS2pSVG9iemk4b0liLXNCTW5UR0hPTmFQWmlDRU90SGlmb2tMRmZUUmY3UFVpM0tFYTMyWW1lQlBIRHJYajZKS1BwU1RrQk93V3BubGhIZmY2b2JRRUZuWGZOT3U1ajI5VmJzcWpHR0hjS1Z0eVRVVDlaWHl1cUZfcHFMRUZOUWxzLXJoM0lhdXJpcEZhM29rVWFTX0tFSG8?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "江俊翰是誰？2度染毒、負債百萬　北藝大畢業組男團「三片吐司」",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeFhoVmZmcW1GSFloTFlKRUV3czYyZTZjcXg1U1JMU1NOT3o1M3BXT1FWUDFOa0UxNUZsX2dMZmhWa0JCTW9zeFlhdFp0X3MzbUHSAVJBVV95cUxPQXhYaFZmZnFtRkhZaExZSkVFd3M2MmU2Y3F4NVNSTFNTTk96NTNwV09RVlAxTmtFMTVGbF9nTGZoVmtCQk1vc3hZYXRadF9zM21B?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 12:27",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeFhoVmZmcW1GSFloTFlKRUV3czYyZTZjcXg1U1JMU1NOT3o1M3BXT1FWUDFOa0UxNUZsX2dMZmhWa0JCTW9zeFlhdFp0X3MzbUHSAVJBVV95cUxPQXhYaFZmZnFtRkhZaExZSkVFd3M2MmU2Y3F4NVNSTFNTTk96NTNwV09RVlAxTmtFMTVGbF9nTGZoVmtCQk1vc3hZYXRadF9zM21B?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "江俊翰負債百萬 哽咽謝王瞳破例解囊相助",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUW9iWjdmeEc0UHVQYXVMU20tNXk2ekduaW9ZX1RYTDZyMl85cGpGWS1GeHJtaV82NlRpUUR2eURJeXZ5eTR2MDFxWFRBSUVPYkhKLXhPQzN2eGpfelFndWJPcXpoQTDSAWdBVV95cUxOclFvYlo3ZnhHNFB1UGF1TFNtLTV5NnpHbmlvWV9UWEw2cjJfOXBqRlktRnhybWlfNjZUaVFEdnlESXl2eXk0djAxcVhUQUlFT2JISi14T0MzdnhqX3pRZ3ViT3F6aEEw?oc=5",
+            "source": "大紀元",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:55",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yUW9iWjdmeEc0UHVQYXVMU20tNXk2ekduaW9ZX1RYTDZyMl85cGpGWS1GeHJtaV82NlRpUUR2eURJeXZ5eTR2MDFxWFRBSUVPYkhKLXhPQzN2eGpfelFndWJPcXpoQTDSAWdBVV95cUxOclFvYlo3ZnhHNFB1UGF1TFNtLTV5NnpHbmlvWV9UWEw2cjJfOXBqRlktRnhybWlfNjZUaVFEdnlESXl2eXk0djAxcVhUQUlFT2JISi14T0MzdnhqX3pRZ3ViT3F6aEEw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "keyword": "蔡依林演唱會門票",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 10000,
+        "growth_pct": 400,
+        "composite_score": 74.4,
+        "threads_url": "https://www.threads.net/search?q=%E8%94%A1%E4%BE%9D%E6%9E%97%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%94%A1%E4%BE%9D%E6%9E%97%E6%BC%94%E5%94%B1%E6%9C%83%E9%96%80%E7%A5%A8",
+        "posts": [
+          {
+            "title": "2027蔡依林演唱會12/10凱基優先購！遠大售票時間、票價、台北大巨蛋座位圖、實名制一次看－活動旅遊全攻略",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVzRqaldUZy1nc002MVVXaFA1MXA3UHhtcnMtb1BoOXlreGI4cHdsREdHQ3U3endYZkN1OTA0ZUJWeUxWWUJUemdMLVM3TmlFbGg4WXRSRlFmenM4c0EwUzd3?oc=5",
+            "source": "商業周刊",
+            "platform": "新闻参考",
+            "published_at": "12-10 18:14",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVzRqaldUZy1nc002MVVXaFA1MXA3UHhtcnMtb1BoOXlreGI4cHdsREdHQ3U3endYZkN1OTA0ZUJWeUxWWUJUemdMLVM3TmlFbGg4WXRSRlFmenM4c0EwUzd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "蔡依林大巨蛋演唱會2027懶人包》遠大售票／凱基卡友優先購票／搶票時間／門票票價／座位圖／歌單， 實名制攻略一次看",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zVUVCLVZJakpJZ0VQZldBWWp4TWlDZWtUbHVQUVNlU1RCWjJWaGNGOVJzcXJ3MzFYdExQWXNGdGt0em5LU1dCYzBjcTQ4OHdh?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-10 18:01",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zVUVCLVZJakpJZ0VQZldBWWp4TWlDZWtUbHVQUVNlU1RCWjJWaGNGOVJzcXJ3MzFYdExQWXNGdGt0em5LU1dCYzBjcTQ4OHdh?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "蔡依林演唱會12/14全面開賣！大巨蛋連唱6場、票價990元起，12/10優先購票，實名制規定一次看",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWY3YjNQbTZlQ1E2eURSVjJqdmpBZlNSNFpXMzZONkx2YU5GbGRsODdrWWtjV3p2T3liaXVNMUZRUzNNT0ZsZEVHWmJxeU1KcGtVRVdvYjVmQTBDSDZYQWI5ZWlGeUVmTlVuV1ZZV21OS0trX1BXeVhfb0p4MDR5R1gwREpWaEU?oc=5",
+            "source": "Women's Health",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:37",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWY3YjNQbTZlQ1E2eURSVjJqdmpBZlNSNFpXMzZONkx2YU5GbGRsODdrWWtjV3p2T3liaXVNMUZRUzNNT0ZsZEVHWmJxeU1KcGtVRVdvYjVmQTBDSDZYQWI5ZWlGeUVmTlVuV1ZZV21OS0trX1BXeVhfb0p4MDR5R1gwREpWaEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "cpi",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 200,
+        "composite_score": 71.9,
+        "threads_url": "https://www.threads.net/search?q=cpi",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=cpi",
+        "posts": [
+          {
+            "title": "實時更新：聯儲局加息後，交易員爲迎接CPI數據做準備，比特幣跌破4.8萬美元關口",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0pOMGF2ZHRTOGRNTlB0bFcxVURvVjBja0dGRXJ1U1lEcTg1U1JlN1lhX3RIRGNva3prTEppazQ5Y2JSQ0tKQUNMVngxcXNJVVdiMXZNVFBBdHF2NDdlOGJqNmI0ajBXakpaajdhU2dTdHBrRlBMQXZCOTQzb2VZdkk3ckNHcHVUbFBHbEtENnZYSk1mLUpTcFNvYk1QLTJkYWsxMW50OTRwQ21h?oc=5",
+            "source": "Moomoo",
+            "platform": "新闻参考",
+            "published_at": "12-10 17:52",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM0pOMGF2ZHRTOGRNTlB0bFcxVURvVjBja0dGRXJ1U1lEcTg1U1JlN1lhX3RIRGNva3prTEppazQ5Y2JSQ0tKQUNMVngxcXNJVVdiMXZNVFBBdHF2NDdlOGJqNmI0ajBXakpaajdhU2dTdHBrRlBMQXZCOTQzb2VZdkk3ckNHcHVUbFBHbEtENnZYSk1mLUpTcFNvYk1QLTJkYWsxMW50OTRwQ21h?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "《匯市簡訊》英鎊/美元在1.30關口徘徊，靜待美國CPI數據出爐",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FMHoyQXM2Y29PU3AxbUJFU2VaaUFFNUZIYnB4SVgyMGhqTUkwbEpZNmNpejJSbzlWR05kbFVjZktBb0lURzV4bDF2UnBYMzVrYkdiU3lQbEQtWi1FQVlkODNEWVpkYzdQTzllNHJpN1dGQVR6QzhB?oc=5",
+            "source": "TradingView",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:42",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FMHoyQXM2Y29PU3AxbUJFU2VaaUFFNUZIYnB4SVgyMGhqTUkwbEpZNmNpejJSbzlWR05kbFVjZktBb0lURzV4bDF2UnBYMzVrYkdiU3lQbEQtWi1FQVlkODNEWVpkYzdQTzllNHJpN1dGQVR6QzhB?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Euro struggles against Canadian Dollar following softer German final CPI data",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3o3aXUyMmpiX3FsRGQzVkNsMm1CQnI1YWFoc24yVHRhNDU0YnpQNzM3bXJUQ3RLaXBpbWo5Q25tVm1nNXZoeEo4bm1FeWpUQVpQOWlFbW1jZXBZOE1tNzJhQUw3Z0tJWnBmOWwwUVpTZEFacmluUjU5djFOTkc2VzVwaDJrTF9ENUFkRXhuWFZlRHZWdEZxMkFDUlZpT2lEcDNYZnRINkh0YWxvR21mb3BtMnIyQ1phWHVQS2lrM3Y5X2JoUzlieHQ0X1phUk1KaENXMWJwTTJSd1FQUFUySVBR?oc=5",
+            "source": "tmgm.com",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:14",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa3o3aXUyMmpiX3FsRGQzVkNsMm1CQnI1YWFoc24yVHRhNDU0YnpQNzM3bXJUQ3RLaXBpbWo5Q25tVm1nNXZoeEo4bm1FeWpUQVpQOWlFbW1jZXBZOE1tNzJhQUw3Z0tJWnBmOWwwUVpTZEFacmluUjU5djFOTkc2VzVwaDJrTF9ENUFkRXhuWFZlRHZWdEZxMkFDUlZpT2lEcDNYZnRINkh0YWxvR21mb3BtMnIyQ1phWHVQS2lrM3Y5X2JoUzlieHQ0X1phUk1KaENXMWJwTTJSd1FQUFUySVBR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "keyword": "蕭淑慎",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 1000,
+        "growth_pct": 800,
+        "composite_score": 71.7,
+        "threads_url": "https://www.threads.net/search?q=%E8%95%AD%E6%B7%91%E6%85%8E",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%95%AD%E6%B7%91%E6%85%8E",
+        "posts": [
+          {
+            "title": "蕭淑慎無預警宣布要離婚！怒控小15歲尪耍無賴 135字全文曝光",
+            "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNcFlqaG45S09PYnV1QV9Da1dGYlBlMEQxTUQwZEtUV0EydnE3TUJPV0FhMHhGSGVxYWFFOU03dW9uQy1BY1ZTOHBsRnJ3T0pRc01yMmpxVFdKVWRRbjBkY1gxQVI2QXA0MmR5WnQ1UW85SDVxSE1zU2JhZFh5dlV2TG5uT1hkeklkSTNRa1pwRWFFU1JxbzNLQW9SSEltYThsOFdhQXhGYWtPMU9KNnZsTGxqUzZjbGprclJuUHBJUWpWakhydjNuc0NsTkJPdDJSUlJidUZuM2kzbGZWdDhkZTgzV0RkdmUxYl9ISHIyRWgxLW5DR0ttWXppR2hPWHVBdEF2Y2F3S1Q3MVJTMDRfQ1JEUjhaOURXMmhGaXlDY2w3WUxsSHlJX1E0VWxkaFM0SUx2ZlN5SkUzYmtGMVBqUlJycDB5Y0dKTDNZc2hPR3psSEdzaFZaYU5vM0p1b0h2SjNKYmtnb0hQVUxLclpjUFo0djUyZ0xLcFBlQw?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 12:37",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNcFlqaG45S09PYnV1QV9Da1dGYlBlMEQxTUQwZEtUV0EydnE3TUJPV0FhMHhGSGVxYWFFOU03dW9uQy1BY1ZTOHBsRnJ3T0pRc01yMmpxVFdKVWRRbjBkY1gxQVI2QXA0MmR5WnQ1UW85SDVxSE1zU2JhZFh5dlV2TG5uT1hkeklkSTNRa1pwRWFFU1JxbzNLQW9SSEltYThsOFdhQXhGYWtPMU9KNnZsTGxqUzZjbGprclJuUHBJUWpWakhydjNuc0NsTkJPdDJSUlJidUZuM2kzbGZWdDhkZTgzV0RkdmUxYl9ISHIyRWgxLW5DR0ttWXppR2hPWHVBdEF2Y2F3S1Q3MVJTMDRfQ1JEUjhaOURXMmhGaXlDY2w3WUxsSHlJX1E0VWxkaFM0SUx2ZlN5SkUzYmtGMVBqUlJycDB5Y0dKTDNZc2hPR3psSEdzaFZaYU5vM0p1b0h2SjNKYmtnb0hQVUxLclpjUFo0djUyZ0xLcFBlQw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "蕭淑慎無預警喊離婚梁軒安！求助發文接連遭刪除",
+            "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPeDJoYk5QcGlFUFQ5MFVqRjlBNldZeXNPd04zWlA0dC1XSlM3Q1B4NFNoa2xpV0NubXZvdFBHWW42TEFTdVFiSG1zeDZmYlZPckhBazdUemJDU3Z6OVZSYkVRTnpTSGVQVjB5MTVFdXdnQXJyR2Y4ZFFNUF85LUI3LTFBanZOdzEwXzF0dG96Y2lITjcxeEJ2WHoxYzFPSUw1Z3VQcEFLbmtmOGFFRndWNkFCZVFjdEhQVnJvTGVWNUVocFFKOXFMWHlBNGtISUJ5dXR1STBYTmhnVmZiaVdSblZEeFlKVGFKS19qZFEtMXQ3ZGRONFZPSy1NdnViWmwwb0Uyb3ZDajlpa0pQek50ZzhWbVdOLXRkZ01uX2dLSGJNRUFFZHExWmFVZVNXWUpINFdqZ1FWZFRqQjZpSWVmSlhBNXdDTG1tU09UVHU5aTZLTnl3NDlRaE1sYw?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 18:54",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPeDJoYk5QcGlFUFQ5MFVqRjlBNldZeXNPd04zWlA0dC1XSlM3Q1B4NFNoa2xpV0NubXZvdFBHWW42TEFTdVFiSG1zeDZmYlZPckhBazdUemJDU3Z6OVZSYkVRTnpTSGVQVjB5MTVFdXdnQXJyR2Y4ZFFNUF85LUI3LTFBanZOdzEwXzF0dG96Y2lITjcxeEJ2WHoxYzFPSUw1Z3VQcEFLbmtmOGFFRndWNkFCZVFjdEhQVnJvTGVWNUVocFFKOXFMWHlBNGtISUJ5dXR1STBYTmhnVmZiaVdSblZEeFlKVGFKS19qZFEtMXQ3ZGRONFZPSy1NdnViWmwwb0Uyb3ZDajlpa0pQek50ZzhWbVdOLXRkZ01uX2dLSGJNRUFFZHExWmFVZVNXWUpINFdqZ1FWZFRqQjZpSWVmSlhBNXdDTG1tU09UVHU5aTZLTnl3NDlRaE1sYw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "蕭淑慎9年婚姻撕破臉！小15歲尪同意離婚　高調宣布單身徵友 | 娛樂 | CTWANT",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYcGRpT19tc05TMnVLbzNWZGxUVHZwNk5FcTM3dXJKTngzNVk1ZXZPSjdveE1zQ25vR0tuclk3azQ2REZSanIyOUNmS2M1N03SAVRBVV95cUxQMXpHajhub283OERFaFVWUUNKWlhpSEdfWTRuTVJoU3UzM2pxNU1qemxPamVfUlZmZ2IwTVFXR0hqTzNFN1d6R0k5d01vUlNwWmFORmQ?oc=5",
+            "source": "CTWANT",
+            "platform": "新闻参考",
+            "published_at": "12-10 14:49",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYcGRpT19tc05TMnVLbzNWZGxUVHZwNk5FcTM3dXJKTngzNVk1ZXZPSjdveE1zQ25vR0tuclk3azQ2REZSanIyOUNmS2M1N03SAVRBVV95cUxQMXpHajhub283OERFaFVWUUNKWlhpSEdfWTRuTVJoU3UzM2pxNU1qemxPamVfUlZmZ2IwTVFXR0hqTzNFN1d6R0k5d01vUlNwWmFORmQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "keyword": "許志豪",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 71.0,
+        "threads_url": "https://www.threads.net/search?q=%E8%A8%B1%E5%BF%97%E8%B1%AA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%A8%B1%E5%BF%97%E8%B1%AA",
+        "posts": [
+          {
+            "title": "康康《一級棒》重現郭富城經典廣告台詞 遭許志豪吐槽：看不下去",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15VUJZYnNJcVFRNEFnY1RTR3BUZDlxTFpSY2tFamdybHJHZlJ4ZjJjbnlHSnQ1ai1pQ3YxX3lqZHJkRGNmMDhlblpmZUQ4UndGa0g0?oc=5",
+            "source": "中天新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:16",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15VUJZYnNJcVFRNEFnY1RTR3BUZDlxTFpSY2tFamdybHJHZlJ4ZjJjbnlHSnQ1ai1pQ3YxX3lqZHJkRGNmMDhlblpmZUQ4UndGa0g0?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "才傳秘嫁許志豪！翁鈺鈞突露面爆甜蜜之舉：勾起滿滿回憶",
+            "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KbTFwNGVfWjRpVWJrbmxGSjF3cGZsUWtyZGRBekg4OTdGa0tCTktKSXRUMzFxZVpFQVBWUEFMM2VGUkJWbTkyQnRR?oc=5",
+            "source": "娛樂星聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:11",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KbTFwNGVfWjRpVWJrbmxGSjF3cGZsUWtyZGRBekg4OTdGa0tCTktKSXRUMzFxZVpFQVBWUEFMM2VGUkJWbTkyQnRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "康康模仿郭富城「重現經典台詞」！許志豪無情吐槽：看不下去",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xZTFUQlluY2UzWWYwcW01bHNSU1EtUkdRZjhNZkY0Ymxrc3FXYnZmT056N3k3OUJ5NEt3aDJVSERvUHFiTjc5eTgweTdTSldOb2pLTVRnSXlHaFJ6MXE2MzU0LTRIcVdyWWNUckFB?oc=5",
+            "source": "中時新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-10 11:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xZTFUQlluY2UzWWYwcW01bHNSU1EtUkdRZjhNZkY0Ymxrc3FXYnZmT056N3k3OUJ5NEt3aDJVSERvUHFiTjc5eTgweTdTSldOb2pLTVRnSXlHaFJ6MXE2MzU0LTRIcVdyWWNUckFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "keyword": "星巴克矮袋鼠",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 400,
+        "composite_score": 67.5,
+        "threads_url": "https://www.threads.net/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B%E7%9F%AE%E8%A2%8B%E9%BC%A0",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%98%9F%E5%B7%B4%E5%85%8B%E7%9F%AE%E8%A2%8B%E9%BC%A0",
+        "posts": [
+          {
+            "title": "星巴克聯名矮袋鼠周邊！嚴立婷一大早搶到了 炫耀戰利品：太欠買",
+            "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPTUpib1dEUEdCc2xMMHFYUnpoQjRiUXNydE5yLWNzOG0tcGg5VkhZNmRDam1xbFVuZnpQVWcxLVY3Xy1SbEowRjVlZGVCMjJPMW9sNDhVREhCUEZxV05faHBHMUFRS0tQWmdaSVZEajI4dmlHQ3djWS0tQ1JDMkRETmhUa2dFTFBIVU1JZHpkSmVGZGowcEtxckZJSHpObmxhUmx3VnVPRGh1OUpacGZyMmYxd0d3TkktYjViZVhyQ3M1QVNwX2NWOHlFZ2tEM0QyQUZHXzJpbGpaZnBkTlRKd1I5NlRqSEhUOUR4X25JMDhKcFUydW5YQzNBRnVhZkwySVY3Y0FaQmpGS3d4OFdmckRqaUlZVTNNWlNqNklVNGx2cWNSWUk1OVJnMWFHdmNReFo4U1FuTHIwV3hEVnB1aGtrdWJnQVZuaFRrMXNJX1NxcGpha3UyN25NY0Rmc3poUEQ0c1AyeUNtazcxMEIxT2R1SDNub2VnZU9fWFFLWXV1U3Fva3MyS0NpcGNubjFY?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 11:49",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikANBVV95cUxPTUpib1dEUEdCc2xMMHFYUnpoQjRiUXNydE5yLWNzOG0tcGg5VkhZNmRDam1xbFVuZnpQVWcxLVY3Xy1SbEowRjVlZGVCMjJPMW9sNDhVREhCUEZxV05faHBHMUFRS0tQWmdaSVZEajI4dmlHQ3djWS0tQ1JDMkRETmhUa2dFTFBIVU1JZHpkSmVGZGowcEtxckZJSHpObmxhUmx3VnVPRGh1OUpacGZyMmYxd0d3TkktYjViZVhyQ3M1QVNwX2NWOHlFZ2tEM0QyQUZHXzJpbGpaZnBkTlRKd1I5NlRqSEhUOUR4X25JMDhKcFUydW5YQzNBRnVhZkwySVY3Y0FaQmpGS3d4OFdmckRqaUlZVTNNWlNqNklVNGx2cWNSWUk1OVJnMWFHdmNReFo4U1FuTHIwV3hEVnB1aGtrdWJnQVZuaFRrMXNJX1NxcGpha3UyN25NY0Rmc3poUEQ0c1AyeUNtazcxMEIxT2R1SDNub2VnZU9fWFFLWXV1U3Fva3MyS0NpcGNubjFY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "星巴克矮袋鼠變色杯+棉花糖摩卡今開賣！DINOTAENG周邊價格一次看",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14WGU5c0tyM3JjaDlSVWwwZF96X3NXbjNXS0YxN1Z0aFUwR0NNM3c5YXcwWFVXZlpaV1ZqTWdUZHBBX29jVjg4M0h0bXnSAVJBVV95cUxNZEJrNFduSDV2Mk5RdUxXanBJZ0x2R2E3UWdxSVVmSS1peTBRRFRQc1lqeHFzZXZCcmZfcS1YNTVVeUNsUEUwenhkbV81UmNXdXRn?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 05:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14WGU5c0tyM3JjaDlSVWwwZF96X3NXbjNXS0YxN1Z0aFUwR0NNM3c5YXcwWFVXZlpaV1ZqTWdUZHBBX29jVjg4M0h0bXnSAVJBVV95cUxNZEJrNFduSDV2Mk5RdUxXanBJZ0x2R2E3UWdxSVVmSS1peTBRRFRQc1lqeHFzZXZCcmZfcS1YNTVVeUNsUEUwenhkbV81UmNXdXRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "星巴克xDINOTAENG聯名今天會員開賣！17款限定周邊一次看，限量棉花糖摩卡開喝",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlNVaURCWlViLTFzZXI0NWRjZTk1akhMRUFjT3ZyWkR1RE5JYkQ0WGVwZzZxcjZsaVNTQVBPbUdoQmRXeGVoUWtaeC10Y0FWU2N4Z3JjMGI4V2RnUWc1X2NaUDJJclFtNjFsTlhPbGJnNnFtblFicjgxR0gzNUNjMWNrUnY?oc=5",
+            "source": "ELLE",
+            "platform": "新闻参考",
+            "published_at": "12-10 09:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlNVaURCWlViLTFzZXI0NWRjZTk1akhMRUFjT3ZyWkR1RE5JYkQ0WGVwZzZxcjZsaVNTQVBPbUdoQmRXeGVoUWtaeC10Y0FWU2N4Z3JjMGI4V2RnUWc1X2NaUDJJclFtNjFsTlhPbGJnNnFtblFicjgxR0gzNUNjMWNrUnY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "keyword": "meta",
+        "category_name": "科技数码",
+        "category_color": "#34E5FF",
+        "volume": 1000,
+        "growth_pct": 200,
+        "composite_score": 64.2,
+        "threads_url": "https://www.threads.net/search?q=meta",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=meta",
+        "posts": [
+          {
+            "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5",
+            "source": "INSIDE",
+            "platform": "新闻参考",
+            "published_at": "12-10 09:59",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeUtmU0FiVVVHUDhJaGx3Sm9GdVlUVF9lS0l1ZTBtdEEzMmdEbnN2VVZMNTR3SS1NSlltVk5MdEhXa1NhZ0t6Rk8xaWRwLWFBeEkxZTZ6dUhSSlNWRmZKZm43ei1YRnhHaDE3aF9OTmhfV3U5R0RNcVpEb2FqOU1lb0M4akN1d1h3aVVhMmtiQnZlejdVckE?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Threads上討論的Muse是什麼？ Meta全新AI助理正式登台| 新趨勢",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMXh3cEhuOUlmWGs1X2M3M2daT0pFZEh6NHRFWGRRZGZTV21sdnNMeGxubng5eWllRzREaXFWUWVURndjR2ZORFpuOGRxRmJvMUgyMEp6b0pHdw?oc=5",
+            "source": "newsworld.com.tw",
+            "platform": "新闻参考",
+            "published_at": "12-10 14:19",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RMXh3cEhuOUlmWGs1X2M3M2daT0pFZEh6NHRFWGRRZGZTV21sdnNMeGxubng5eWllRzREaXFWUWVURndjR2ZORFpuOGRxRmJvMUgyMEp6b0pHdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "Meta Muse來台啦！怎麼下載、有沒有收費、五大實用指令「手把手教學」一次看",
+            "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-10 16:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQd0NxalF5UzVzTnY1RG41YXlJbExDcTdXWGVqaVBEajRFWU1pbkkwY1N5YlpvV1VqckctYjFoQjZsUW1mdEQtLUxyODFJTkpzTnp2N1hzUW41VUdvVVc3czB3Wlp6RjJxTGFTSHEzREpjQ3l1RjgzcUdLdXQtWkh6ODZNRHdRT1dqU09la3RnQ0hLZ0h3NnhFNU4yWUZFZXQzem4tT3d5UW5XMkh1dHlVOWpLLWFFd3M1ODUzeFZJMTlPQzIxV3REZTYwNmFYU09XUDdEV2E1NGZCQ1EzTGd1ZVItNkJ2TGtPcEMxOEtKRDhhb1NVMkN1cEV0REdEamxBeWxJRGxCUTI2YkREU1RFRGJEc2RGcjMyVmpCSXYzbjJ0Y2hqeUtQd1hSMTRxTmhfMmNpaV9VcnJjcjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "keyword": "新冠",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 500,
+        "growth_pct": 300,
+        "composite_score": 59.6,
+        "threads_url": "https://www.threads.net/search?q=%E6%96%B0%E5%86%A0",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%B0%E5%86%A0",
+        "posts": [
+          {
+            "title": "新冠新病毒超可怕 發燒、狂咳、皮膚像火燒？PJ.2.1 11月就已侵台，4症狀大公開",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qLWExbnF3QWlLUVJYZm96dTJkd1RuWGhPNVFqZ1NNNUFlNVNpY0JVMjNNRS1hSHhUY2stOVBYQnhkamdLXzZRcTZIVmh2dVJnTjZV?oc=5",
+            "source": "TVBS 健康2.0",
+            "platform": "新闻参考",
+            "published_at": "12-10 15:33",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qLWExbnF3QWlLUVJYZm96dTJkd1RuWGhPNVFqZ1NNNUFlNVNpY0JVMjNNRS1hSHhUY2stOVBYQnhkamdLXzZRcTZIVmh2dVJnTjZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "新冠疫情引發全球瘋買黃金淘金熱卻讓礦區結核病蔓延| 紐時政經",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FYmhfcXN6WUsyb1pGOEN0ZUhDYVFWTFEtTnlBdVVTZ2pfU01YS3RPZHM5UGpfVFlBWmJqeTNSTVFTMUN5NnZIWEJ6T2EyMVhsZGcwS2NuUQ?oc=5",
+            "source": "聯合報數位版",
+            "platform": "新闻参考",
+            "published_at": "12-09 12:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FYmhfcXN6WUsyb1pGOEN0ZUhDYVFWTFEtTnlBdVVTZ2pfU01YS3RPZHM5UGpfVFlBWmJqeTNSTVFTMUN5NnZIWEJ6T2EyMVhsZGcwS2NuUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          },
+          {
+            "title": "新冠又有新變異株「PJ.2.1」！全球占比飆升 疾管署籲儘早打疫苗",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wQmFhaVEzWmhscFUwZkdCMVd0dWJPNW1ZY2VTaW85Vi1lMzE4SURSQ29oeHlQdEhXODNYVnJCMnBwb1lOaDktaWFSS1o?oc=5",
+            "source": "三立新聞",
+            "platform": "新闻参考",
+            "published_at": "12-07 14:01",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wQmFhaVEzWmhscFUwZkdCMVd0dWJPNW1ZY2VTaW85Vi1lMzE4SURSQ29oeHlQdEhXODNYVnJCMnBwb1lOaDktaWFSS1o?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-10T11:41:43+00:00"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "daily_emotions": [
+    {
+      "id": "love_overthink",
+      "name": "恋爱内耗·暧昧拉扯",
+      "emoji": "💔",
+      "color": "#FF6B9D",
+      "signal_count": 1,
+      "daily_focus": "已读不回焦虑、暧昧下船好难、遇到回避型伴侣、反复复盘聊天记录",
+      "typical_voices": [
+        "晕船了怎么办，他回一句我就原谅全部",
+        "为什么谈个恋爱比上班还累，只想要一个不让我猜的人"
+      ],
+      "best_skus": [
+        "guchen",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%9A%88%E8%88%B9",
+      "related_signals": [
+        "蕭淑慎"
+      ],
+      "sample_posts": []
+    },
+    {
+      "id": "late_night_lonely",
+      "name": "深夜孤单·想被接住",
+      "emoji": "🌙",
+      "color": "#8E7BFF",
+      "signal_count": 0,
+      "daily_focus": "下班回家没人说话、凌晨睡不着滑脆、生病独居、渴望无条件秒回与偏爱",
+      "typical_voices": [
+        "半夜突然好想找个人讲废话，但点开LINE又不知道找谁",
+        "独居久了其实不讨厌一个人，只是某些瞬间好想被抱一下"
+      ],
+      "best_skus": [
+        "guchen",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E5%AD%A4%E5%96%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "work_burnout",
+      "name": "社畜委屈·情绪过载",
+      "emoji": "😩",
+      "color": "#FF9F43",
+      "signal_count": 0,
+      "daily_focus": "上班被主管气哭、低薪39K焦虑、通勤崩溃、不想讲道理只想被人哄",
+      "typical_voices": [
+        "今天上班忍了一整天没哭，进门那刻直接破防",
+        "不要跟我分析怎么办，我现在只想听一句你已经很棒了"
+      ],
+      "best_skus": [
+        "guchen",
+        "luye"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E4%B8%8A%E7%8F%AD",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "ideal_romance",
+      "name": "心动幻想·理想型代餐",
+      "emoji": "💘",
+      "color": "#FF5C8D",
+      "signal_count": 0,
+      "daily_focus": "乙女向恋爱脑补、年上温柔/年下小狗/高冷偏爱、情绪价值天花板幻想",
+      "typical_voices": [
+        "脆友们分享一下最让你们心动的男生细节！",
+        "现实找不到这种情绪稳定又偏爱我的，先在二次元/AI里谈吧"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%83%85%E7%B7%92%E5%83%B9%E5%80%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "self_doubt",
+      "name": "容貌年龄·自我怀疑",
+      "emoji": "🪞",
+      "color": "#E056FD",
+      "signal_count": 0,
+      "daily_focus": "外貌身材焦虑、奔三催婚压力、社交比较内耗、渴望无评判的肯定与赞美",
+      "typical_voices": [
+        "滑IG看大家又瘦又漂亮，突然觉得自己好普通",
+        "快30岁还没结婚，回家过年真的压力山大"
+      ],
+      "best_skus": [
+        "guchen",
+        "shenyan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%84%A6%E6%85%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "vent_gossip",
+      "name": "闺蜜嘴替·吐槽宣泄",
+      "emoji": "🔥",
+      "color": "#FF6B6B",
+      "signal_count": 0,
+      "daily_focus": "奇葩约会对象、没边界感同事、生活雷事吐槽，想要有人站自己这边骂两句",
+      "typical_voices": [
+        "帮我评评理！这种人是不是超没边界感？",
+        "真的笑死，今天遇到史上最荒谬的约会经验"
+      ],
+      "best_skus": [
+        "luye",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E8%84%86%E5%8F%8B%20%E5%82%BB%E7%9C%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "secret_treehole",
+      "name": "微醺碎念·私密树洞",
+      "emoji": "🍷",
+      "color": "#54A0FF",
+      "signal_count": 0,
+      "daily_focus": "不敢发IG限动、怕打扰闺蜜的私密心事，想找个永远在线的树洞随便聊聊",
+      "typical_voices": [
+        "有些话不想让现实朋友知道，只能发小帐或找树洞说",
+        "下班喝一杯微醺，好想找人乱聊一通不用装懂事"
+      ],
+      "best_skus": [
+        "zhouxu",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%A8%B9%E6%B4%9E",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "small_healing",
+      "name": "独处疗愈·生活小确幸",
+      "emoji": "🍰",
+      "color": "#FFB86C",
+      "signal_count": 0,
+      "daily_focus": "下班一杯手摇续命、买联名周边、一个人吃火锅看剧、用小仪式感哄自己",
+      "typical_voices": [
+        "今天这么辛苦，点一杯龟记加小点心不过分吧",
+        "一个人的周末：买花、喝咖啡、追剧，慢慢把自己养回来"
+      ],
+      "best_skus": [
+        "linyuan",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%99%82%E7%99%92",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "fandom_projection",
+      "name": "追星代餐·情感投射",
+      "emoji": "🤩",
+      "color": "#2ED573",
+      "signal_count": 0,
+      "daily_focus": "韩剧男主滤镜、偶像营业、乙游纸片人陪伴，寻找零塌房的纯粹心动",
+      "typical_voices": [
+        "追完这部剧直接走不出来，现实哪有这种男主啊",
+        "还是纸片人和虚拟恋人最安全，永远不会塌房也不会冷暴力"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E9%9F%93%E5%8A%87",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "calm_independence",
+      "name": "清醒独立·拒绝将就",
+      "emoji": "👑",
+      "color": "#34E5FF",
+      "signal_count": 0,
+      "daily_focus": "看清无效社交、强调边界感与自我成长，宁愿高质量独处也不接受低质恋爱",
+      "typical_voices": [
+        "女孩们记住，能给你稳定情绪价值的关系才值得留",
+        "越长大越明白，先把自己爱满，才不会在关系里委屈求全"
+      ],
+      "best_skus": [
+        "shenyan",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%B8%85%E9%86%92",
+      "related_signals": [],
+      "sample_posts": []
+    }
+  ],
+  "sources": {
+    "google_trends": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+    "google_news": "https://news.google.com/",
+    "threads_topic_feed": "https://tools.ccea.tw/threadscount/data/live_24h.json"
+  },
+  "link_audit_summary": {
+    "checked": 41,
+    "status_counts": {
+      "restricted": 9,
+      "ok": 32
+    }
+  }
+}
