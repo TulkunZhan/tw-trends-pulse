@@ -1,0 +1,2926 @@
+{
+  "schema_version": "3.0",
+  "region": "TW",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:37:56.464418+08:00",
+  "next_update_hint": "2026-12-18 11:37 +08:00",
+  "total_scanned": 162,
+  "top15": [
+    {
+      "rank": 1,
+      "keyword": "公司",
+      "volume": 10000,
+      "growth_pct": 1000,
+      "composite_score": 94.4,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [
+        "科技公司",
+        "科技 公司"
+      ],
+      "started_at": "2026-12-16T20:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.2
+        },
+        {
+          "label": "15:00",
+          "value": 4.9
+        },
+        {
+          "label": "17:00",
+          "value": 4.6
+        },
+        {
+          "label": "19:00",
+          "value": 5.7
+        },
+        {
+          "label": "21:00",
+          "value": 25.3
+        },
+        {
+          "label": "23:00",
+          "value": 42.1
+        },
+        {
+          "label": "01:00",
+          "value": 54.0
+        },
+        {
+          "label": "03:00",
+          "value": 63.9
+        },
+        {
+          "label": "05:00",
+          "value": 72.6
+        },
+        {
+          "label": "07:00",
+          "value": 80.4
+        },
+        {
+          "label": "09:00",
+          "value": 87.7
+        },
+        {
+          "label": "11:00",
+          "value": 94.4
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "五家Solana财库公司SOL持仓总价值较峰值下跌72.8%，而持仓量增加21.8%",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMC16Ukw2cGpPa2ZjRHIxSjZwWmJsZmRaZnlQeUhYOGdvM2M0bThZZWh5eU9DckVrN3RSdGE4UXR3MXB3UUF6YjNMSUR4eUVrWEZVNk1rYWk1UGp6Z2gwV21iYUl3QQ?oc=5",
+          "source": "TradingView",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:07",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMC16Ukw2cGpPa2ZjRHIxSjZwWmJsZmRaZnlQeUhYOGdvM2M0bThZZWh5eU9DckVrN3RSdGE4UXR3MXB3UUF6YjNMSUR4eUVrWEZVNk1rYWk1UGp6Z2gwV21iYUl3QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "鴻海子公司亞灣超算 砸273億擴充算力設備",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ1ZiaUVHa1o5UmgyYUc0SHJ5T25BZ2h0ckVfaXliTDlPTmlEbXhoMHN1LS1WZXlNWWtMQktRWTdISXIwU2gzQk82M0tQNDNETnlKZG9DQkRpTDZXN1pYOWFUZUNtWXpXTEFYYmUtOHFKWnowTno4SFBKbW5lUWpEczJvWWQ3dF9rdklqc214c2h3ZFB6T2FxemJUUWdpamNJenJYbzR1OEx4eGh2dWlqZVZlWllzeS10Q0NxWUpVX2NIWkppMHJpeldUaWMwSEs1SXhVeC1WOW01bmQ0T3lKMm1DOWp2dVJsQlFvVDMzeThyYno0bUdEOXJlXzZIOXNUdUoxUTh4bUR4a1phT1ZpX0NjaFdETWlUNElCR0hDQTliOHFoT0RMQ1lyTFQ?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:29",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ1ZiaUVHa1o5UmgyYUc0SHJ5T25BZ2h0ckVfaXliTDlPTmlEbXhoMHN1LS1WZXlNWWtMQktRWTdISXIwU2gzQk82M0tQNDNETnlKZG9DQkRpTDZXN1pYOWFUZUNtWXpXTEFYYmUtOHFKWnowTno4SFBKbW5lUWpEczJvWWQ3dF9rdklqc214c2h3ZFB6T2FxemJUUWdpamNJenJYbzR1OEx4eGh2dWlqZVZlWllzeS10Q0NxWUpVX2NIWkppMHJpeldUaWMwSEs1SXhVeC1WOW01bmQ0T3lKMm1DOWp2dVJsQlFvVDMzeThyYno0bUdEOXJlXzZIOXNUdUoxUTh4bUR4a1phT1ZpX0NjaFdETWlUNElCR0hDQTliOHFoT0RMQ1lyTFQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "【即時新聞】裕慶金屬股份有限公司宣布停牌，營收暴增84%要反轉了？",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5",
+          "source": "CMoney投資網誌",
+          "platform": "新闻参考",
+          "published_at": "12-17 10:21",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%85%AC%E5%8F%B8",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%85%AC%E5%8F%B8",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%85%AC%E5%8F%B8"
+    },
+    {
+      "rank": 2,
+      "keyword": "裕 慶 金屬 股份 有限 公司",
+      "volume": 10000,
+      "growth_pct": 1000,
+      "composite_score": 93.1,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-16T14:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 5.6
+        },
+        {
+          "label": "15:00",
+          "value": 21.7
+        },
+        {
+          "label": "17:00",
+          "value": 35.4
+        },
+        {
+          "label": "19:00",
+          "value": 45.2
+        },
+        {
+          "label": "21:00",
+          "value": 53.3
+        },
+        {
+          "label": "23:00",
+          "value": 60.4
+        },
+        {
+          "label": "01:00",
+          "value": 66.9
+        },
+        {
+          "label": "03:00",
+          "value": 72.8
+        },
+        {
+          "label": "05:00",
+          "value": 78.3
+        },
+        {
+          "label": "07:00",
+          "value": 83.5
+        },
+        {
+          "label": "09:00",
+          "value": 88.4
+        },
+        {
+          "label": "11:00",
+          "value": 93.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "【即時新聞】裕慶金屬股份有限公司宣布停牌，營收暴增84%要反轉了？",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5",
+          "source": "CMoney投資網誌",
+          "platform": "新闻参考",
+          "published_at": "12-17 10:21",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "投資人注意！「這大廠」今起暫停交易 重大訊息待公布",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RE1lMTFVX3Rhb21ITklEa3A3Mmk1U2tHVzBDTU5RNWJ0RTdqa3ZjdmpaUkQtS2ZQSWdiTlhxMGFtTVZ6ZVFpSWxQTQ?oc=5",
+          "source": "三立新聞",
+          "platform": "新闻参考",
+          "published_at": "12-16 10:09",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RE1lMTFVX3Rhb21ITklEa3A3Mmk1U2tHVzBDTU5RNWJ0RTdqa3ZjdmpaUkQtS2ZQSWdiTlhxMGFtTVZ6ZVFpSWxQTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "裕 慶 金屬 股份 有限 公司今起暫停交易 重大訊息待公布",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGxlVWoyVzVpXzF6TnZzQjNwQXBwN0xwS1NPNWlqZ0dmTUV6UFBLc2NBeElDX0I3azdMM3dyYzVpVzFJWkc1elJXZmw3Z3c?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-16 15:38",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGxlVWoyVzVpXzF6TnZzQjNwQXBwN0xwS1NPNWlqZ0dmTUV6UFBLc2NBeElDX0I3azdMM3dyYzVpVzFJWkc1elJXZmw3Z3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%A3%95%20%E6%85%B6%20%E9%87%91%E5%B1%AC%20%E8%82%A1%E4%BB%BD%20%E6%9C%89%E9%99%90%20%E5%85%AC%E5%8F%B8",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%A3%95%20%E6%85%B6%20%E9%87%91%E5%B1%AC%20%E8%82%A1%E4%BB%BD%20%E6%9C%89%E9%99%90%20%E5%85%AC%E5%8F%B8",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%A3%95%20%E6%85%B6%20%E9%87%91%E5%B1%AC%20%E8%82%A1%E4%BB%BD%20%E6%9C%89%E9%99%90%20%E5%85%AC%E5%8F%B8"
+    },
+    {
+      "rank": 3,
+      "keyword": "黃仁勳 台灣 女子",
+      "volume": 10000,
+      "growth_pct": 1000,
+      "composite_score": 91.9,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [
+        "請告訴我關於黃仁勳在國會閉門作證承認多名外籍婚外情對象以及國安風險調查的最新消息",
+        "黃仁勳 出軌",
+        "黃仁勳向美國眾議院情報委員會透露與台灣及斯洛維尼亞女性關係並遭審查國安風險的最新消息"
+      ],
+      "started_at": "2026-12-16T15:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.1
+        },
+        {
+          "label": "15:00",
+          "value": 5.5
+        },
+        {
+          "label": "17:00",
+          "value": 28.6
+        },
+        {
+          "label": "19:00",
+          "value": 40.4
+        },
+        {
+          "label": "21:00",
+          "value": 49.5
+        },
+        {
+          "label": "23:00",
+          "value": 57.3
+        },
+        {
+          "label": "01:00",
+          "value": 64.2
+        },
+        {
+          "label": "03:00",
+          "value": 70.5
+        },
+        {
+          "label": "05:00",
+          "value": 76.3
+        },
+        {
+          "label": "07:00",
+          "value": 81.8
+        },
+        {
+          "label": "09:00",
+          "value": 87.0
+        },
+        {
+          "label": "11:00",
+          "value": 91.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "婚外情再爆「台灣女子」！黃仁勳有染對象名單一次看 人數直逼NBA先發陣容",
+          "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZVRSTDRrdkQ4WlVMUElKbmxjckJINjlQZExiUGFfRG1NMzllb2RHREowVUZfOEF2c0pkMXZFVnJITlNGNjAwQVVROEJHV0JGbU1aN2h5dnFzdGI3UGdqSERRNk5YRmtrdGpybVcyRjVkSk92eE4xRDgwUDJGTlNrWXRZNERUb2N6em9xVThRMklEdk4xQ3FHa0dsVVctOS0weFFGWUc5WE9UTU5vTWU2eksyY3VhMV9zMzI2d203RS1zQURJSW9od2NXQ1c2R1VZUWZ6Z2JCY2VTSWY3aU5GYkZKMjMxQmxoRFlCUXRROE45Rk1Qc2lCQzYzVm9DTDg1bkxmcVZabnZVZy1nUGllNTVJbnJEMEZsN3k2RTllNWZyMmNnT0d4eW44RVozUl8zcmNPNGRIUWhYb19uZkpvaG96VlN4N0M0WVNYSF8wM1U1eUtCMGxxUXRTZ2FvNUNxdThsaHNzcHNpblJHWVNIVVA5cHY0UUJ0dFduT3RVdHZERmhValpVcjk1RHJmaDlTSWZCVzRxSXBnSmZGczFwamxXT0VxV3hGd2NES2FOOXRzVUxy?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-16 15:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZVRSTDRrdkQ4WlVMUElKbmxjckJINjlQZExiUGFfRG1NMzllb2RHREowVUZfOEF2c0pkMXZFVnJITlNGNjAwQVVROEJHV0JGbU1aN2h5dnFzdGI3UGdqSERRNk5YRmtrdGpybVcyRjVkSk92eE4xRDgwUDJGTlNrWXRZNERUb2N6em9xVThRMklEdk4xQ3FHa0dsVVctOS0weFFGWUc5WE9UTU5vTWU2eksyY3VhMV9zMzI2d203RS1zQURJSW9od2NXQ1c2R1VZUWZ6Z2JCY2VTSWY3aU5GYkZKMjMxQmxoRFlCUXRROE45Rk1Qc2lCQzYzVm9DTDg1bkxmcVZabnZVZy1nUGllNTVJbnJEMEZsN3k2RTllNWZyMmNnT0d4eW44RVozUl8zcmNPNGRIUWhYb19uZkpvaG96VlN4N0M0WVNYSF8wM1U1eUtCMGxxUXRTZ2FvNUNxdThsaHNzcHNpblJHWVNIVVA5cHY0UUJ0dFduT3RVdHZERmhValpVcjk1RHJmaDlTSWZCVzRxSXBnSmZGczFwamxXT0VxV3hGd2NES2FOOXRzVUxy?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "黃仁勳偷吃再爆震撼彈！傳認了與台灣女子「有鬼」",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBadXVKWmNJTE1pN05velJLSF84QlkwN2o3dW94UTFnUHVWQUFjWVIwLVh2VzBnNFBKNmVoeHNqMXRNTUpuM0pjNmMtRmVmR3Y3NWlxZXNFSFBtUGhvOFBZ0gFkQVVfeXFMTUdKc19JR2FmQkxGMWFLb0VEYXAzd3BCdkRGY0lBTDZNODV0d3ZSc2FCY3BGVWZPQ3pES09CaGJfTU1GMHRlVDR4OV94YUVYY3VHcXhrcVlVZTcwWElFdGhvT3BuZw?oc=5",
+          "source": "自由財經",
+          "platform": "新闻参考",
+          "published_at": "12-16 09:42",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBadXVKWmNJTE1pN05velJLSF84QlkwN2o3dW94UTFnUHVWQUFjWVIwLVh2VzBnNFBKNmVoeHNqMXRNTUpuM0pjNmMtRmVmR3Y3NWlxZXNFSFBtUGhvOFBZ0gFkQVVfeXFMTUdKc19JR2FmQkxGMWFLb0VEYXAzd3BCdkRGY0lBTDZNODV0d3ZSc2FCY3BGVWZPQ3pES09CaGJfTU1GMHRlVDR4OV94YUVYY3VHcXhrcVlVZTcwWElFdGhvT3BuZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "神秘台灣女到底是誰？黃仁勳婚外情名單再增 至少偷吃5女",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoa2VPa21NNnNVVzViWW5YbG5BcFpFNUMxbk1OeFJab1cxNXRuaE9uR1VUMjJNdXZfcG1CSG9jNVdBQ0pVUzROMnYzRDJkemtCTVU2R2prMA?oc=5",
+          "source": "東森新聞",
+          "platform": "新闻参考",
+          "published_at": "12-16 15:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoa2VPa21NNnNVVzViWW5YbG5BcFpFNUMxbk1OeFJab1cxNXRuaE9uR1VUMjJNdXZfcG1CSG9jNVdBQ0pVUzROMnYzRDJkemtCTVU2R2prMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3%20%E5%8F%B0%E7%81%A3%20%E5%A5%B3%E5%AD%90",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BB%83%E4%BB%81%E5%8B%B3%20%E5%8F%B0%E7%81%A3%20%E5%A5%B3%E5%AD%90",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%BB%83%E4%BB%81%E5%8B%B3%20%E5%8F%B0%E7%81%A3%20%E5%A5%B3%E5%AD%90"
+    },
+    {
+      "rank": 4,
+      "keyword": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
+      "volume": 50000,
+      "growth_pct": 1000,
+      "composite_score": 89.7,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "天氣",
+        "吳德榮",
+        "週末強冷空氣南下最新天氣預報與各地氣溫變化",
+        "今天天氣",
+        "氣象預報",
+        "東北 季風"
+      ],
+      "started_at": "2026-12-17T02:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.0
+        },
+        {
+          "label": "15:00",
+          "value": 4.7
+        },
+        {
+          "label": "17:00",
+          "value": 4.4
+        },
+        {
+          "label": "19:00",
+          "value": 3.6
+        },
+        {
+          "label": "21:00",
+          "value": 3.5
+        },
+        {
+          "label": "23:00",
+          "value": 4.2
+        },
+        {
+          "label": "01:00",
+          "value": 5.4
+        },
+        {
+          "label": "03:00",
+          "value": 37.1
+        },
+        {
+          "label": "05:00",
+          "value": 54.7
+        },
+        {
+          "label": "07:00",
+          "value": 68.2
+        },
+        {
+          "label": "09:00",
+          "value": 79.6
+        },
+        {
+          "label": "11:00",
+          "value": 89.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "全台溼答答「3500M↑高山有望降雪」 入冬首波冷氣團直逼強烈等級",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01QWNReVU1bGw1UjlNT2tVeF9NVWowS3Ata25DSmdHeEdJWlNHNUtQZUZETXVCMUlic3Ryc1pYZVZKdXdRYVctMkhDSTBnR1JyMzFjYkVNdw?oc=5",
+          "source": "台視新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-17 07:32",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01QWNReVU1bGw1UjlNT2tVeF9NVWowS3Ata25DSmdHeEdJWlNHNUtQZUZETXVCMUlic3Ryc1pYZVZKdXdRYVctMkhDSTBnR1JyMzFjYkVNdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "入冬首波大陸冷氣團最新進展 氣象署：最冷21、22日清晨",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55LWVSRXhWalV3ZmxXSU43TndCeWR4MnNLNUlLa3k1c2NKbkM2S21vc1Myd0prZHBLazdndHY4ZEdfUVkza2FCc3dlSTZIbTQ?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-16 14:30",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55LWVSRXhWalV3ZmxXSU43TndCeWR4MnNLNUlLa3k1c2NKbkM2S21vc1Myd0prZHBLazdndHY4ZEdfUVkza2FCc3dlSTZIbTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "週末強冷空氣南下最新天氣預報與各地氣溫變化：臺北20日低溫降至13度",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OXBaWERKWXJ1TGp2UzZkMGZCVkJqbVBKN0N6Y1pnYUxGQVdYeWZzV2VTQm43YkJUeTI2V0xJQW1zaU9GQnVaSDc2cXZ6ckcwVWc?oc=5",
+          "source": "蕃新聞",
+          "platform": "新闻参考",
+          "published_at": "12-16 15:40",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OXBaWERKWXJ1TGp2UzZkMGZCVkJqbVBKN0N6Y1pnYUxGQVdYeWZzV2VTQm43YkJUeTI2V0xJQW1zaU9GQnVaSDc2cXZ6ckcwVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E9%80%99%E9%80%B1%E6%9C%AB%E5%85%A5%E5%86%AC%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E7%9A%84%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%87%E5%90%84%E5%9C%B0%E4%BD%8E%E6%BA%AB%E8%B3%87%E8%A8%8A",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E9%80%99%E9%80%B1%E6%9C%AB%E5%85%A5%E5%86%AC%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E7%9A%84%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%87%E5%90%84%E5%9C%B0%E4%BD%8E%E6%BA%AB%E8%B3%87%E8%A8%8A",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E9%80%99%E9%80%B1%E6%9C%AB%E5%85%A5%E5%86%AC%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E7%9A%84%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%87%E5%90%84%E5%9C%B0%E4%BD%8E%E6%BA%AB%E8%B3%87%E8%A8%8A"
+    },
+    {
+      "rank": 5,
+      "keyword": "溜馬 對 勇士",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 88.0,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T07:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.0
+        },
+        {
+          "label": "15:00",
+          "value": 4.6
+        },
+        {
+          "label": "17:00",
+          "value": 4.3
+        },
+        {
+          "label": "19:00",
+          "value": 3.5
+        },
+        {
+          "label": "21:00",
+          "value": 3.4
+        },
+        {
+          "label": "23:00",
+          "value": 4.1
+        },
+        {
+          "label": "01:00",
+          "value": 4.6
+        },
+        {
+          "label": "03:00",
+          "value": 4.2
+        },
+        {
+          "label": "05:00",
+          "value": 3.4
+        },
+        {
+          "label": "07:00",
+          "value": 29.1
+        },
+        {
+          "label": "09:00",
+          "value": 64.9
+        },
+        {
+          "label": "11:00",
+          "value": 88.0
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "【勇士 vs 溜馬】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3UVhDb29DYlVSUUVMUFoxTjVGb2NXcjM0Qk1xZ3dFSDFOSS03ZVIxMld4RHphSHhkcU56ZGc4d05tcnZJcHB2akExQTQ?oc=5",
+          "source": "蘋果仁",
+          "platform": "新闻参考",
+          "published_at": "12-17 06:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3UVhDb29DYlVSUUVMUFoxTjVGb2NXcjM0Qk1xZ3dFSDFOSS03ZVIxMld4RHphSHhkcU56ZGc4d05tcnZJcHB2akExQTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "再度受傷！柯瑞打完灰熊右肘突然發炎腫脹 主帥科爾曝：原因是謎 | NBA | 運動",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54eWZ2NW5hLTRTU3FxcFF3cXQ1SEFDeGlOOEJyLWNQdFRuZ3o3endBWmx0S1N4MUZTd21kMHFnQ2k1YUlYNmpTMkZPZkE?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-17 08:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54eWZ2NW5hLTRTU3FxcFF3cXQ1SEFDeGlOOEJyLWNQdFRuZ3o3endBWmx0S1N4MUZTd21kMHFnQ2k1YUlYNmpTMkZPZkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "溜馬對勇士 129:106 烏布雷替補 33 分 8 記三分 柯瑞缺陣勇士吞 2 連敗",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LN19aTkZMT09PRGpfUVhnN1paVFhtdmNvZG5WLTI1TG45LXhDMHZTMld4V3d1Z1RkckNDUy1kd1BnWXVvWU16TWFWeUxhSDA?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:31",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LN19aTkZMT09PRGpfUVhnN1paVFhtdmNvZG5WLTI1TG45LXhDMHZTMld4V3d1Z1RkckNDUy1kd1BnWXVvWU16TWFWeUxhSDA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%BA%9C%E9%A6%AC%20%E5%B0%8D%20%E5%8B%87%E5%A3%AB",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%BA%9C%E9%A6%AC%20%E5%B0%8D%20%E5%8B%87%E5%A3%AB",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%BA%9C%E9%A6%AC%20%E5%B0%8D%20%E5%8B%87%E5%A3%AB"
+    },
+    {
+      "rank": 6,
+      "keyword": "灰狼 對 湖人",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 83.2,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T09:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.7
+        },
+        {
+          "label": "15:00",
+          "value": 4.3
+        },
+        {
+          "label": "17:00",
+          "value": 4.1
+        },
+        {
+          "label": "19:00",
+          "value": 3.3
+        },
+        {
+          "label": "21:00",
+          "value": 3.2
+        },
+        {
+          "label": "23:00",
+          "value": 3.9
+        },
+        {
+          "label": "01:00",
+          "value": 4.3
+        },
+        {
+          "label": "03:00",
+          "value": 3.9
+        },
+        {
+          "label": "05:00",
+          "value": 3.2
+        },
+        {
+          "label": "07:00",
+          "value": 3.3
+        },
+        {
+          "label": "09:00",
+          "value": 5.0
+        },
+        {
+          "label": "11:00",
+          "value": 83.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "【湖人 vs 灰狼】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TUFRINU43YWR4d1hqVzF1Mnhna3hkSjc1WENqODA5T1FMaEhtQk9WUkF3ZmhjTTFSaTV0TU1QUVBZUTJXU3FDTHE1c0o?oc=5",
+          "source": "蘋果仁",
+          "platform": "新闻参考",
+          "published_at": "12-17 08:30",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TUFRINU43YWR4d1hqVzF1Mnhna3hkSjc1WENqODA5T1FMaEhtQk9WUkF3ZmhjTTFSaTV0TU1QUVBZUTJXU3FDTHE1c0o?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "NBA》湖人、灰狼正面交鋒！ 攻守「矛盾大對決」牽動西區前段班排名",
+          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPY0NobkFOSUNPNTlxXzhsOC1qXzdYa0Q2VHhmczV2WEFPamdBUXpkWEt4Tnpoel84NFZvTm5Ic0ZzcWo2czBQYks4SjE1M09pbkhnTEhCckoyM3lBNDZqQk1GYkQxWE5kcDJfTEkyandEQjctVkxreldUN29nWVFWSFZhRktsVHl5RUEyVnUzUk9MUkRXSWNXLXBESFI3a25KM1p0VWxpTHl5QklXUXdKMjNCOXc4ODNVeDFEaUdwemV1dFVVM29GNk9tYUt3Z1RFX1BBVlIzeGN5cXZKYkg3WFk2SnhQRFFJVEtORFFaMXJGSF96QnNlLVdheHRtS0hmSTRSVDA4cTdlQnN5ZWh1aXpDRWZqWlF6Y3c?oc=5",
+          "source": "Yahoo運動",
+          "platform": "新闻参考",
+          "published_at": "12-16 17:24",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPY0NobkFOSUNPNTlxXzhsOC1qXzdYa0Q2VHhmczV2WEFPamdBUXpkWEt4Tnpoel84NFZvTm5Ic0ZzcWo2czBQYks4SjE1M09pbkhnTEhCckoyM3lBNDZqQk1GYkQxWE5kcDJfTEkyandEQjctVkxreldUN29nWVFWSFZhRktsVHl5RUEyVnUzUk9MUkRXSWNXLXBESFI3a25KM1p0VWxpTHl5QklXUXdKMjNCOXc4ODNVeDFEaUdwemV1dFVVM29GNk9tYUt3Z1RFX1BBVlIzeGN5cXZKYkg3WFk2SnhQRFFJVEtORFFaMXJGSF96QnNlLVdheHRtS0hmSTRSVDA4cTdlQnN5ZWh1aXpDRWZqWlF6Y3c?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "NBA 12/17賽程》勇士有硬仗！湖人VS灰狼打響「西區老二保衛戰」 | NBA | 運動",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAya3VQTE4tZW5ZUXJnRGxLZFA0VDU4UnZKQ21wZWF1SU1HeXBld1h1Z2pSWXg5ZWhMLUcxaUdrcjVHUTdhb1FGVndCRVU?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-17 05:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAya3VQTE4tZW5ZUXJnRGxLZFA0VDU4UnZKQ21wZWF1SU1HeXBld1h1Z2pSWXg5ZWhMLUcxaUdrcjVHUTdhb1FGVndCRVU?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%81%B0%E7%8B%BC%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%81%B0%E7%8B%BC%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%81%B0%E7%8B%BC%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA"
+    },
+    {
+      "rank": 7,
+      "keyword": "聯電 記者 會",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 82.9,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [
+        "聯電"
+      ],
+      "started_at": "2026-12-16T21:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.7
+        },
+        {
+          "label": "15:00",
+          "value": 4.3
+        },
+        {
+          "label": "17:00",
+          "value": 4.0
+        },
+        {
+          "label": "19:00",
+          "value": 5.0
+        },
+        {
+          "label": "21:00",
+          "value": 18.8
+        },
+        {
+          "label": "23:00",
+          "value": 35.3
+        },
+        {
+          "label": "01:00",
+          "value": 46.4
+        },
+        {
+          "label": "03:00",
+          "value": 55.4
+        },
+        {
+          "label": "05:00",
+          "value": 63.3
+        },
+        {
+          "label": "07:00",
+          "value": 70.3
+        },
+        {
+          "label": "09:00",
+          "value": 76.8
+        },
+        {
+          "label": "11:00",
+          "value": 82.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "聯電大手筆擴產！追加近1400億元資本支出預算",
+          "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-16 19:14",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "聯電晚間6點召開重訊記者會 說明關係人交易",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNUlCYmlBZGZ3SFdxNms0Vi1sVlVlSkVEREpmM1VsbzhkaVFJTUNxZmRRNXFKVW5LNm56S0V6Ul92ZXo3VVhSQ1lVSHU3eW1JcXhwd0QyWF9LUdIBX0FVX3lxTE5Bc3R6MTJoWGZvelM5eUlhdWlWbl9zbzdxR1FnR0lQS3gyb1V0M3daTV8tRTJNNHpTXzMwSno5U3J2NzZ3OFFCMEkteFNJNWtCZE9JbElOaWU1bUlzR1FR?oc=5",
+          "source": "經濟日報",
+          "platform": "新闻参考",
+          "published_at": "12-16 16:50",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNUlCYmlBZGZ3SFdxNms0Vi1sVlVlSkVEREpmM1VsbzhkaVFJTUNxZmRRNXFKVW5LNm56S0V6Ul92ZXo3VVhSQ1lVSHU3eW1JcXhwd0QyWF9LUdIBX0FVX3lxTE5Bc3R6MTJoWGZvelM5eUlhdWlWbl9zbzdxR1FnR0lQS3gyb1V0M3daTV8tRTJNNHpTXzMwSno5U3J2NzZ3OFFCMEkteFNJNWtCZE9JbElOaWU1bUlzR1FR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "【即時新聞】聯電記者會宣布砸1389億擴產，外資狂掃1.7萬張能追嗎？",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2ZwLUdpTFhUdTU2UHNjcUo4TVJQOVdJV2xiclYzTFU0aDVQU08wRS00ekF1TkRRbDF2S0JsXzUyZVBrbXZlVDRPNERYa2N5bnc3aEJXbWgyNWRyQzRsY01raHc2TkVSamZXeTg2cm55R3Nia3R1OE10LVE5V1FQT0d4SzlmSUlFd1h5R1l3d3A?oc=5",
+          "source": "CMoney投資網誌",
+          "platform": "新闻参考",
+          "published_at": "12-17 10:23",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2ZwLUdpTFhUdTU2UHNjcUo4TVJQOVdJV2xiclYzTFU0aDVQU08wRS00ekF1TkRRbDF2S0JsXzUyZVBrbXZlVDRPNERYa2N5bnc3aEJXbWgyNWRyQzRsY01raHc2TkVSamZXeTg2cm55R3Nia3R1OE10LVE5V1FQT0d4SzlmSUlFd1h5R1l3d3A?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%81%AF%E9%9B%BB%20%E8%A8%98%E8%80%85%20%E6%9C%83",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%81%AF%E9%9B%BB%20%E8%A8%98%E8%80%85%20%E6%9C%83",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%81%AF%E9%9B%BB%20%E8%A8%98%E8%80%85%20%E6%9C%83"
+    },
+    {
+      "rank": 8,
+      "keyword": "老農津貼",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 81.9,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "老農 津貼"
+      ],
+      "started_at": "2026-12-17T10:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.7
+        },
+        {
+          "label": "15:00",
+          "value": 4.3
+        },
+        {
+          "label": "17:00",
+          "value": 4.0
+        },
+        {
+          "label": "19:00",
+          "value": 3.3
+        },
+        {
+          "label": "21:00",
+          "value": 3.2
+        },
+        {
+          "label": "23:00",
+          "value": 3.8
+        },
+        {
+          "label": "01:00",
+          "value": 4.3
+        },
+        {
+          "label": "03:00",
+          "value": 3.9
+        },
+        {
+          "label": "05:00",
+          "value": 3.2
+        },
+        {
+          "label": "07:00",
+          "value": 3.2
+        },
+        {
+          "label": "09:00",
+          "value": 4.9
+        },
+        {
+          "label": "11:00",
+          "value": 81.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "老農津貼補至1萬！國民年金及社福津貼等調增 行政院將拍板28日起補發",
+          "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOV1VNZkNqWUpwQ3Z4WkFraURsNjhvZWVsSUVGd0FDalVCUHNMR0FodHJ6M3pZb1BoWktKbXBCWFNSbVBteDFCRTA1c2pLSFpza1d2YjdJVTAzd3FrVFhpNlFjTjVjSzVLaTY5dGtOel96Q0Z1dHRQZzRsRkdPNWtZZl9VZlQ0aGpGVVE4V082cWVSMmstbHhJaWczcHhWUWxIMGdRSkFOWVloUEhpdEhmM0FQWHBGRC1GQWo3VFlJRGMwOEx1R2FOcmVRTnpTSWQzdjNJZnhObmg1NUxwYU9MVW9RT0pleGwtLXM0YzVGWkFVdHItOF9yYnZWeVN0Q2lrVzJLeVdnSmhmZEs2R3Z5cjdmbmlZS0lsdVFzOUpQUHJiX2xZUm1xZUZVdzh6MmJSWjdfaXB6SGxTeEtYdGliajR4dUJBN1V6RVFKZmdiS2IzNTdJdm5RTDBBeEhLeXJ0ZjVTR2dNZWxWTUN6d0N4Q05GZi1LM1V0VTlfcXRnQmVPR3NvMnVyYnJQNkVhU0lCN1JCVHhNaGkzem5Rc3gydzdGMDh1cGpWOG9ZUTlicElIRWVZNmc?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:01",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOV1VNZkNqWUpwQ3Z4WkFraURsNjhvZWVsSUVGd0FDalVCUHNMR0FodHJ6M3pZb1BoWktKbXBCWFNSbVBteDFCRTA1c2pLSFpza1d2YjdJVTAzd3FrVFhpNlFjTjVjSzVLaTY5dGtOel96Q0Z1dHRQZzRsRkdPNWtZZl9VZlQ0aGpGVVE4V082cWVSMmstbHhJaWczcHhWUWxIMGdRSkFOWVloUEhpdEhmM0FQWHBGRC1GQWo3VFlJRGMwOEx1R2FOcmVRTnpTSWQzdjNJZnhObmg1NUxwYU9MVW9RT0pleGwtLXM0YzVGWkFVdHItOF9yYnZWeVN0Q2lrVzJLeVdnSmhmZEs2R3Z5cjdmbmlZS0lsdVFzOUpQUHJiX2xZUm1xZUZVdzh6MmJSWjdfaXB6SGxTeEtYdGliajR4dUJBN1V6RVFKZmdiS2IzNTdJdm5RTDBBeEhLeXJ0ZjVTR2dNZWxWTUN6d0N4Q05GZi1LM1V0VTlfcXRnQmVPR3NvMnVyYnJQNkVhU0lCN1JCVHhNaGkzem5Rc3gydzdGMDh1cGpWOG9ZUTlicElIRWVZNmc?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "圖解》老農銀行存款差100倍，領津貼的結果卻相反！ 原來排富不是看誰比較有錢",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XYW9wbmp5QWU4Ym16ZTlrZFBFWERYRTVONjR1R0xscmxpTTVFOHVNclpPUUFhZVhTQ2xxQ29nVXhxTWlaWm5oYXZPNmhVeF9a?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-14 09:59",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XYW9wbmp5QWU4Ym16ZTlrZFBFWERYRTVONjR1R0xscmxpTTVFOHVNclpPUUFhZVhTQ2xxQ29nVXhxTWlaWm5oYXZPNmhVeF9a?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "老農津貼12月18日提前入帳 全額8,110元，沒收到怎麼查？",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rM1BBWmlJaEJSZlROd3lOS0dBdWg5LU5zX3BYbUpTQ1MzWjlOSG1FQ2xINThNRmFCLUJLTnZFM3BFSDZYS1poc2I1NTlYV1VJOEExSEFybXFXUFVzQWhvNnJld2RTU2x1QzRSd3JuaFlkQQ?oc=5",
+          "source": "maygoddejia.com.tw",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:13",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rM1BBWmlJaEJSZlROd3lOS0dBdWg5LU5zX3BYbUpTQ1MzWjlOSG1FQ2xINThNRmFCLUJLTnZFM3BFSDZYS1poc2I1NTlYV1VJOEExSEFybXFXUFVzQWhvNnJld2RTU2x1QzRSd3JuaFlkQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%80%81%E8%BE%B2%E6%B4%A5%E8%B2%BC",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%80%81%E8%BE%B2%E6%B4%A5%E8%B2%BC",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%80%81%E8%BE%B2%E6%B4%A5%E8%B2%BC"
+    },
+    {
+      "rank": 9,
+      "keyword": "暴龍 對 馬刺",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 80.6,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T07:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.6
+        },
+        {
+          "label": "15:00",
+          "value": 4.2
+        },
+        {
+          "label": "17:00",
+          "value": 3.9
+        },
+        {
+          "label": "19:00",
+          "value": 3.2
+        },
+        {
+          "label": "21:00",
+          "value": 3.1
+        },
+        {
+          "label": "23:00",
+          "value": 3.8
+        },
+        {
+          "label": "01:00",
+          "value": 4.2
+        },
+        {
+          "label": "03:00",
+          "value": 3.8
+        },
+        {
+          "label": "05:00",
+          "value": 3.1
+        },
+        {
+          "label": "07:00",
+          "value": 4.8
+        },
+        {
+          "label": "09:00",
+          "value": 55.1
+        },
+        {
+          "label": "11:00",
+          "value": 80.6
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "【馬刺 vs 暴龍】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KazlmekJkSjlVUE1Yd0hyb1dHUm1wVTNBODlwaU42SjJSRVhJWHR1Q193MWlHbm1OZjZpN1VhWHNKZjNoUE9lMzN5cFc?oc=5",
+          "source": "蘋果仁",
+          "platform": "新闻参考",
+          "published_at": "12-17 06:30",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KazlmekJkSjlVUE1Yd0hyb1dHUm1wVTNBODlwaU42SjJSRVhJWHR1Q193MWlHbm1OZjZpN1VhWHNKZjNoUE9lMzN5cFc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "NBA》Wemby近10戰場均38.3分 暴龍迎戰西區龍頭馬刺是場硬仗",
+          "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSWJkU0pNd1oxYjBwTU5WSnkxVmdDWmV4QW9rVnlWWGJWSFJyWnlSTlQxWDZiOWhiVks2NEtWck53UHd2QzVYUDZLQjZaUlZub3RSdGpYNVpETWR2V0NsLTg0NllycmNNY094X196V3RHSzZHYW1WbFJDS1lmWFliRUpLQm96anQzbkMxOHpMU2Q5b0Q3cE1zNVBITzExTjZBUmlsZDh4Y1psUXRfaGNDTnFDNGZ5NFdQU0kxU1VaUG1WM19fX1Nqdm5VV3ZSclYwZnZCeUJzckwta3NJR1Y3U084cXdwejlLSk5BWDE5a0dxMFZ0R25CMmc2cWpSZHprdG5hckJqdmVsdmdUbmhyWnNjREFtTkhzNnhwUDVHNHJlNnpBNHhpbWtycHBuQmNvZFdxelpFQkUtU3NucXRKQzhkSTctMHpnd3pfNHVxUVA4X0NzeFE?oc=5",
+          "source": "Yahoo運動",
+          "platform": "新闻参考",
+          "published_at": "12-16 20:52",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSWJkU0pNd1oxYjBwTU5WSnkxVmdDWmV4QW9rVnlWWGJWSFJyWnlSTlQxWDZiOWhiVks2NEtWck53UHd2QzVYUDZLQjZaUlZub3RSdGpYNVpETWR2V0NsLTg0NllycmNNY094X196V3RHSzZHYW1WbFJDS1lmWFliRUpLQm96anQzbkMxOHpMU2Q5b0Q3cE1zNVBITzExTjZBUmlsZDh4Y1psUXRfaGNDTnFDNGZ5NFdQU0kxU1VaUG1WM19fX1Nqdm5VV3ZSclYwZnZCeUJzckwta3NJR1Y3U084cXdwejlLSk5BWDE5a0dxMFZ0R25CMmc2cWpSZHprdG5hckJqdmVsdmdUbmhyWnNjREFtTkhzNnhwUDVHNHJlNnpBNHhpbWtycHBuQmNvZFdxelpFQkUtU3NucXRKQzhkSTctMHpnd3pfNHVxUVA4X0NzeFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "[2026/12/17 馬刺 @ 暴龍] Victor Wembanyama 轟下26分16籃板 馬刺客場擊敗暴龍",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5neE1wdW81S0ttR05jTzRWdW5mdkk2MEFhOVRoYzhKcElaaWpZUHlxZUtfOExvQVE4RFdqVDhpNExjVV9MeVBDMHc4bzk?oc=5",
+          "source": "JUKSY 街星",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:01",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5neE1wdW81S0ttR05jTzRWdW5mdkk2MEFhOVRoYzhKcElaaWpZUHlxZUtfOExvQVE4RFdqVDhpNExjVV9MeVBDMHc4bzk?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%9A%B4%E9%BE%8D%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9A%B4%E9%BE%8D%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9A%B4%E9%BE%8D%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA"
+    },
+    {
+      "rank": 10,
+      "keyword": "秘密戰爭",
+      "volume": 10000,
+      "growth_pct": 600,
+      "composite_score": 80.3,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "復仇者聯盟5 評價",
+        "復仇者聯盟:末日崛起",
+        "復仇者聯盟6",
+        "復仇者聯盟4",
+        "復仇者聯盟5彩蛋",
+        "x戰警"
+      ],
+      "started_at": "2026-12-16T13:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 15.2
+        },
+        {
+          "label": "15:00",
+          "value": 24.3
+        },
+        {
+          "label": "17:00",
+          "value": 31.5
+        },
+        {
+          "label": "19:00",
+          "value": 38.0
+        },
+        {
+          "label": "21:00",
+          "value": 44.0
+        },
+        {
+          "label": "23:00",
+          "value": 49.8
+        },
+        {
+          "label": "01:00",
+          "value": 55.3
+        },
+        {
+          "label": "03:00",
+          "value": 60.5
+        },
+        {
+          "label": "05:00",
+          "value": 65.7
+        },
+        {
+          "label": "07:00",
+          "value": 70.7
+        },
+        {
+          "label": "09:00",
+          "value": 75.5
+        },
+        {
+          "label": "11:00",
+          "value": 80.3
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "復仇者聯盟5｜首波評價惹爭議 羅素兄弟指:不改《秘密戰爭》劇本",
+          "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPX004WXN4aEpKeWpya1ZuR0tKVmR4b1NPWUw2X29lVWFaN25fQkJGUjI0M2RIT3B5NEZrRV9LT0pxS09LSHlqaDJFM09hX2c3empvMnQwQkU1YUxBT3RwYW0zWUV3b01HYW9FMm1pc3ZJQnc3NW5SSllDM1l6LXk5cGl5T21Ea1hMb25zYnBTVGRnb2JjOHg3TU04LTA4aDJqZEIwVDQxV1BoMzZXZURMR3VCVXFBRjNMTUtUalFhWjVYbWdLUk5QOEpLYzNnRWY4NWtaOEtzTUstV0ROb19mbFBFeTl5Q1hxMzdoOGJVaWpvRHlnYUVpbUxsRXkyb1A4alRwR2NyWXRaUzFFU0s2cFljQlhKNWhkT0NVTmtnbEFldlNReWY0VVJWV0xBTXFHME5wdTBwSjhiczh0SHhMOGVvbDg4Mk40M2RMdTg1ZkRvaENkZ0daQV9wTTNOYUVPakNZc0tIWWUzSS1SWkFtd2NCRGtUMXJkNXFxRm5sRWgxdndPX1B5SkNhY3VWcER6dEE?oc=5",
+          "source": "香港01",
+          "platform": "新闻参考",
+          "published_at": "12-15 21:15",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPX004WXN4aEpKeWpya1ZuR0tKVmR4b1NPWUw2X29lVWFaN25fQkJGUjI0M2RIT3B5NEZrRV9LT0pxS09LSHlqaDJFM09hX2c3empvMnQwQkU1YUxBT3RwYW0zWUV3b01HYW9FMm1pc3ZJQnc3NW5SSllDM1l6LXk5cGl5T21Ea1hMb25zYnBTVGRnb2JjOHg3TU04LTA4aDJqZEIwVDQxV1BoMzZXZURMR3VCVXFBRjNMTUtUalFhWjVYbWdLUk5QOEpLYzNnRWY4NWtaOEtzTUstV0ROb19mbFBFeTl5Q1hxMzdoOGJVaWpvRHlnYUVpbUxsRXkyb1A4alRwR2NyWXRaUzFFU0s2cFljQlhKNWhkT0NVTmtnbEFldlNReWY0VVJWV0xBTXFHME5wdTBwSjhiczh0SHhMOGVvbDg4Mk40M2RMdTg1ZkRvaENkZ0daQV9wTTNOYUVPakNZc0tIWWUzSS1SWkFtd2NCRGtUMXJkNXFxRm5sRWgxdndPX1B5SkNhY3VWcER6dEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "《復仇者聯盟：末日崛起》有幾個片尾彩蛋？續集《秘密戰爭》什麼時候上映？彩蛋指定「這規格」影廳才看得到",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXZZaWVraEpINjlfX1RnQVZ6VUNQdU5OT0hsdlVhNXBKSHJVN3ZDWkxyd21vWWhPMjk5ak16YmVyaUZPTlpEaGJ6N3dlRlJ4bC1pTF84WWd3MHVNT0dRRDJ4RGZlVVk3OHlZdE5YM0ZpdWxJVVFieU93QXBrZGNma2xCbEVXb0xtcUw5eGhGVnpmajlLRDl6aXZDbnMzVUVFRUdV?oc=5",
+          "source": "Cosmopolitan",
+          "platform": "新闻参考",
+          "published_at": "12-16 15:55",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXZZaWVraEpINjlfX1RnQVZ6VUNQdU5OT0hsdlVhNXBKSHJVN3ZDWkxyd21vWWhPMjk5ak16YmVyaUZPTlpEaGJ6N3dlRlJ4bC1pTF84WWd3MHVNT0dRRDJ4RGZlVVk3OHlZdE5YM0ZpdWxJVVFieU93QXBrZGNma2xCbEVXb0xtcUw5eGhGVnpmajlLRDl6aXZDbnMzVUVFRUdV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "《復仇者聯盟：末日崛起》片尾彩蛋有幾個？IV限定彩蛋揭《秘密戰爭》鬥界伏筆",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tNW5fc1BFZ25YS1dKTHhfNndUeXB1ZjRfQ20tNzlzbzJYVUotUl82bENVa1I5VjlndzRtMnNrdHpDQkJhejV5OXAxd1RjeTIxenZaWWplaFRiSkpuRFBuZ0Z5LWpsUFk?oc=5",
+          "source": "Marie Claire 美麗佳人",
+          "platform": "新闻参考",
+          "published_at": "12-17 00:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tNW5fc1BFZ25YS1dKTHhfNndUeXB1ZjRfQ20tNzlzbzJYVUotUl82bENVa1I5VjlndzRtMnNrdHpDQkJhejV5OXAxd1RjeTIxenZaWWplaFRiSkpuRFBuZ0Z5LWpsUFk?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD"
+    },
+    {
+      "rank": 11,
+      "keyword": "塞爾提克 對 巫師",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 70.1,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T08:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.2
+        },
+        {
+          "label": "15:00",
+          "value": 3.6
+        },
+        {
+          "label": "17:00",
+          "value": 3.4
+        },
+        {
+          "label": "19:00",
+          "value": 2.8
+        },
+        {
+          "label": "21:00",
+          "value": 2.7
+        },
+        {
+          "label": "23:00",
+          "value": 3.3
+        },
+        {
+          "label": "01:00",
+          "value": 3.7
+        },
+        {
+          "label": "03:00",
+          "value": 3.3
+        },
+        {
+          "label": "05:00",
+          "value": 2.7
+        },
+        {
+          "label": "07:00",
+          "value": 4.2
+        },
+        {
+          "label": "09:00",
+          "value": 46.6
+        },
+        {
+          "label": "11:00",
+          "value": 70.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "Payton Pritchard喜獲千金！缺席巫師戰，先發名單賽前臨時改！",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CMmVBeVhkb2thZ2ZJc0E1SzRKN0lIYzVvYVloVG9PWmFqQUZrdzdCbnJBLVdUT2k1OHZiaHJjZDJvekY4OXZ5a2JPZ1Y?oc=5",
+          "source": "JUKSY 街星",
+          "platform": "新闻参考",
+          "published_at": "12-17 11:13",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CMmVBeVhkb2thZ2ZJc0E1SzRKN0lIYzVvYVloVG9PWmFqQUZrdzdCbnJBLVdUT2k1OHZiaHJjZDJvekY4OXZ5a2JPZ1Y?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "塞爾提克vs巫師比分預測_塞爾提克對巫師比分預測_12月17日NBA勝負預測",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR0hvaS1BYnJHNVNKY1dJamE5aGhKTThvTm5neUszTkxuMVVnR1k5cG1HMkRuNUMtdDRUWEl0b25OQmtudW9aS0dMbDgxdkZoallkTWQzMjZmR08tQWQxcw?oc=5",
+          "source": "懂球帝",
+          "platform": "新闻参考",
+          "published_at": "12-15 04:42",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 429,
+            "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR0hvaS1BYnJHNVNKY1dJamE5aGhKTThvTm5neUszTkxuMVVnR1k5cG1HMkRuNUMtdDRUWEl0b25OQmtudW9aS0dMbDgxdkZoallkTWQzMjZmR08tQWQxcw?oc=5",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "NBA》Tatum有望回歸！塞爾提克背靠背再戰巫師 Scheierman前役砍生涯新高成意外驚喜",
+          "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNdElqaGJSVDJ2cldCWUtvS3BabXhyUXdkQ19FR3lVOGdHN1JfUV9mbHFiVDBpSmZaNWlNNXFjNEZyRGx6c3dKUHlwbl8tNWxYMm9qcU42UVlTTU9PbTRUeVFmbGhJSDQ2QnpuM1UzRTU0QVRSNzJzLTRaNlJZbGtvUlNjQjh1NDNPNnU3SlJ4WlZaaTI2MmlWT1M5QVpHVmlxT2x2YVFRUVZYN3hTbEQzU21MSDFmTTczVGlwa2ZET1B5eEprS1cxb2RZX2hNOEJZVTNKNWprZlpoWmo1VV9vczB6SnNkOVhxdnpMYWZXLXJRMmFOZVVuM2hFM1ctQzVTbkFRT29mUlc3NVp0NmdaTjE4aXBCSV83MnBqTEpXY2Q4cXhBQ29hZFp1VGtBV250dHhuRk1ENzA2WmhvYXBSQkdPZlRoYlhyLVR2TndGOFQyMXJKRFRQU0lKbXNadVc2N3BDQXVqVHdkQmttc1JUNWpvLWVIWEQxbTl6ZzdiOEhCRTZEOEEzZUhBXzJmN0MwQ0dDbHJXcGFmS3FxOVpES2stT2ttYTFGWkFjRFBlMlVreWdsODVFNHlNVTk?oc=5",
+          "source": "Yahoo運動",
+          "platform": "新闻参考",
+          "published_at": "12-16 18:58",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNdElqaGJSVDJ2cldCWUtvS3BabXhyUXdkQ19FR3lVOGdHN1JfUV9mbHFiVDBpSmZaNWlNNXFjNEZyRGx6c3dKUHlwbl8tNWxYMm9qcU42UVlTTU9PbTRUeVFmbGhJSDQ2QnpuM1UzRTU0QVRSNzJzLTRaNlJZbGtvUlNjQjh1NDNPNnU3SlJ4WlZaaTI2MmlWT1M5QVpHVmlxT2x2YVFRUVZYN3hTbEQzU21MSDFmTTczVGlwa2ZET1B5eEprS1cxb2RZX2hNOEJZVTNKNWprZlpoWmo1VV9vczB6SnNkOVhxdnpMYWZXLXJRMmFOZVVuM2hFM1ctQzVTbkFRT29mUlc3NVp0NmdaTjE4aXBCSV83MnBqTEpXY2Q4cXhBQ29hZFp1VGtBV250dHhuRk1ENzA2WmhvYXBSQkdPZlRoYlhyLVR2TndGOFQyMXJKRFRQU0lKbXNadVc2N3BDQXVqVHdkQmttc1JUNWpvLWVIWEQxbTl6ZzdiOEhCRTZEOEEzZUhBXzJmN0MwQ0dDbHJXcGFmS3FxOVpES2stT2ttYTFGWkFjRFBlMlVreWdsODVFNHlNVTk?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%A1%9E%E7%88%BE%E6%8F%90%E5%85%8B%20%E5%B0%8D%20%E5%B7%AB%E5%B8%AB",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%A1%9E%E7%88%BE%E6%8F%90%E5%85%8B%20%E5%B0%8D%20%E5%B7%AB%E5%B8%AB",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%A1%9E%E7%88%BE%E6%8F%90%E5%85%8B%20%E5%B0%8D%20%E5%B7%AB%E5%B8%AB"
+    },
+    {
+      "rank": 12,
+      "keyword": "籃網 對 獨行俠",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 69.7,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T08:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.1
+        },
+        {
+          "label": "15:00",
+          "value": 3.6
+        },
+        {
+          "label": "17:00",
+          "value": 3.4
+        },
+        {
+          "label": "19:00",
+          "value": 2.8
+        },
+        {
+          "label": "21:00",
+          "value": 2.7
+        },
+        {
+          "label": "23:00",
+          "value": 3.2
+        },
+        {
+          "label": "01:00",
+          "value": 3.6
+        },
+        {
+          "label": "03:00",
+          "value": 3.3
+        },
+        {
+          "label": "05:00",
+          "value": 2.7
+        },
+        {
+          "label": "07:00",
+          "value": 4.2
+        },
+        {
+          "label": "09:00",
+          "value": 41.6
+        },
+        {
+          "label": "11:00",
+          "value": 69.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "NBA獨行俠球星厄文左拇指骨折光速歸隊 戴夾板出戰前東家籃網 | 民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUjhRUWI5bmdPZ0VYTlEtMmgwZ3AwN1lJaVlKaUZIV2N6ck5XRHdacEtLeHgzdkFCTnVkNFVpWHNBQXdVV1Z5eXdpcllIcTI1cW1BVXRR?oc=5",
+          "source": "LINE TODAY",
+          "platform": "新闻参考",
+          "published_at": "12-17 05:09",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUjhRUWI5bmdPZ0VYTlEtMmgwZ3AwN1lJaVlKaUZIV2N6ck5XRHdacEtLeHgzdkFCTnVkNFVpWHNBQXdVV1Z5eXdpcllIcTI1cW1BVXRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "布魯克林籃網對達拉斯獨行俠比賽的球員統計資料_籃網vs獨行俠最新比分130-93與得分籃板交鋒戰績",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85QjJDaEszcWlSNEQzeTY5ak5YUlMxeHRWVkJHdEtaUVIybUlqbnBsYVh4eTJCRUJOdWFsb3lHU19lbHVPcmd6aGtDcGdjdEpqb3RNcHY0ZW1UUE53a0RIV1NYYUlUMk1yTlpXVlpoc3RRQQ?oc=5",
+          "source": "懂球帝",
+          "platform": "新闻参考",
+          "published_at": "12-15 08:51",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85QjJDaEszcWlSNEQzeTY5ak5YUlMxeHRWVkJHdEtaUVIybUlqbnBsYVh4eTJCRUJOdWFsb3lHU19lbHVPcmd6aGtDcGdjdEpqb3RNcHY0ZW1UUE53a0RIV1NYYUlUMk1yTlpXVlpoc3RRQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "NBA／3連敗76人迎來救火隊 布朗鎖定周五戰獨行俠復出",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NXZwTTJ1SG9acXdrazhxZVBqNUkwc0RpNE1UMFlMOVJyOGlUT3dpWGMzb04tMEdyeWdNT0pIcGx1U3ZUSlAtcGV3N1VVMDll0gFWQVVfeXFMT21vVmFKVzBRRjFvZ01DTFoxelZfVVN3T1BZN054eVJ2eWNPSnU0c0R3M2xvS2dfeERUVkNqdm9KUTFDaDlkUHFTWExFT1R5MEF0S0x3dEE?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-15 07:47",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NXZwTTJ1SG9acXdrazhxZVBqNUkwc0RpNE1UMFlMOVJyOGlUT3dpWGMzb04tMEdyeWdNT0pIcGx1U3ZUSlAtcGV3N1VVMDll0gFWQVVfeXFMT21vVmFKVzBRRjFvZ01DTFoxelZfVVN3T1BZN054eVJ2eWNPSnU0c0R3M2xvS2dfeERUVkNqdm9KUTFDaDlkUHFTWExFT1R5MEF0S0x3dEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E7%8D%A8%E8%A1%8C%E4%BF%A0",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E7%8D%A8%E8%A1%8C%E4%BF%A0",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E7%8D%A8%E8%A1%8C%E4%BF%A0"
+    },
+    {
+      "rank": 13,
+      "keyword": "虎航",
+      "volume": 2000,
+      "growth_pct": 300,
+      "composite_score": 68.7,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "虎航機票",
+        "台灣虎航"
+      ],
+      "started_at": "2026-12-17T05:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 8.2
+        },
+        {
+          "label": "15:00",
+          "value": 9.5
+        },
+        {
+          "label": "17:00",
+          "value": 8.9
+        },
+        {
+          "label": "19:00",
+          "value": 7.3
+        },
+        {
+          "label": "21:00",
+          "value": 7.1
+        },
+        {
+          "label": "23:00",
+          "value": 8.5
+        },
+        {
+          "label": "01:00",
+          "value": 9.6
+        },
+        {
+          "label": "03:00",
+          "value": 11.0
+        },
+        {
+          "label": "05:00",
+          "value": 20.2
+        },
+        {
+          "label": "07:00",
+          "value": 39.1
+        },
+        {
+          "label": "09:00",
+          "value": 54.6
+        },
+        {
+          "label": "11:00",
+          "value": 68.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "虎航機票促銷今10:00開搶！限2天「全航線都有」單程999元飛日本 | 美食旅遊 | 生活",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93YmlMalAzbU5hbzJmdXA5dXFndjUteU1BNG5VZWhkWFNBVGZZRWhKdHpqeUdlV2VJQUoybmZFT0s5dmVhZEFhYjZaMHM?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-17 09:05",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93YmlMalAzbU5hbzJmdXA5dXFndjUteU1BNG5VZWhkWFNBVGZZRWhKdHpqeUdlV2VJQUoybmZFT0s5dmVhZEFhYjZaMHM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "台中開航東京成田 東京三虎將出擊！",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNGsxdmVxSTRWUWFFQnhQZE96MVhhNzRtOVExeXlFLXNJNjdyNlZyaTA2aUJBazhTamo3VXp1Q1dYcXRSclVHR3ltMHQxN1V4SVluTUUtZWFEVlZxMERtSA?oc=5",
+          "source": "Tigerair Taiwan",
+          "platform": "新闻参考",
+          "published_at": "12-14 10:16",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNGsxdmVxSTRWUWFFQnhQZE96MVhhNzRtOVExeXlFLXNJNjdyNlZyaTA2aUJBazhTamo3VXp1Q1dYcXRSclVHR3ltMHQxN1V4SVluTUUtZWFEVlZxMERtSA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "虎航單程999元起上午10點開搶　限時2天「全航線促銷」",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hck54bDdobXQzYU4ta1lPLUZDNVZCLWVod0VOLXRvMnd1X0w2ZElxa200OGJyb1IwQ2l3S280aHBTdTB4czU0dm5JRGRTMHBjMG5TcTFCVk9IT1BJOXfSAUtBVV95cUxQWmM1RDZpdWR2LV9jODFsSU00WlB0YzNuRlNPVEEtY2FMeG9yNEJKaVJ4SDVKVGRncWhoQ3ZMdnFoWHhlMHlnV1Q3emM?oc=5",
+          "source": "ETtoday新聞雲",
+          "platform": "新闻参考",
+          "published_at": "12-17 09:46",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hck54bDdobXQzYU4ta1lPLUZDNVZCLWVod0VOLXRvMnd1X0w2ZElxa200OGJyb1IwQ2l3S280aHBTdTB4czU0dm5JRGRTMHBjMG5TcTFCVk9IT1BJOXfSAUtBVV95cUxQWmM1RDZpdWR2LV9jODFsSU00WlB0YzNuRlNPVEEtY2FMeG9yNEJKaVJ4SDVKVGRncWhoQ3ZMdnFoWHhlMHlnV1Q3emM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%99%8E%E8%88%AA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%99%8E%E8%88%AA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%99%8E%E8%88%AA"
+    },
+    {
+      "rank": 14,
+      "keyword": "魔術 對 騎士",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 65.8,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [
+        "伊凡·莫布利"
+      ],
+      "started_at": "2026-12-17T08:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.0
+        },
+        {
+          "label": "15:00",
+          "value": 3.5
+        },
+        {
+          "label": "17:00",
+          "value": 3.2
+        },
+        {
+          "label": "19:00",
+          "value": 2.7
+        },
+        {
+          "label": "21:00",
+          "value": 2.6
+        },
+        {
+          "label": "23:00",
+          "value": 3.1
+        },
+        {
+          "label": "01:00",
+          "value": 3.5
+        },
+        {
+          "label": "03:00",
+          "value": 3.2
+        },
+        {
+          "label": "05:00",
+          "value": 2.6
+        },
+        {
+          "label": "07:00",
+          "value": 4.0
+        },
+        {
+          "label": "09:00",
+          "value": 41.0
+        },
+        {
+          "label": "11:00",
+          "value": 65.8
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "魔術對76人 133:101 蘇格斯26分10籃板 布萊克替補也轟26分",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55VWlWQW1QN083bUNta0l4T19HV3RTMmtaUGU5TzlHUmhIU3hoRnF3RWpXemk4VFBURkNKTUZuTVJFc1g4eXJKMGtDZURZTk0?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-16 08:33",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55VWlWQW1QN083bUNta0l4T19HV3RTMmtaUGU5TzlHUmhIU3hoRnF3RWpXemk4VFBURkNKTUZuTVJFc1g4eXJKMGtDZURZTk0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "薩格斯26分10板7助 魔術133比101大勝76人_籃球新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2dRVU00QmdsdGZWM1VnMXh6aG9ZV2FHQnU5NGNMQUxCZ0NsMklndHdySTl5TjRmRkV5QkwyTFRaVTBqcFNXMUdRcGc5eHpoWHc?oc=5",
+          "source": "懂球帝",
+          "platform": "新闻参考",
+          "published_at": "12-15 11:34",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2dRVU00QmdsdGZWM1VnMXh6aG9ZV2FHQnU5NGNMQUxCZ0NsMklndHdySTl5TjRmRkV5QkwyTFRaVTBqcFNXMUdRcGc5eHpoWHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        },
+        {
+          "title": "華格納右小腿拉傷缺陣魔術對活塞第五戰_籃球新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SWRNNUFOZVV2b2RyRnBqZXVSQXZnekxkSHNiV3FyYjdibTVsVE5XS2t5WWdMbGUwclNFX0EyVDBjLUoyeG5kR3ZaZkF6OHdpQXc?oc=5",
+          "source": "懂球帝",
+          "platform": "新闻参考",
+          "published_at": "12-16 02:02",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SWRNNUFOZVV2b2RyRnBqZXVSQXZnekxkSHNiV3FyYjdibTVsVE5XS2t5WWdMbGUwclNFX0EyVDBjLUoyeG5kR3ZaZkF6OHdpQXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-17T03:37:59+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E9%A8%8E%E5%A3%AB",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E9%A8%8E%E5%A3%AB",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E9%A8%8E%E5%A3%AB"
+    },
+    {
+      "rank": 15,
+      "keyword": "小凱利·烏布雷",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 64.6,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-17T09:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.0
+        },
+        {
+          "label": "15:00",
+          "value": 3.5
+        },
+        {
+          "label": "17:00",
+          "value": 3.2
+        },
+        {
+          "label": "19:00",
+          "value": 2.7
+        },
+        {
+          "label": "21:00",
+          "value": 2.6
+        },
+        {
+          "label": "23:00",
+          "value": 3.1
+        },
+        {
+          "label": "01:00",
+          "value": 3.5
+        },
+        {
+          "label": "03:00",
+          "value": 3.2
+        },
+        {
+          "label": "05:00",
+          "value": 2.6
+        },
+        {
+          "label": "07:00",
+          "value": 2.6
+        },
+        {
+          "label": "09:00",
+          "value": 4.0
+        },
+        {
+          "label": "11:00",
+          "value": 64.6
+        }
+      ],
+      "top_posts": [],
+      "threads_url": "https://www.threads.net/search?q=%E5%B0%8F%E5%87%B1%E5%88%A9%C2%B7%E7%83%8F%E5%B8%83%E9%9B%B7",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%B0%8F%E5%87%B1%E5%88%A9%C2%B7%E7%83%8F%E5%B8%83%E9%9B%B7",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%B0%8F%E5%87%B1%E5%88%A9%C2%B7%E7%83%8F%E5%B8%83%E9%9B%B7"
+    }
+  ],
+  "representative_posts": {
+    "threads_live_updated": "2026-12-17T11:35:03+08:00",
+    "threads_live_snapshots": 48,
+    "threads_hot": [
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "民眾黨團發函北大索沈伯洋資料",
+        "summary": "民眾黨立院黨團以問政為由發函臺北大學，要求限期提供立委沈伯洋任教時的兼職與研究資料",
+        "keyword": "民眾黨團發函北大索沈伯洋資料",
+        "url": "https://www.threads.net/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E5%9C%98%E7%99%BC%E5%87%BD%E5%8C%97%E5%A4%A7%E7%B4%A2%E6%B2%88%E4%BC%AF%E6%B4%8B%E8%B3%87%E6%96%99",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E5%9C%98%E7%99%BC%E5%87%BD%E5%8C%97%E5%A4%A7%E7%B4%A2%E6%B2%88%E4%BC%AF%E6%B4%8B%E8%B3%87%E6%96%99",
+        "peak_posts": 6000,
+        "appears": 10,
+        "weighted": 22.7,
+        "best_rank": 1,
+        "trend": "up",
+        "last_seen": "12-17 08:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "民進黨台南議長假投票爆退席",
+        "summary": "13名議員退席拒投後邱莉莉勝出，市長當選人陳亭妃質疑黨中央干涉黨團自主",
+        "keyword": "民進黨台南議長假投票爆退席",
+        "url": "https://www.threads.net/search?q=%E6%B0%91%E9%80%B2%E9%BB%A8%E5%8F%B0%E5%8D%97%E8%AD%B0%E9%95%B7%E5%81%87%E6%8A%95%E7%A5%A8%E7%88%86%E9%80%80%E5%B8%AD",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B0%91%E9%80%B2%E9%BB%A8%E5%8F%B0%E5%8D%97%E8%AD%B0%E9%95%B7%E5%81%87%E6%8A%95%E7%A5%A8%E7%88%86%E9%80%80%E5%B8%AD",
+        "peak_posts": 290,
+        "appears": 7,
+        "weighted": 16.5,
+        "best_rank": 2,
+        "trend": "up",
+        "last_seen": "12-17 02:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "黃仁勳國會坦承婚外關係",
+        "summary": "輝達執行長黃仁勳在美國國會閉門聽證會坦承與多名外籍人士有婚外關係",
+        "keyword": "黃仁勳國會坦承婚外關係",
+        "url": "https://www.threads.net/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E5%9D%A6%E6%89%BF%E5%A9%9A%E5%A4%96%E9%97%9C%E4%BF%82",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E5%9D%A6%E6%89%BF%E5%A9%9A%E5%A4%96%E9%97%9C%E4%BF%82",
+        "peak_posts": 3000,
+        "appears": 6,
+        "weighted": 14.3,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-16 19:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "織田翔希決定加盟讀賣巨人",
+        "summary": "獲第一指名的橫濱高中投手織田翔希，經松井秀喜遊說後決定加盟讀賣巨人隊",
+        "keyword": "織田翔希決定加盟讀賣巨人",
+        "url": "https://www.threads.net/search?q=%E7%B9%94%E7%94%B0%E7%BF%94%E5%B8%8C%E6%B1%BA%E5%AE%9A%E5%8A%A0%E7%9B%9F%E8%AE%80%E8%B3%A3%E5%B7%A8%E4%BA%BA",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B9%94%E7%94%B0%E7%BF%94%E5%B8%8C%E6%B1%BA%E5%AE%9A%E5%8A%A0%E7%9B%9F%E8%AE%80%E8%B3%A3%E5%B7%A8%E4%BA%BA",
+        "peak_posts": 593,
+        "appears": 6,
+        "weighted": 13.2,
+        "best_rank": 3,
+        "trend": "new",
+        "last_seen": "12-17 04:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "史帝夫回歸《復仇者聯盟》",
+        "summary": "漫威電影《復仇者聯盟：末日崛起》中，史帝夫重返銀幕並展開全新故事走向",
+        "keyword": "史帝夫回歸《復仇者聯盟》",
+        "url": "https://www.threads.net/search?q=%E5%8F%B2%E5%B8%9D%E5%A4%AB%E5%9B%9E%E6%AD%B8%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%E3%80%8B",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B2%E5%B8%9D%E5%A4%AB%E5%9B%9E%E6%AD%B8%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%E3%80%8B",
+        "peak_posts": 207,
+        "appears": 6,
+        "weighted": 12.7,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-17 08:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "《神隱少女》舞台劇台北開演",
+        "summary": "《神隱少女》真人舞台劇於國家戲劇院展開52場演出，安達祐實首度加入卡司",
+        "keyword": "《神隱少女》舞台劇台北開演",
+        "url": "https://www.threads.net/search?q=%E3%80%8A%E7%A5%9E%E9%9A%B1%E5%B0%91%E5%A5%B3%E3%80%8B%E8%88%9E%E5%8F%B0%E5%8A%87%E5%8F%B0%E5%8C%97%E9%96%8B%E6%BC%94",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E3%80%8A%E7%A5%9E%E9%9A%B1%E5%B0%91%E5%A5%B3%E3%80%8B%E8%88%9E%E5%8F%B0%E5%8A%87%E5%8F%B0%E5%8C%97%E9%96%8B%E6%BC%94",
+        "peak_posts": 946,
+        "appears": 5,
+        "weighted": 12.2,
+        "best_rank": 3,
+        "trend": "new",
+        "last_seen": "12-17 11:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "民眾黨發函北大查沈伯洋兼職",
+        "summary": "民眾黨團要求臺北大學提供沈伯洋兼職資料，沈伯洋回應強調自己2024年才就任",
+        "keyword": "民眾黨發函北大查沈伯洋兼職",
+        "url": "https://www.threads.net/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E7%99%BC%E5%87%BD%E5%8C%97%E5%A4%A7%E6%9F%A5%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%85%BC%E8%81%B7",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E7%99%BC%E5%87%BD%E5%8C%97%E5%A4%A7%E6%9F%A5%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%85%BC%E8%81%B7",
+        "peak_posts": 10000,
+        "appears": 5,
+        "weighted": 11.8,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-17 10:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "斗六市長驗票黃尤美勝出",
+        "summary": "雲林斗六市長重新計票結果出爐，黃尤美以8票差距擊敗尹令瑛維持勝選",
+        "keyword": "斗六市長驗票黃尤美勝出",
+        "url": "https://www.threads.net/search?q=%E6%96%97%E5%85%AD%E5%B8%82%E9%95%B7%E9%A9%97%E7%A5%A8%E9%BB%83%E5%B0%A4%E7%BE%8E%E5%8B%9D%E5%87%BA",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%97%E5%85%AD%E5%B8%82%E9%95%B7%E9%A9%97%E7%A5%A8%E9%BB%83%E5%B0%A4%E7%BE%8E%E5%8B%9D%E5%87%BA",
+        "peak_posts": 347,
+        "appears": 5,
+        "weighted": 11.6,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-16 21:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "費半漲近6%帶動台積ADR走高",
+        "summary": "費城半導體指數強彈近6%激勵美股全面收紅，台積電ADR與台指期夜盤同步走高",
+        "keyword": "費半漲近6%帶動台積ADR走高",
+        "url": "https://www.threads.net/search?q=%E8%B2%BB%E5%8D%8A%E6%BC%B2%E8%BF%916%25%E5%B8%B6%E5%8B%95%E5%8F%B0%E7%A9%8DADR%E8%B5%B0%E9%AB%98",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%B2%BB%E5%8D%8A%E6%BC%B2%E8%BF%916%25%E5%B8%B6%E5%8B%95%E5%8F%B0%E7%A9%8DADR%E8%B5%B0%E9%AB%98",
+        "peak_posts": 2000,
+        "appears": 5,
+        "weighted": 11.3,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-17 09:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "假冒蘋果iMessage詐騙",
+        "summary": "詐騙訊息假冒Apple稱購買9萬元禮品卡，要求加入LINE客服取消扣款，官方籲勿受騙",
+        "keyword": "假冒蘋果iMessage詐騙",
+        "url": "https://www.threads.net/search?q=%E5%81%87%E5%86%92%E8%98%8B%E6%9E%9CiMessage%E8%A9%90%E9%A8%99",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%81%87%E5%86%92%E8%98%8B%E6%9E%9CiMessage%E8%A9%90%E9%A8%99",
+        "peak_posts": 85,
+        "appears": 5,
+        "weighted": 11.1,
+        "best_rank": 3,
+        "trend": "new",
+        "last_seen": "12-17 09:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "《神魔之塔》推約會大作戰加倍",
+        "summary": "《神魔之塔》推出《約會大作戰》合作加倍活動，玩家分享十香與狂三等角色抽取戰果",
+        "keyword": "《神魔之塔》推約會大作戰加倍",
+        "url": "https://www.threads.net/search?q=%E3%80%8A%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94%E3%80%8B%E6%8E%A8%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0%E5%8A%A0%E5%80%8D",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E3%80%8A%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94%E3%80%8B%E6%8E%A8%E7%B4%84%E6%9C%83%E5%A4%A7%E4%BD%9C%E6%88%B0%E5%8A%A0%E5%80%8D",
+        "peak_posts": 63,
+        "appears": 5,
+        "weighted": 10.8,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-17 06:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "車侑城率富邦勇士奪開季五連勝",
+        "summary": "富邦勇士球員車侑城在對戰洋基工程方舟賽事中展現球技，助球隊拿下開季五連勝",
+        "keyword": "車侑城率富邦勇士奪開季五連勝",
+        "url": "https://www.threads.net/search?q=%E8%BB%8A%E4%BE%91%E5%9F%8E%E7%8E%87%E5%AF%8C%E9%82%A6%E5%8B%87%E5%A3%AB%E5%A5%AA%E9%96%8B%E5%AD%A3%E4%BA%94%E9%80%A3%E5%8B%9D",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%BB%8A%E4%BE%91%E5%9F%8E%E7%8E%87%E5%AF%8C%E9%82%A6%E5%8B%87%E5%A3%AB%E5%A5%AA%E9%96%8B%E5%AD%A3%E4%BA%94%E9%80%A3%E5%8B%9D",
+        "peak_posts": 143,
+        "appears": 5,
+        "weighted": 10.6,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-17 07:30"
+      }
+    ],
+    "collector_posts": [],
+    "collector_statuses": {
+      "threads_private_api": "已预留接口（配置 molkex/threads-private-api 启用）",
+      "threads_scraper": "已预留接口（配置 omkarcloud/threads-scraper 启用）",
+      "instaloader": "未安装 instaloader（pip install instaloader 即可启用）",
+      "brightdata": "未配置 BRIGHTDATA_API_KEY（按需启用）"
+    },
+    "trends_featured": [
+      {
+        "rank": 1,
+        "keyword": "公司",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 10000,
+        "growth_pct": 1000,
+        "composite_score": 94.4,
+        "threads_url": "https://www.threads.net/search?q=%E5%85%AC%E5%8F%B8",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%85%AC%E5%8F%B8",
+        "posts": [
+          {
+            "title": "五家Solana财库公司SOL持仓总价值较峰值下跌72.8%，而持仓量增加21.8%",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMC16Ukw2cGpPa2ZjRHIxSjZwWmJsZmRaZnlQeUhYOGdvM2M0bThZZWh5eU9DckVrN3RSdGE4UXR3MXB3UUF6YjNMSUR4eUVrWEZVNk1rYWk1UGp6Z2gwV21iYUl3QQ?oc=5",
+            "source": "TradingView",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:07",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wMC16Ukw2cGpPa2ZjRHIxSjZwWmJsZmRaZnlQeUhYOGdvM2M0bThZZWh5eU9DckVrN3RSdGE4UXR3MXB3UUF6YjNMSUR4eUVrWEZVNk1rYWk1UGp6Z2gwV21iYUl3QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "鴻海子公司亞灣超算 砸273億擴充算力設備",
+            "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ1ZiaUVHa1o5UmgyYUc0SHJ5T25BZ2h0ckVfaXliTDlPTmlEbXhoMHN1LS1WZXlNWWtMQktRWTdISXIwU2gzQk82M0tQNDNETnlKZG9DQkRpTDZXN1pYOWFUZUNtWXpXTEFYYmUtOHFKWnowTno4SFBKbW5lUWpEczJvWWQ3dF9rdklqc214c2h3ZFB6T2FxemJUUWdpamNJenJYbzR1OEx4eGh2dWlqZVZlWllzeS10Q0NxWUpVX2NIWkppMHJpeldUaWMwSEs1SXhVeC1WOW01bmQ0T3lKMm1DOWp2dVJsQlFvVDMzeThyYno0bUdEOXJlXzZIOXNUdUoxUTh4bUR4a1phT1ZpX0NjaFdETWlUNElCR0hDQTliOHFoT0RMQ1lyTFQ?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:29",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPQ1ZiaUVHa1o5UmgyYUc0SHJ5T25BZ2h0ckVfaXliTDlPTmlEbXhoMHN1LS1WZXlNWWtMQktRWTdISXIwU2gzQk82M0tQNDNETnlKZG9DQkRpTDZXN1pYOWFUZUNtWXpXTEFYYmUtOHFKWnowTno4SFBKbW5lUWpEczJvWWQ3dF9rdklqc214c2h3ZFB6T2FxemJUUWdpamNJenJYbzR1OEx4eGh2dWlqZVZlWllzeS10Q0NxWUpVX2NIWkppMHJpeldUaWMwSEs1SXhVeC1WOW01bmQ0T3lKMm1DOWp2dVJsQlFvVDMzeThyYno0bUdEOXJlXzZIOXNUdUoxUTh4bUR4a1phT1ZpX0NjaFdETWlUNElCR0hDQTliOHFoT0RMQ1lyTFQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "【即時新聞】裕慶金屬股份有限公司宣布停牌，營收暴增84%要反轉了？",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5",
+            "source": "CMoney投資網誌",
+            "platform": "新闻参考",
+            "published_at": "12-17 10:21",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "裕 慶 金屬 股份 有限 公司",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 10000,
+        "growth_pct": 1000,
+        "composite_score": 93.1,
+        "threads_url": "https://www.threads.net/search?q=%E8%A3%95%20%E6%85%B6%20%E9%87%91%E5%B1%AC%20%E8%82%A1%E4%BB%BD%20%E6%9C%89%E9%99%90%20%E5%85%AC%E5%8F%B8",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%A3%95%20%E6%85%B6%20%E9%87%91%E5%B1%AC%20%E8%82%A1%E4%BB%BD%20%E6%9C%89%E9%99%90%20%E5%85%AC%E5%8F%B8",
+        "posts": [
+          {
+            "title": "【即時新聞】裕慶金屬股份有限公司宣布停牌，營收暴增84%要反轉了？",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5",
+            "source": "CMoney投資網誌",
+            "platform": "新闻参考",
+            "published_at": "12-17 10:21",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUlVxVnh3SGVfQ2NZc1VLanEyTTB5MHVWMTNFREN3WkVTZVVOM2ltU09Wd0R4bExzMU1icnNRR1NPTDlBa0tZbHp3MURoSnBpcmt0V000MGdqR3dyRGswQ3JRbmQ1T1ExYmw4NVg4Z05oUjA4ZHI0V3hEbDNrc1l5SHZoX3pReS14M21FeWVpTkY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "投資人注意！「這大廠」今起暫停交易 重大訊息待公布",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RE1lMTFVX3Rhb21ITklEa3A3Mmk1U2tHVzBDTU5RNWJ0RTdqa3ZjdmpaUkQtS2ZQSWdiTlhxMGFtTVZ6ZVFpSWxQTQ?oc=5",
+            "source": "三立新聞",
+            "platform": "新闻参考",
+            "published_at": "12-16 10:09",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0RE1lMTFVX3Rhb21ITklEa3A3Mmk1U2tHVzBDTU5RNWJ0RTdqa3ZjdmpaUkQtS2ZQSWdiTlhxMGFtTVZ6ZVFpSWxQTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "裕 慶 金屬 股份 有限 公司今起暫停交易 重大訊息待公布",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGxlVWoyVzVpXzF6TnZzQjNwQXBwN0xwS1NPNWlqZ0dmTUV6UFBLc2NBeElDX0I3azdMM3dyYzVpVzFJWkc1elJXZmw3Z3c?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-16 15:38",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44VGxlVWoyVzVpXzF6TnZzQjNwQXBwN0xwS1NPNWlqZ0dmTUV6UFBLc2NBeElDX0I3azdMM3dyYzVpVzFJWkc1elJXZmw3Z3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "keyword": "黃仁勳 台灣 女子",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 10000,
+        "growth_pct": 1000,
+        "composite_score": 91.9,
+        "threads_url": "https://www.threads.net/search?q=%E9%BB%83%E4%BB%81%E5%8B%B3%20%E5%8F%B0%E7%81%A3%20%E5%A5%B3%E5%AD%90",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%BB%83%E4%BB%81%E5%8B%B3%20%E5%8F%B0%E7%81%A3%20%E5%A5%B3%E5%AD%90",
+        "posts": [
+          {
+            "title": "婚外情再爆「台灣女子」！黃仁勳有染對象名單一次看 人數直逼NBA先發陣容",
+            "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZVRSTDRrdkQ4WlVMUElKbmxjckJINjlQZExiUGFfRG1NMzllb2RHREowVUZfOEF2c0pkMXZFVnJITlNGNjAwQVVROEJHV0JGbU1aN2h5dnFzdGI3UGdqSERRNk5YRmtrdGpybVcyRjVkSk92eE4xRDgwUDJGTlNrWXRZNERUb2N6em9xVThRMklEdk4xQ3FHa0dsVVctOS0weFFGWUc5WE9UTU5vTWU2eksyY3VhMV9zMzI2d203RS1zQURJSW9od2NXQ1c2R1VZUWZ6Z2JCY2VTSWY3aU5GYkZKMjMxQmxoRFlCUXRROE45Rk1Qc2lCQzYzVm9DTDg1bkxmcVZabnZVZy1nUGllNTVJbnJEMEZsN3k2RTllNWZyMmNnT0d4eW44RVozUl8zcmNPNGRIUWhYb19uZkpvaG96VlN4N0M0WVNYSF8wM1U1eUtCMGxxUXRTZ2FvNUNxdThsaHNzcHNpblJHWVNIVVA5cHY0UUJ0dFduT3RVdHZERmhValpVcjk1RHJmaDlTSWZCVzRxSXBnSmZGczFwamxXT0VxV3hGd2NES2FOOXRzVUxy?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-16 15:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZVRSTDRrdkQ4WlVMUElKbmxjckJINjlQZExiUGFfRG1NMzllb2RHREowVUZfOEF2c0pkMXZFVnJITlNGNjAwQVVROEJHV0JGbU1aN2h5dnFzdGI3UGdqSERRNk5YRmtrdGpybVcyRjVkSk92eE4xRDgwUDJGTlNrWXRZNERUb2N6em9xVThRMklEdk4xQ3FHa0dsVVctOS0weFFGWUc5WE9UTU5vTWU2eksyY3VhMV9zMzI2d203RS1zQURJSW9od2NXQ1c2R1VZUWZ6Z2JCY2VTSWY3aU5GYkZKMjMxQmxoRFlCUXRROE45Rk1Qc2lCQzYzVm9DTDg1bkxmcVZabnZVZy1nUGllNTVJbnJEMEZsN3k2RTllNWZyMmNnT0d4eW44RVozUl8zcmNPNGRIUWhYb19uZkpvaG96VlN4N0M0WVNYSF8wM1U1eUtCMGxxUXRTZ2FvNUNxdThsaHNzcHNpblJHWVNIVVA5cHY0UUJ0dFduT3RVdHZERmhValpVcjk1RHJmaDlTSWZCVzRxSXBnSmZGczFwamxXT0VxV3hGd2NES2FOOXRzVUxy?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "黃仁勳偷吃再爆震撼彈！傳認了與台灣女子「有鬼」",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBadXVKWmNJTE1pN05velJLSF84QlkwN2o3dW94UTFnUHVWQUFjWVIwLVh2VzBnNFBKNmVoeHNqMXRNTUpuM0pjNmMtRmVmR3Y3NWlxZXNFSFBtUGhvOFBZ0gFkQVVfeXFMTUdKc19JR2FmQkxGMWFLb0VEYXAzd3BCdkRGY0lBTDZNODV0d3ZSc2FCY3BGVWZPQ3pES09CaGJfTU1GMHRlVDR4OV94YUVYY3VHcXhrcVlVZTcwWElFdGhvT3BuZw?oc=5",
+            "source": "自由財經",
+            "platform": "新闻参考",
+            "published_at": "12-16 09:42",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBadXVKWmNJTE1pN05velJLSF84QlkwN2o3dW94UTFnUHVWQUFjWVIwLVh2VzBnNFBKNmVoeHNqMXRNTUpuM0pjNmMtRmVmR3Y3NWlxZXNFSFBtUGhvOFBZ0gFkQVVfeXFMTUdKc19JR2FmQkxGMWFLb0VEYXAzd3BCdkRGY0lBTDZNODV0d3ZSc2FCY3BGVWZPQ3pES09CaGJfTU1GMHRlVDR4OV94YUVYY3VHcXhrcVlVZTcwWElFdGhvT3BuZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "神秘台灣女到底是誰？黃仁勳婚外情名單再增 至少偷吃5女",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoa2VPa21NNnNVVzViWW5YbG5BcFpFNUMxbk1OeFJab1cxNXRuaE9uR1VUMjJNdXZfcG1CSG9jNVdBQ0pVUzROMnYzRDJkemtCTVU2R2prMA?oc=5",
+            "source": "東森新聞",
+            "platform": "新闻参考",
+            "published_at": "12-16 15:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoa2VPa21NNnNVVzViWW5YbG5BcFpFNUMxbk1OeFJab1cxNXRuaE9uR1VUMjJNdXZfcG1CSG9jNVdBQ0pVUzROMnYzRDJkemtCTVU2R2prMA?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "keyword": "請告訴我這週末入冬首波冷氣團的最新天氣預報與各地低溫資訊",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 50000,
+        "growth_pct": 1000,
+        "composite_score": 89.7,
+        "threads_url": "https://www.threads.net/search?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E9%80%99%E9%80%B1%E6%9C%AB%E5%85%A5%E5%86%AC%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E7%9A%84%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%87%E5%90%84%E5%9C%B0%E4%BD%8E%E6%BA%AB%E8%B3%87%E8%A8%8A",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%91%E9%80%99%E9%80%B1%E6%9C%AB%E5%85%A5%E5%86%AC%E9%A6%96%E6%B3%A2%E5%86%B7%E6%B0%A3%E5%9C%98%E7%9A%84%E6%9C%80%E6%96%B0%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1%E8%88%87%E5%90%84%E5%9C%B0%E4%BD%8E%E6%BA%AB%E8%B3%87%E8%A8%8A",
+        "posts": [
+          {
+            "title": "全台溼答答「3500M↑高山有望降雪」 入冬首波冷氣團直逼強烈等級",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01QWNReVU1bGw1UjlNT2tVeF9NVWowS3Ata25DSmdHeEdJWlNHNUtQZUZETXVCMUlic3Ryc1pYZVZKdXdRYVctMkhDSTBnR1JyMzFjYkVNdw?oc=5",
+            "source": "台視新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-17 07:32",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01QWNReVU1bGw1UjlNT2tVeF9NVWowS3Ata25DSmdHeEdJWlNHNUtQZUZETXVCMUlic3Ryc1pYZVZKdXdRYVctMkhDSTBnR1JyMzFjYkVNdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "入冬首波大陸冷氣團最新進展 氣象署：最冷21、22日清晨",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55LWVSRXhWalV3ZmxXSU43TndCeWR4MnNLNUlLa3k1c2NKbkM2S21vc1Myd0prZHBLazdndHY4ZEdfUVkza2FCc3dlSTZIbTQ?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-16 14:30",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55LWVSRXhWalV3ZmxXSU43TndCeWR4MnNLNUlLa3k1c2NKbkM2S21vc1Myd0prZHBLazdndHY4ZEdfUVkza2FCc3dlSTZIbTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "週末強冷空氣南下最新天氣預報與各地氣溫變化：臺北20日低溫降至13度",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OXBaWERKWXJ1TGp2UzZkMGZCVkJqbVBKN0N6Y1pnYUxGQVdYeWZzV2VTQm43YkJUeTI2V0xJQW1zaU9GQnVaSDc2cXZ6ckcwVWc?oc=5",
+            "source": "蕃新聞",
+            "platform": "新闻参考",
+            "published_at": "12-16 15:40",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83OXBaWERKWXJ1TGp2UzZkMGZCVkJqbVBKN0N6Y1pnYUxGQVdYeWZzV2VTQm43YkJUeTI2V0xJQW1zaU9GQnVaSDc2cXZ6ckcwVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "keyword": "溜馬 對 勇士",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 88.0,
+        "threads_url": "https://www.threads.net/search?q=%E6%BA%9C%E9%A6%AC%20%E5%B0%8D%20%E5%8B%87%E5%A3%AB",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%BA%9C%E9%A6%AC%20%E5%B0%8D%20%E5%8B%87%E5%A3%AB",
+        "posts": [
+          {
+            "title": "【勇士 vs 溜馬】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3UVhDb29DYlVSUUVMUFoxTjVGb2NXcjM0Qk1xZ3dFSDFOSS03ZVIxMld4RHphSHhkcU56ZGc4d05tcnZJcHB2akExQTQ?oc=5",
+            "source": "蘋果仁",
+            "platform": "新闻参考",
+            "published_at": "12-17 06:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3UVhDb29DYlVSUUVMUFoxTjVGb2NXcjM0Qk1xZ3dFSDFOSS03ZVIxMld4RHphSHhkcU56ZGc4d05tcnZJcHB2akExQTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "再度受傷！柯瑞打完灰熊右肘突然發炎腫脹 主帥科爾曝：原因是謎 | NBA | 運動",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54eWZ2NW5hLTRTU3FxcFF3cXQ1SEFDeGlOOEJyLWNQdFRuZ3o3endBWmx0S1N4MUZTd21kMHFnQ2k1YUlYNmpTMkZPZkE?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-17 08:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54eWZ2NW5hLTRTU3FxcFF3cXQ1SEFDeGlOOEJyLWNQdFRuZ3o3endBWmx0S1N4MUZTd21kMHFnQ2k1YUlYNmpTMkZPZkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "溜馬對勇士 129:106 烏布雷替補 33 分 8 記三分 柯瑞缺陣勇士吞 2 連敗",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LN19aTkZMT09PRGpfUVhnN1paVFhtdmNvZG5WLTI1TG45LXhDMHZTMld4V3d1Z1RkckNDUy1kd1BnWXVvWU16TWFWeUxhSDA?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:31",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LN19aTkZMT09PRGpfUVhnN1paVFhtdmNvZG5WLTI1TG45LXhDMHZTMld4V3d1Z1RkckNDUy1kd1BnWXVvWU16TWFWeUxhSDA?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "keyword": "灰狼 對 湖人",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 83.2,
+        "threads_url": "https://www.threads.net/search?q=%E7%81%B0%E7%8B%BC%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%81%B0%E7%8B%BC%20%E5%B0%8D%20%E6%B9%96%E4%BA%BA",
+        "posts": [
+          {
+            "title": "【湖人 vs 灰狼】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TUFRINU43YWR4d1hqVzF1Mnhna3hkSjc1WENqODA5T1FMaEhtQk9WUkF3ZmhjTTFSaTV0TU1QUVBZUTJXU3FDTHE1c0o?oc=5",
+            "source": "蘋果仁",
+            "platform": "新闻参考",
+            "published_at": "12-17 08:30",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TUFRINU43YWR4d1hqVzF1Mnhna3hkSjc1WENqODA5T1FMaEhtQk9WUkF3ZmhjTTFSaTV0TU1QUVBZUTJXU3FDTHE1c0o?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "NBA》湖人、灰狼正面交鋒！ 攻守「矛盾大對決」牽動西區前段班排名",
+            "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPY0NobkFOSUNPNTlxXzhsOC1qXzdYa0Q2VHhmczV2WEFPamdBUXpkWEt4Tnpoel84NFZvTm5Ic0ZzcWo2czBQYks4SjE1M09pbkhnTEhCckoyM3lBNDZqQk1GYkQxWE5kcDJfTEkyandEQjctVkxreldUN29nWVFWSFZhRktsVHl5RUEyVnUzUk9MUkRXSWNXLXBESFI3a25KM1p0VWxpTHl5QklXUXdKMjNCOXc4ODNVeDFEaUdwemV1dFVVM29GNk9tYUt3Z1RFX1BBVlIzeGN5cXZKYkg3WFk2SnhQRFFJVEtORFFaMXJGSF96QnNlLVdheHRtS0hmSTRSVDA4cTdlQnN5ZWh1aXpDRWZqWlF6Y3c?oc=5",
+            "source": "Yahoo運動",
+            "platform": "新闻参考",
+            "published_at": "12-16 17:24",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPY0NobkFOSUNPNTlxXzhsOC1qXzdYa0Q2VHhmczV2WEFPamdBUXpkWEt4Tnpoel84NFZvTm5Ic0ZzcWo2czBQYks4SjE1M09pbkhnTEhCckoyM3lBNDZqQk1GYkQxWE5kcDJfTEkyandEQjctVkxreldUN29nWVFWSFZhRktsVHl5RUEyVnUzUk9MUkRXSWNXLXBESFI3a25KM1p0VWxpTHl5QklXUXdKMjNCOXc4ODNVeDFEaUdwemV1dFVVM29GNk9tYUt3Z1RFX1BBVlIzeGN5cXZKYkg3WFk2SnhQRFFJVEtORFFaMXJGSF96QnNlLVdheHRtS0hmSTRSVDA4cTdlQnN5ZWh1aXpDRWZqWlF6Y3c?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "NBA 12/17賽程》勇士有硬仗！湖人VS灰狼打響「西區老二保衛戰」 | NBA | 運動",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAya3VQTE4tZW5ZUXJnRGxLZFA0VDU4UnZKQ21wZWF1SU1HeXBld1h1Z2pSWXg5ZWhMLUcxaUdrcjVHUTdhb1FGVndCRVU?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-17 05:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAya3VQTE4tZW5ZUXJnRGxLZFA0VDU4UnZKQ21wZWF1SU1HeXBld1h1Z2pSWXg5ZWhMLUcxaUdrcjVHUTdhb1FGVndCRVU?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "keyword": "聯電 記者 會",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 82.9,
+        "threads_url": "https://www.threads.net/search?q=%E8%81%AF%E9%9B%BB%20%E8%A8%98%E8%80%85%20%E6%9C%83",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%81%AF%E9%9B%BB%20%E8%A8%98%E8%80%85%20%E6%9C%83",
+        "posts": [
+          {
+            "title": "聯電大手筆擴產！追加近1400億元資本支出預算",
+            "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-16 19:14",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0ZicUFONk9acTNqVzhXVEJmYVdMMG5HaHdkTm9FR1RtcHNyNVA3TjdwdDRwSlNoMFhVUlJSVnRRVXVJZ05raVFtSXhwai1ZVEc5Zlg2TnVIYk84d1QzN2EwU0JQVFpCcVltMkZRTDRxdERVLUV1bE9MZUp0RDBiWVNiU1lHODVYZlYwbDd2M3lXaEFZbnc5SEVqWWp5U3lRbF84aDBtT01yaW00VndsR2JGM0ZNejdmMnFJQkV1U09FYXUyNVVkcXU0NGdLZElZUXFfcFVOMVNBN1daUEszX2dfN19RcUJaQ1kyRmUzSTUtRGFwTExPMlpUUG9KcjRaemxZRXhDRXBvTWFCM1Vad3F2S1pJS0lnZGZJbTB5Rm8wYlh5Vk0zYmtDZFdFNEtBaDMzb2ZhUi1jcTV1TWw4SzZiSWE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "聯電晚間6點召開重訊記者會 說明關係人交易",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNUlCYmlBZGZ3SFdxNms0Vi1sVlVlSkVEREpmM1VsbzhkaVFJTUNxZmRRNXFKVW5LNm56S0V6Ul92ZXo3VVhSQ1lVSHU3eW1JcXhwd0QyWF9LUdIBX0FVX3lxTE5Bc3R6MTJoWGZvelM5eUlhdWlWbl9zbzdxR1FnR0lQS3gyb1V0M3daTV8tRTJNNHpTXzMwSno5U3J2NzZ3OFFCMEkteFNJNWtCZE9JbElOaWU1bUlzR1FR?oc=5",
+            "source": "經濟日報",
+            "platform": "新闻参考",
+            "published_at": "12-16 16:50",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nNUlCYmlBZGZ3SFdxNms0Vi1sVlVlSkVEREpmM1VsbzhkaVFJTUNxZmRRNXFKVW5LNm56S0V6Ul92ZXo3VVhSQ1lVSHU3eW1JcXhwd0QyWF9LUdIBX0FVX3lxTE5Bc3R6MTJoWGZvelM5eUlhdWlWbl9zbzdxR1FnR0lQS3gyb1V0M3daTV8tRTJNNHpTXzMwSno5U3J2NzZ3OFFCMEkteFNJNWtCZE9JbElOaWU1bUlzR1FR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "【即時新聞】聯電記者會宣布砸1389億擴產，外資狂掃1.7萬張能追嗎？",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2ZwLUdpTFhUdTU2UHNjcUo4TVJQOVdJV2xiclYzTFU0aDVQU08wRS00ekF1TkRRbDF2S0JsXzUyZVBrbXZlVDRPNERYa2N5bnc3aEJXbWgyNWRyQzRsY01raHc2TkVSamZXeTg2cm55R3Nia3R1OE10LVE5V1FQT0d4SzlmSUlFd1h5R1l3d3A?oc=5",
+            "source": "CMoney投資網誌",
+            "platform": "新闻参考",
+            "published_at": "12-17 10:23",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ2ZwLUdpTFhUdTU2UHNjcUo4TVJQOVdJV2xiclYzTFU0aDVQU08wRS00ekF1TkRRbDF2S0JsXzUyZVBrbXZlVDRPNERYa2N5bnc3aEJXbWgyNWRyQzRsY01raHc2TkVSamZXeTg2cm55R3Nia3R1OE10LVE5V1FQT0d4SzlmSUlFd1h5R1l3d3A?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "keyword": "老農津貼",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 81.9,
+        "threads_url": "https://www.threads.net/search?q=%E8%80%81%E8%BE%B2%E6%B4%A5%E8%B2%BC",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%80%81%E8%BE%B2%E6%B4%A5%E8%B2%BC",
+        "posts": [
+          {
+            "title": "老農津貼補至1萬！國民年金及社福津貼等調增 行政院將拍板28日起補發",
+            "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOV1VNZkNqWUpwQ3Z4WkFraURsNjhvZWVsSUVGd0FDalVCUHNMR0FodHJ6M3pZb1BoWktKbXBCWFNSbVBteDFCRTA1c2pLSFpza1d2YjdJVTAzd3FrVFhpNlFjTjVjSzVLaTY5dGtOel96Q0Z1dHRQZzRsRkdPNWtZZl9VZlQ0aGpGVVE4V082cWVSMmstbHhJaWczcHhWUWxIMGdRSkFOWVloUEhpdEhmM0FQWHBGRC1GQWo3VFlJRGMwOEx1R2FOcmVRTnpTSWQzdjNJZnhObmg1NUxwYU9MVW9RT0pleGwtLXM0YzVGWkFVdHItOF9yYnZWeVN0Q2lrVzJLeVdnSmhmZEs2R3Z5cjdmbmlZS0lsdVFzOUpQUHJiX2xZUm1xZUZVdzh6MmJSWjdfaXB6SGxTeEtYdGliajR4dUJBN1V6RVFKZmdiS2IzNTdJdm5RTDBBeEhLeXJ0ZjVTR2dNZWxWTUN6d0N4Q05GZi1LM1V0VTlfcXRnQmVPR3NvMnVyYnJQNkVhU0lCN1JCVHhNaGkzem5Rc3gydzdGMDh1cGpWOG9ZUTlicElIRWVZNmc?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:01",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOV1VNZkNqWUpwQ3Z4WkFraURsNjhvZWVsSUVGd0FDalVCUHNMR0FodHJ6M3pZb1BoWktKbXBCWFNSbVBteDFCRTA1c2pLSFpza1d2YjdJVTAzd3FrVFhpNlFjTjVjSzVLaTY5dGtOel96Q0Z1dHRQZzRsRkdPNWtZZl9VZlQ0aGpGVVE4V082cWVSMmstbHhJaWczcHhWUWxIMGdRSkFOWVloUEhpdEhmM0FQWHBGRC1GQWo3VFlJRGMwOEx1R2FOcmVRTnpTSWQzdjNJZnhObmg1NUxwYU9MVW9RT0pleGwtLXM0YzVGWkFVdHItOF9yYnZWeVN0Q2lrVzJLeVdnSmhmZEs2R3Z5cjdmbmlZS0lsdVFzOUpQUHJiX2xZUm1xZUZVdzh6MmJSWjdfaXB6SGxTeEtYdGliajR4dUJBN1V6RVFKZmdiS2IzNTdJdm5RTDBBeEhLeXJ0ZjVTR2dNZWxWTUN6d0N4Q05GZi1LM1V0VTlfcXRnQmVPR3NvMnVyYnJQNkVhU0lCN1JCVHhNaGkzem5Rc3gydzdGMDh1cGpWOG9ZUTlicElIRWVZNmc?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "圖解》老農銀行存款差100倍，領津貼的結果卻相反！ 原來排富不是看誰比較有錢",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XYW9wbmp5QWU4Ym16ZTlrZFBFWERYRTVONjR1R0xscmxpTTVFOHVNclpPUUFhZVhTQ2xxQ29nVXhxTWlaWm5oYXZPNmhVeF9a?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-14 09:59",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XYW9wbmp5QWU4Ym16ZTlrZFBFWERYRTVONjR1R0xscmxpTTVFOHVNclpPUUFhZVhTQ2xxQ29nVXhxTWlaWm5oYXZPNmhVeF9a?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "老農津貼12月18日提前入帳 全額8,110元，沒收到怎麼查？",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rM1BBWmlJaEJSZlROd3lOS0dBdWg5LU5zX3BYbUpTQ1MzWjlOSG1FQ2xINThNRmFCLUJLTnZFM3BFSDZYS1poc2I1NTlYV1VJOEExSEFybXFXUFVzQWhvNnJld2RTU2x1QzRSd3JuaFlkQQ?oc=5",
+            "source": "maygoddejia.com.tw",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:13",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rM1BBWmlJaEJSZlROd3lOS0dBdWg5LU5zX3BYbUpTQ1MzWjlOSG1FQ2xINThNRmFCLUJLTnZFM3BFSDZYS1poc2I1NTlYV1VJOEExSEFybXFXUFVzQWhvNnJld2RTU2x1QzRSd3JuaFlkQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "keyword": "暴龍 對 馬刺",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 80.6,
+        "threads_url": "https://www.threads.net/search?q=%E6%9A%B4%E9%BE%8D%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9A%B4%E9%BE%8D%20%E5%B0%8D%20%E9%A6%AC%E5%88%BA",
+        "posts": [
+          {
+            "title": "【馬刺 vs 暴龍】NBA 直播 LIVE 線上看，12/17 美國職籃線上轉播",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KazlmekJkSjlVUE1Yd0hyb1dHUm1wVTNBODlwaU42SjJSRVhJWHR1Q193MWlHbm1OZjZpN1VhWHNKZjNoUE9lMzN5cFc?oc=5",
+            "source": "蘋果仁",
+            "platform": "新闻参考",
+            "published_at": "12-17 06:30",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KazlmekJkSjlVUE1Yd0hyb1dHUm1wVTNBODlwaU42SjJSRVhJWHR1Q193MWlHbm1OZjZpN1VhWHNKZjNoUE9lMzN5cFc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "NBA》Wemby近10戰場均38.3分 暴龍迎戰西區龍頭馬刺是場硬仗",
+            "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSWJkU0pNd1oxYjBwTU5WSnkxVmdDWmV4QW9rVnlWWGJWSFJyWnlSTlQxWDZiOWhiVks2NEtWck53UHd2QzVYUDZLQjZaUlZub3RSdGpYNVpETWR2V0NsLTg0NllycmNNY094X196V3RHSzZHYW1WbFJDS1lmWFliRUpLQm96anQzbkMxOHpMU2Q5b0Q3cE1zNVBITzExTjZBUmlsZDh4Y1psUXRfaGNDTnFDNGZ5NFdQU0kxU1VaUG1WM19fX1Nqdm5VV3ZSclYwZnZCeUJzckwta3NJR1Y3U084cXdwejlLSk5BWDE5a0dxMFZ0R25CMmc2cWpSZHprdG5hckJqdmVsdmdUbmhyWnNjREFtTkhzNnhwUDVHNHJlNnpBNHhpbWtycHBuQmNvZFdxelpFQkUtU3NucXRKQzhkSTctMHpnd3pfNHVxUVA4X0NzeFE?oc=5",
+            "source": "Yahoo運動",
+            "platform": "新闻参考",
+            "published_at": "12-16 20:52",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPSWJkU0pNd1oxYjBwTU5WSnkxVmdDWmV4QW9rVnlWWGJWSFJyWnlSTlQxWDZiOWhiVks2NEtWck53UHd2QzVYUDZLQjZaUlZub3RSdGpYNVpETWR2V0NsLTg0NllycmNNY094X196V3RHSzZHYW1WbFJDS1lmWFliRUpLQm96anQzbkMxOHpMU2Q5b0Q3cE1zNVBITzExTjZBUmlsZDh4Y1psUXRfaGNDTnFDNGZ5NFdQU0kxU1VaUG1WM19fX1Nqdm5VV3ZSclYwZnZCeUJzckwta3NJR1Y3U084cXdwejlLSk5BWDE5a0dxMFZ0R25CMmc2cWpSZHprdG5hckJqdmVsdmdUbmhyWnNjREFtTkhzNnhwUDVHNHJlNnpBNHhpbWtycHBuQmNvZFdxelpFQkUtU3NucXRKQzhkSTctMHpnd3pfNHVxUVA4X0NzeFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "[2026/12/17 馬刺 @ 暴龍] Victor Wembanyama 轟下26分16籃板 馬刺客場擊敗暴龍",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5neE1wdW81S0ttR05jTzRWdW5mdkk2MEFhOVRoYzhKcElaaWpZUHlxZUtfOExvQVE4RFdqVDhpNExjVV9MeVBDMHc4bzk?oc=5",
+            "source": "JUKSY 街星",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:01",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5neE1wdW81S0ttR05jTzRWdW5mdkk2MEFhOVRoYzhKcElaaWpZUHlxZUtfOExvQVE4RFdqVDhpNExjVV9MeVBDMHc4bzk?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "秘密戰爭",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 10000,
+        "growth_pct": 600,
+        "composite_score": 80.3,
+        "threads_url": "https://www.threads.net/search?q=%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%A7%98%E5%AF%86%E6%88%B0%E7%88%AD",
+        "posts": [
+          {
+            "title": "復仇者聯盟5｜首波評價惹爭議 羅素兄弟指:不改《秘密戰爭》劇本",
+            "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPX004WXN4aEpKeWpya1ZuR0tKVmR4b1NPWUw2X29lVWFaN25fQkJGUjI0M2RIT3B5NEZrRV9LT0pxS09LSHlqaDJFM09hX2c3empvMnQwQkU1YUxBT3RwYW0zWUV3b01HYW9FMm1pc3ZJQnc3NW5SSllDM1l6LXk5cGl5T21Ea1hMb25zYnBTVGRnb2JjOHg3TU04LTA4aDJqZEIwVDQxV1BoMzZXZURMR3VCVXFBRjNMTUtUalFhWjVYbWdLUk5QOEpLYzNnRWY4NWtaOEtzTUstV0ROb19mbFBFeTl5Q1hxMzdoOGJVaWpvRHlnYUVpbUxsRXkyb1A4alRwR2NyWXRaUzFFU0s2cFljQlhKNWhkT0NVTmtnbEFldlNReWY0VVJWV0xBTXFHME5wdTBwSjhiczh0SHhMOGVvbDg4Mk40M2RMdTg1ZkRvaENkZ0daQV9wTTNOYUVPakNZc0tIWWUzSS1SWkFtd2NCRGtUMXJkNXFxRm5sRWgxdndPX1B5SkNhY3VWcER6dEE?oc=5",
+            "source": "香港01",
+            "platform": "新闻参考",
+            "published_at": "12-15 21:15",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPX004WXN4aEpKeWpya1ZuR0tKVmR4b1NPWUw2X29lVWFaN25fQkJGUjI0M2RIT3B5NEZrRV9LT0pxS09LSHlqaDJFM09hX2c3empvMnQwQkU1YUxBT3RwYW0zWUV3b01HYW9FMm1pc3ZJQnc3NW5SSllDM1l6LXk5cGl5T21Ea1hMb25zYnBTVGRnb2JjOHg3TU04LTA4aDJqZEIwVDQxV1BoMzZXZURMR3VCVXFBRjNMTUtUalFhWjVYbWdLUk5QOEpLYzNnRWY4NWtaOEtzTUstV0ROb19mbFBFeTl5Q1hxMzdoOGJVaWpvRHlnYUVpbUxsRXkyb1A4alRwR2NyWXRaUzFFU0s2cFljQlhKNWhkT0NVTmtnbEFldlNReWY0VVJWV0xBTXFHME5wdTBwSjhiczh0SHhMOGVvbDg4Mk40M2RMdTg1ZkRvaENkZ0daQV9wTTNOYUVPakNZc0tIWWUzSS1SWkFtd2NCRGtUMXJkNXFxRm5sRWgxdndPX1B5SkNhY3VWcER6dEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "《復仇者聯盟：末日崛起》有幾個片尾彩蛋？續集《秘密戰爭》什麼時候上映？彩蛋指定「這規格」影廳才看得到",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXZZaWVraEpINjlfX1RnQVZ6VUNQdU5OT0hsdlVhNXBKSHJVN3ZDWkxyd21vWWhPMjk5ak16YmVyaUZPTlpEaGJ6N3dlRlJ4bC1pTF84WWd3MHVNT0dRRDJ4RGZlVVk3OHlZdE5YM0ZpdWxJVVFieU93QXBrZGNma2xCbEVXb0xtcUw5eGhGVnpmajlLRDl6aXZDbnMzVUVFRUdV?oc=5",
+            "source": "Cosmopolitan",
+            "platform": "新闻参考",
+            "published_at": "12-16 15:55",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZXZZaWVraEpINjlfX1RnQVZ6VUNQdU5OT0hsdlVhNXBKSHJVN3ZDWkxyd21vWWhPMjk5ak16YmVyaUZPTlpEaGJ6N3dlRlJ4bC1pTF84WWd3MHVNT0dRRDJ4RGZlVVk3OHlZdE5YM0ZpdWxJVVFieU93QXBrZGNma2xCbEVXb0xtcUw5eGhGVnpmajlLRDl6aXZDbnMzVUVFRUdV?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "《復仇者聯盟：末日崛起》片尾彩蛋有幾個？IV限定彩蛋揭《秘密戰爭》鬥界伏筆",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tNW5fc1BFZ25YS1dKTHhfNndUeXB1ZjRfQ20tNzlzbzJYVUotUl82bENVa1I5VjlndzRtMnNrdHpDQkJhejV5OXAxd1RjeTIxenZaWWplaFRiSkpuRFBuZ0Z5LWpsUFk?oc=5",
+            "source": "Marie Claire 美麗佳人",
+            "platform": "新闻参考",
+            "published_at": "12-17 00:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tNW5fc1BFZ25YS1dKTHhfNndUeXB1ZjRfQ20tNzlzbzJYVUotUl82bENVa1I5VjlndzRtMnNrdHpDQkJhejV5OXAxd1RjeTIxenZaWWplaFRiSkpuRFBuZ0Z5LWpsUFk?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "keyword": "塞爾提克 對 巫師",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 1000,
+        "growth_pct": 1000,
+        "composite_score": 70.1,
+        "threads_url": "https://www.threads.net/search?q=%E5%A1%9E%E7%88%BE%E6%8F%90%E5%85%8B%20%E5%B0%8D%20%E5%B7%AB%E5%B8%AB",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%A1%9E%E7%88%BE%E6%8F%90%E5%85%8B%20%E5%B0%8D%20%E5%B7%AB%E5%B8%AB",
+        "posts": [
+          {
+            "title": "Payton Pritchard喜獲千金！缺席巫師戰，先發名單賽前臨時改！",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CMmVBeVhkb2thZ2ZJc0E1SzRKN0lIYzVvYVloVG9PWmFqQUZrdzdCbnJBLVdUT2k1OHZiaHJjZDJvekY4OXZ5a2JPZ1Y?oc=5",
+            "source": "JUKSY 街星",
+            "platform": "新闻参考",
+            "published_at": "12-17 11:13",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CMmVBeVhkb2thZ2ZJc0E1SzRKN0lIYzVvYVloVG9PWmFqQUZrdzdCbnJBLVdUT2k1OHZiaHJjZDJvekY4OXZ5a2JPZ1Y?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "塞爾提克vs巫師比分預測_塞爾提克對巫師比分預測_12月17日NBA勝負預測",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR0hvaS1BYnJHNVNKY1dJamE5aGhKTThvTm5neUszTkxuMVVnR1k5cG1HMkRuNUMtdDRUWEl0b25OQmtudW9aS0dMbDgxdkZoallkTWQzMjZmR08tQWQxcw?oc=5",
+            "source": "懂球帝",
+            "platform": "新闻参考",
+            "published_at": "12-15 04:42",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 429,
+              "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NR0hvaS1BYnJHNVNKY1dJamE5aGhKTThvTm5neUszTkxuMVVnR1k5cG1HMkRuNUMtdDRUWEl0b25OQmtudW9aS0dMbDgxdkZoallkTWQzMjZmR08tQWQxcw?oc=5",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "NBA》Tatum有望回歸！塞爾提克背靠背再戰巫師 Scheierman前役砍生涯新高成意外驚喜",
+            "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNdElqaGJSVDJ2cldCWUtvS3BabXhyUXdkQ19FR3lVOGdHN1JfUV9mbHFiVDBpSmZaNWlNNXFjNEZyRGx6c3dKUHlwbl8tNWxYMm9qcU42UVlTTU9PbTRUeVFmbGhJSDQ2QnpuM1UzRTU0QVRSNzJzLTRaNlJZbGtvUlNjQjh1NDNPNnU3SlJ4WlZaaTI2MmlWT1M5QVpHVmlxT2x2YVFRUVZYN3hTbEQzU21MSDFmTTczVGlwa2ZET1B5eEprS1cxb2RZX2hNOEJZVTNKNWprZlpoWmo1VV9vczB6SnNkOVhxdnpMYWZXLXJRMmFOZVVuM2hFM1ctQzVTbkFRT29mUlc3NVp0NmdaTjE4aXBCSV83MnBqTEpXY2Q4cXhBQ29hZFp1VGtBV250dHhuRk1ENzA2WmhvYXBSQkdPZlRoYlhyLVR2TndGOFQyMXJKRFRQU0lKbXNadVc2N3BDQXVqVHdkQmttc1JUNWpvLWVIWEQxbTl6ZzdiOEhCRTZEOEEzZUhBXzJmN0MwQ0dDbHJXcGFmS3FxOVpES2stT2ttYTFGWkFjRFBlMlVreWdsODVFNHlNVTk?oc=5",
+            "source": "Yahoo運動",
+            "platform": "新闻参考",
+            "published_at": "12-16 18:58",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNdElqaGJSVDJ2cldCWUtvS3BabXhyUXdkQ19FR3lVOGdHN1JfUV9mbHFiVDBpSmZaNWlNNXFjNEZyRGx6c3dKUHlwbl8tNWxYMm9qcU42UVlTTU9PbTRUeVFmbGhJSDQ2QnpuM1UzRTU0QVRSNzJzLTRaNlJZbGtvUlNjQjh1NDNPNnU3SlJ4WlZaaTI2MmlWT1M5QVpHVmlxT2x2YVFRUVZYN3hTbEQzU21MSDFmTTczVGlwa2ZET1B5eEprS1cxb2RZX2hNOEJZVTNKNWprZlpoWmo1VV9vczB6SnNkOVhxdnpMYWZXLXJRMmFOZVVuM2hFM1ctQzVTbkFRT29mUlc3NVp0NmdaTjE4aXBCSV83MnBqTEpXY2Q4cXhBQ29hZFp1VGtBV250dHhuRk1ENzA2WmhvYXBSQkdPZlRoYlhyLVR2TndGOFQyMXJKRFRQU0lKbXNadVc2N3BDQXVqVHdkQmttc1JUNWpvLWVIWEQxbTl6ZzdiOEhCRTZEOEEzZUhBXzJmN0MwQ0dDbHJXcGFmS3FxOVpES2stT2ttYTFGWkFjRFBlMlVreWdsODVFNHlNVTk?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "keyword": "籃網 對 獨行俠",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 69.7,
+        "threads_url": "https://www.threads.net/search?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E7%8D%A8%E8%A1%8C%E4%BF%A0",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E7%8D%A8%E8%A1%8C%E4%BF%A0",
+        "posts": [
+          {
+            "title": "NBA獨行俠球星厄文左拇指骨折光速歸隊 戴夾板出戰前東家籃網 | 民視新聞網",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUjhRUWI5bmdPZ0VYTlEtMmgwZ3AwN1lJaVlKaUZIV2N6ck5XRHdacEtLeHgzdkFCTnVkNFVpWHNBQXdVV1Z5eXdpcllIcTI1cW1BVXRR?oc=5",
+            "source": "LINE TODAY",
+            "platform": "新闻参考",
+            "published_at": "12-17 05:09",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUjhRUWI5bmdPZ0VYTlEtMmgwZ3AwN1lJaVlKaUZIV2N6ck5XRHdacEtLeHgzdkFCTnVkNFVpWHNBQXdVV1Z5eXdpcllIcTI1cW1BVXRR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "布魯克林籃網對達拉斯獨行俠比賽的球員統計資料_籃網vs獨行俠最新比分130-93與得分籃板交鋒戰績",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85QjJDaEszcWlSNEQzeTY5ak5YUlMxeHRWVkJHdEtaUVIybUlqbnBsYVh4eTJCRUJOdWFsb3lHU19lbHVPcmd6aGtDcGdjdEpqb3RNcHY0ZW1UUE53a0RIV1NYYUlUMk1yTlpXVlpoc3RRQQ?oc=5",
+            "source": "懂球帝",
+            "platform": "新闻参考",
+            "published_at": "12-15 08:51",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85QjJDaEszcWlSNEQzeTY5ak5YUlMxeHRWVkJHdEtaUVIybUlqbnBsYVh4eTJCRUJOdWFsb3lHU19lbHVPcmd6aGtDcGdjdEpqb3RNcHY0ZW1UUE53a0RIV1NYYUlUMk1yTlpXVlpoc3RRQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "NBA／3連敗76人迎來救火隊 布朗鎖定周五戰獨行俠復出",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NXZwTTJ1SG9acXdrazhxZVBqNUkwc0RpNE1UMFlMOVJyOGlUT3dpWGMzb04tMEdyeWdNT0pIcGx1U3ZUSlAtcGV3N1VVMDll0gFWQVVfeXFMT21vVmFKVzBRRjFvZ01DTFoxelZfVVN3T1BZN054eVJ2eWNPSnU0c0R3M2xvS2dfeERUVkNqdm9KUTFDaDlkUHFTWExFT1R5MEF0S0x3dEE?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-15 07:47",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE54NXZwTTJ1SG9acXdrazhxZVBqNUkwc0RpNE1UMFlMOVJyOGlUT3dpWGMzb04tMEdyeWdNT0pIcGx1U3ZUSlAtcGV3N1VVMDll0gFWQVVfeXFMT21vVmFKVzBRRjFvZ01DTFoxelZfVVN3T1BZN054eVJ2eWNPSnU0c0R3M2xvS2dfeERUVkNqdm9KUTFDaDlkUHFTWExFT1R5MEF0S0x3dEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "keyword": "虎航",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 300,
+        "composite_score": 68.7,
+        "threads_url": "https://www.threads.net/search?q=%E8%99%8E%E8%88%AA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%99%8E%E8%88%AA",
+        "posts": [
+          {
+            "title": "虎航機票促銷今10:00開搶！限2天「全航線都有」單程999元飛日本 | 美食旅遊 | 生活",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93YmlMalAzbU5hbzJmdXA5dXFndjUteU1BNG5VZWhkWFNBVGZZRWhKdHpqeUdlV2VJQUoybmZFT0s5dmVhZEFhYjZaMHM?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-17 09:05",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93YmlMalAzbU5hbzJmdXA5dXFndjUteU1BNG5VZWhkWFNBVGZZRWhKdHpqeUdlV2VJQUoybmZFT0s5dmVhZEFhYjZaMHM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "台中開航東京成田 東京三虎將出擊！",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNGsxdmVxSTRWUWFFQnhQZE96MVhhNzRtOVExeXlFLXNJNjdyNlZyaTA2aUJBazhTamo3VXp1Q1dYcXRSclVHR3ltMHQxN1V4SVluTUUtZWFEVlZxMERtSA?oc=5",
+            "source": "Tigerair Taiwan",
+            "platform": "新闻参考",
+            "published_at": "12-14 10:16",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtNGsxdmVxSTRWUWFFQnhQZE96MVhhNzRtOVExeXlFLXNJNjdyNlZyaTA2aUJBazhTamo3VXp1Q1dYcXRSclVHR3ltMHQxN1V4SVluTUUtZWFEVlZxMERtSA?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "虎航單程999元起上午10點開搶　限時2天「全航線促銷」",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hck54bDdobXQzYU4ta1lPLUZDNVZCLWVod0VOLXRvMnd1X0w2ZElxa200OGJyb1IwQ2l3S280aHBTdTB4czU0dm5JRGRTMHBjMG5TcTFCVk9IT1BJOXfSAUtBVV95cUxQWmM1RDZpdWR2LV9jODFsSU00WlB0YzNuRlNPVEEtY2FMeG9yNEJKaVJ4SDVKVGRncWhoQ3ZMdnFoWHhlMHlnV1Q3emM?oc=5",
+            "source": "ETtoday新聞雲",
+            "platform": "新闻参考",
+            "published_at": "12-17 09:46",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Hck54bDdobXQzYU4ta1lPLUZDNVZCLWVod0VOLXRvMnd1X0w2ZElxa200OGJyb1IwQ2l3S280aHBTdTB4czU0dm5JRGRTMHBjMG5TcTFCVk9IT1BJOXfSAUtBVV95cUxQWmM1RDZpdWR2LV9jODFsSU00WlB0YzNuRlNPVEEtY2FMeG9yNEJKaVJ4SDVKVGRncWhoQ3ZMdnFoWHhlMHlnV1Q3emM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "keyword": "魔術 對 騎士",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 65.8,
+        "threads_url": "https://www.threads.net/search?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E9%A8%8E%E5%A3%AB",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E9%A8%8E%E5%A3%AB",
+        "posts": [
+          {
+            "title": "魔術對76人 133:101 蘇格斯26分10籃板 布萊克替補也轟26分",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55VWlWQW1QN083bUNta0l4T19HV3RTMmtaUGU5TzlHUmhIU3hoRnF3RWpXemk4VFBURkNKTUZuTVJFc1g4eXJKMGtDZURZTk0?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-16 08:33",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55VWlWQW1QN083bUNta0l4T19HV3RTMmtaUGU5TzlHUmhIU3hoRnF3RWpXemk4VFBURkNKTUZuTVJFc1g4eXJKMGtDZURZTk0?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "薩格斯26分10板7助 魔術133比101大勝76人_籃球新聞",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2dRVU00QmdsdGZWM1VnMXh6aG9ZV2FHQnU5NGNMQUxCZ0NsMklndHdySTl5TjRmRkV5QkwyTFRaVTBqcFNXMUdRcGc5eHpoWHc?oc=5",
+            "source": "懂球帝",
+            "platform": "新闻参考",
+            "published_at": "12-15 11:34",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUM2dRVU00QmdsdGZWM1VnMXh6aG9ZV2FHQnU5NGNMQUxCZ0NsMklndHdySTl5TjRmRkV5QkwyTFRaVTBqcFNXMUdRcGc5eHpoWHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          },
+          {
+            "title": "華格納右小腿拉傷缺陣魔術對活塞第五戰_籃球新聞",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SWRNNUFOZVV2b2RyRnBqZXVSQXZnekxkSHNiV3FyYjdibTVsVE5XS2t5WWdMbGUwclNFX0EyVDBjLUoyeG5kR3ZaZkF6OHdpQXc?oc=5",
+            "source": "懂球帝",
+            "platform": "新闻参考",
+            "published_at": "12-16 02:02",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15SWRNNUFOZVV2b2RyRnBqZXVSQXZnekxkSHNiV3FyYjdibTVsVE5XS2t5WWdMbGUwclNFX0EyVDBjLUoyeG5kR3ZaZkF6OHdpQXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-17T03:37:59+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "keyword": "小凱利·烏布雷",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 64.6,
+        "threads_url": "https://www.threads.net/search?q=%E5%B0%8F%E5%87%B1%E5%88%A9%C2%B7%E7%83%8F%E5%B8%83%E9%9B%B7",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%B0%8F%E5%87%B1%E5%88%A9%C2%B7%E7%83%8F%E5%B8%83%E9%9B%B7",
+        "posts": []
+      }
+    ]
+  },
+  "daily_emotions": [
+    {
+      "id": "fandom_projection",
+      "name": "追星代餐·情感投射",
+      "emoji": "🤩",
+      "color": "#2ED573",
+      "signal_count": 1,
+      "daily_focus": "韩剧男主滤镜、偶像营业、乙游纸片人陪伴，寻找零塌房的纯粹心动",
+      "typical_voices": [
+        "追完这部剧直接走不出来，现实哪有这种男主啊",
+        "还是纸片人和虚拟恋人最安全，永远不会塌房也不会冷暴力"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E9%9F%93%E5%8A%87",
+      "related_signals": [
+        "《神隱少女》舞台劇台北開演"
+      ],
+      "sample_posts": []
+    },
+    {
+      "id": "late_night_lonely",
+      "name": "深夜孤单·想被接住",
+      "emoji": "🌙",
+      "color": "#8E7BFF",
+      "signal_count": 0,
+      "daily_focus": "下班回家没人说话、凌晨睡不着滑脆、生病独居、渴望无条件秒回与偏爱",
+      "typical_voices": [
+        "半夜突然好想找个人讲废话，但点开LINE又不知道找谁",
+        "独居久了其实不讨厌一个人，只是某些瞬间好想被抱一下"
+      ],
+      "best_skus": [
+        "guchen",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E5%AD%A4%E5%96%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "love_overthink",
+      "name": "恋爱内耗·暧昧拉扯",
+      "emoji": "💔",
+      "color": "#FF6B9D",
+      "signal_count": 0,
+      "daily_focus": "已读不回焦虑、暧昧下船好难、遇到回避型伴侣、反复复盘聊天记录",
+      "typical_voices": [
+        "晕船了怎么办，他回一句我就原谅全部",
+        "为什么谈个恋爱比上班还累，只想要一个不让我猜的人"
+      ],
+      "best_skus": [
+        "guchen",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%9A%88%E8%88%B9",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "work_burnout",
+      "name": "社畜委屈·情绪过载",
+      "emoji": "😩",
+      "color": "#FF9F43",
+      "signal_count": 0,
+      "daily_focus": "上班被主管气哭、低薪39K焦虑、通勤崩溃、不想讲道理只想被人哄",
+      "typical_voices": [
+        "今天上班忍了一整天没哭，进门那刻直接破防",
+        "不要跟我分析怎么办，我现在只想听一句你已经很棒了"
+      ],
+      "best_skus": [
+        "guchen",
+        "luye"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E4%B8%8A%E7%8F%AD",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "ideal_romance",
+      "name": "心动幻想·理想型代餐",
+      "emoji": "💘",
+      "color": "#FF5C8D",
+      "signal_count": 0,
+      "daily_focus": "乙女向恋爱脑补、年上温柔/年下小狗/高冷偏爱、情绪价值天花板幻想",
+      "typical_voices": [
+        "脆友们分享一下最让你们心动的男生细节！",
+        "现实找不到这种情绪稳定又偏爱我的，先在二次元/AI里谈吧"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%83%85%E7%B7%92%E5%83%B9%E5%80%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "self_doubt",
+      "name": "容貌年龄·自我怀疑",
+      "emoji": "🪞",
+      "color": "#E056FD",
+      "signal_count": 0,
+      "daily_focus": "外貌身材焦虑、奔三催婚压力、社交比较内耗、渴望无评判的肯定与赞美",
+      "typical_voices": [
+        "滑IG看大家又瘦又漂亮，突然觉得自己好普通",
+        "快30岁还没结婚，回家过年真的压力山大"
+      ],
+      "best_skus": [
+        "guchen",
+        "shenyan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%84%A6%E6%85%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "vent_gossip",
+      "name": "闺蜜嘴替·吐槽宣泄",
+      "emoji": "🔥",
+      "color": "#FF6B6B",
+      "signal_count": 0,
+      "daily_focus": "奇葩约会对象、没边界感同事、生活雷事吐槽，想要有人站自己这边骂两句",
+      "typical_voices": [
+        "帮我评评理！这种人是不是超没边界感？",
+        "真的笑死，今天遇到史上最荒谬的约会经验"
+      ],
+      "best_skus": [
+        "luye",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E8%84%86%E5%8F%8B%20%E5%82%BB%E7%9C%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "secret_treehole",
+      "name": "微醺碎念·私密树洞",
+      "emoji": "🍷",
+      "color": "#54A0FF",
+      "signal_count": 0,
+      "daily_focus": "不敢发IG限动、怕打扰闺蜜的私密心事，想找个永远在线的树洞随便聊聊",
+      "typical_voices": [
+        "有些话不想让现实朋友知道，只能发小帐或找树洞说",
+        "下班喝一杯微醺，好想找人乱聊一通不用装懂事"
+      ],
+      "best_skus": [
+        "zhouxu",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%A8%B9%E6%B4%9E",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "small_healing",
+      "name": "独处疗愈·生活小确幸",
+      "emoji": "🍰",
+      "color": "#FFB86C",
+      "signal_count": 0,
+      "daily_focus": "下班一杯手摇续命、买联名周边、一个人吃火锅看剧、用小仪式感哄自己",
+      "typical_voices": [
+        "今天这么辛苦，点一杯龟记加小点心不过分吧",
+        "一个人的周末：买花、喝咖啡、追剧，慢慢把自己养回来"
+      ],
+      "best_skus": [
+        "linyuan",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%99%82%E7%99%92",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "calm_independence",
+      "name": "清醒独立·拒绝将就",
+      "emoji": "👑",
+      "color": "#34E5FF",
+      "signal_count": 0,
+      "daily_focus": "看清无效社交、强调边界感与自我成长，宁愿高质量独处也不接受低质恋爱",
+      "typical_voices": [
+        "女孩们记住，能给你稳定情绪价值的关系才值得留",
+        "越长大越明白，先把自己爱满，才不会在关系里委屈求全"
+      ],
+      "best_skus": [
+        "shenyan",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%B8%85%E9%86%92",
+      "related_signals": [],
+      "sample_posts": []
+    }
+  ],
+  "sources": {
+    "google_trends": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+    "google_news": "https://news.google.com/",
+    "threads_topic_feed": "https://tools.ccea.tw/threadscount/data/live_24h.json"
+  },
+  "link_audit_summary": {
+    "checked": 41,
+    "status_counts": {
+      "ok": 37,
+      "restricted": 4
+    }
+  }
+}
