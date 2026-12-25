@@ -1,0 +1,2984 @@
+{
+  "schema_version": "3.0",
+  "region": "TW",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:32:34.774170+08:00",
+  "next_update_hint": "2026-12-26 11:32 +08:00",
+  "total_scanned": 163,
+  "top15": [
+    {
+      "rank": 1,
+      "keyword": "军 公教",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 99.9,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [],
+      "started_at": "2026-12-24T19:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.5
+        },
+        {
+          "label": "15:00",
+          "value": 5.2
+        },
+        {
+          "label": "17:00",
+          "value": 4.9
+        },
+        {
+          "label": "19:00",
+          "value": 6.0
+        },
+        {
+          "label": "21:00",
+          "value": 35.0
+        },
+        {
+          "label": "23:00",
+          "value": 49.2
+        },
+        {
+          "label": "01:00",
+          "value": 60.4
+        },
+        {
+          "label": "03:00",
+          "value": 69.9
+        },
+        {
+          "label": "05:00",
+          "value": 78.3
+        },
+        {
+          "label": "07:00",
+          "value": 86.0
+        },
+        {
+          "label": "09:00",
+          "value": 93.2
+        },
+        {
+          "label": "11:00",
+          "value": 99.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "軍公教調薪再加碼！專業加給簡併拍板，21.9 萬人受惠、基層調幅最高 13.21%",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5",
+          "source": "經理人",
+          "platform": "新闻参考",
+          "published_at": "12-25 02:22",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "2027軍公教調薪》公務員加薪4%何時定案？薪資試算一次看",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2ZXeFM2bnoxeEJVUzViQUxIQ0NsdWVvM0FqOWRCcmVfcmZuWUxaSW1kcjVQb3ZLUUpFVG1aVHpMZnF3T0xmYndLcm9hTi00OFgwU2w3S3lKNk42eTBVSVhR?oc=5",
+          "source": "商業周刊",
+          "platform": "新闻参考",
+          "published_at": "12-23 16:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2ZXeFM2bnoxeEJVUzViQUxIQ0NsdWVvM0FqOWRCcmVfcmZuWUxaSW1kcjVQb3ZLUUpFVG1aVHpMZnF3T0xmYndLcm9hTi00OFgwU2w3S3lKNk42eTBVSVhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%86%9B%20%E5%85%AC%E6%95%99",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%86%9B%20%E5%85%AC%E6%95%99",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%86%9B%20%E5%85%AC%E6%95%99"
+    },
+    {
+      "rank": 2,
+      "keyword": "新闻",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 94.7,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [],
+      "started_at": "2026-12-25T09:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.3
+        },
+        {
+          "label": "15:00",
+          "value": 4.9
+        },
+        {
+          "label": "17:00",
+          "value": 4.6
+        },
+        {
+          "label": "19:00",
+          "value": 3.8
+        },
+        {
+          "label": "21:00",
+          "value": 3.7
+        },
+        {
+          "label": "23:00",
+          "value": 4.4
+        },
+        {
+          "label": "01:00",
+          "value": 4.9
+        },
+        {
+          "label": "03:00",
+          "value": 4.5
+        },
+        {
+          "label": "05:00",
+          "value": 3.7
+        },
+        {
+          "label": "07:00",
+          "value": 5.7
+        },
+        {
+          "label": "09:00",
+          "value": 43.8
+        },
+        {
+          "label": "11:00",
+          "value": 94.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "快訊／新北議長選舉結果出爐：37：31藍白合擊敗李余典 蔣根煌連任議長",
+          "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPRUphb2xmb0VtOGQyZmpIZ0pTMnFvVWZ2Ym81ajVYYzVPRVRkNjlsSldDUUJPdDhwX3ptbjljeGQ2dEtmMTVvMG9rTmQ2anR0WV8zZTNKOEl2VUdHMVB2dXAyVUVXOTh4UVJwdWdUZFA0cG9HRXU2VUg3VEZ2elRVVll0WUNJT1V3ZktBbHpMQ1dBRWFuS242OC1uR1FCaTdCR2Ffc3FoREkxSkFvb0loMVdXOHlIX0tyUEp2Ty1UWWcxcjdZcmRieElFbVRaRmMyTUNUVi1FUjNIRkp0RkF3MDdWT3hmM2RWLS13ZjNrLXZKRWVhczVoSDIyVFBJVjMxcVdDYzVXZzZSclQzclZxNUFpeWUwOVFPdGNpeVRPak5DeW9RODN4UDA4SnhuTkFwcXp2VGsxc3pwRzYyeDBoZzFpODZTVjNEZFUwekJDMjVUNURZTXBqZjhGbGhmYWs3REZFTFgyUkMzLUpKWjRQdmZkUFNXWk5PS3Q0Z2ZJeno2ZUk2cWpSYnFVcU9BcVNXQjFmb0R1MGJqVzNhSlFnTk9R?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-25 10:45",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPRUphb2xmb0VtOGQyZmpIZ0pTMnFvVWZ2Ym81ajVYYzVPRVRkNjlsSldDUUJPdDhwX3ptbjljeGQ2dEtmMTVvMG9rTmQ2anR0WV8zZTNKOEl2VUdHMVB2dXAyVUVXOTh4UVJwdWdUZFA0cG9HRXU2VUg3VEZ2elRVVll0WUNJT1V3ZktBbHpMQ1dBRWFuS242OC1uR1FCaTdCR2Ffc3FoREkxSkFvb0loMVdXOHlIX0tyUEp2Ty1UWWcxcjdZcmRieElFbVRaRmMyTUNUVi1FUjNIRkp0RkF3MDdWT3hmM2RWLS13ZjNrLXZKRWVhczVoSDIyVFBJVjMxcVdDYzVXZzZSclQzclZxNUFpeWUwOVFPdGNpeVRPak5DeW9RODN4UDA4SnhuTkFwcXp2VGsxc3pwRzYyeDBoZzFpODZTVjNEZFUwekJDMjVUNURZTXBqZjhGbGhmYWs3REZFTFgyUkMzLUpKWjRQdmZkUFNXWk5PS3Q0Z2ZJeno2ZUk2cWpSYnFVcU9BcVNXQjFmb0R1MGJqVzNhSlFnTk9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "入冬首波寒流連凍3天、吳聖宇示警最冷時刻 台北市恐連凍48小時",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9obFdWbU4wOFhsSHZ4YmtKcllqcVBZcmF2MWxYTG1uZ0lZX2xteUVJeUEtQjBFa2o1eEROdlVMWEN3V1RLVGVCSjBEMlpncFlj0gFWQVVfeXFMTWpEWHBjZHd0QWxzUDlOTm9YaENxU25ra2pPSnhuR3lOa3dhaFQwckczX3h1UjJsU29pWjZoX2wyWjM0dVd3SFM2a1BKUE5kNUpkYXB2dXc?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-25 08:42",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9obFdWbU4wOFhsSHZ4YmtKcllqcVBZcmF2MWxYTG1uZ0lZX2xteUVJeUEtQjBFa2o1eEROdlVMWEN3V1RLVGVCSjBEMlpncFlj0gFWQVVfeXFMTWpEWHBjZHd0QWxzUDlOTm9YaENxU25ra2pPSnhuR3lOa3dhaFQwckczX3h1UjJsU29pWjZoX2wyWjM0dVd3SFM2a1BKUE5kNUpkYXB2dXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "林姿妙捲信大水泥弊案裁定羈押 缺席議員兒就職典禮",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydEYxQzQyUWNKZzlNWW5WblJQTjZKMkM1WlA2S1VLZFJsM1hwSnprUU1MbzN0YUVFVUNXM2lKMTZoS1l1SWYyaWdTbHB0Wm9x0gFWQVVfeXFMTXpka08xaWN1ZnVYYy1hOGhhcExnaEoybFZ4am1xRmd4a1pvMzN0dlNOWjlyV0twSWx5bGZ5LXRsbnBjekJTZExLYnV6dldQTGp0ZjZId1E?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-25 10:13",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydEYxQzQyUWNKZzlNWW5WblJQTjZKMkM1WlA2S1VLZFJsM1hwSnprUU1MbzN0YUVFVUNXM2lKMTZoS1l1SWYyaWdTbHB0Wm9x0gFWQVVfeXFMTXpka08xaWN1ZnVYYy1hOGhhcExnaEoybFZ4am1xRmd4a1pvMzN0dlNOWjlyV0twSWx5bGZ5LXRsbnBjekJTZExLYnV6dldQTGp0ZjZId1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%96%B0%E9%97%BB",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%B0%E9%97%BB",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%96%B0%E9%97%BB"
+    },
+    {
+      "rank": 3,
+      "keyword": "陸學森",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 93.4,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "尹衍樑"
+      ],
+      "started_at": "2026-12-24T23:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.2
+        },
+        {
+          "label": "15:00",
+          "value": 4.9
+        },
+        {
+          "label": "17:00",
+          "value": 4.5
+        },
+        {
+          "label": "19:00",
+          "value": 3.7
+        },
+        {
+          "label": "21:00",
+          "value": 3.6
+        },
+        {
+          "label": "23:00",
+          "value": 18.5
+        },
+        {
+          "label": "01:00",
+          "value": 41.0
+        },
+        {
+          "label": "03:00",
+          "value": 55.2
+        },
+        {
+          "label": "05:00",
+          "value": 66.6
+        },
+        {
+          "label": "07:00",
+          "value": 76.4
+        },
+        {
+          "label": "09:00",
+          "value": 85.3
+        },
+        {
+          "label": "11:00",
+          "value": 93.4
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "尹衍樑代償1.4億追債案北院辯論終結 陸學森未到庭明年1月5日宣判",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92MUVoSk8wLUZxa3pGNnBFb3hzRGswRnFfWkpnd3RqR0lwcFpCaTVKZldTNzdqb2NtcnN0WVhSaXBibkx0NzJ5TnhqUEctOE0?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-25 09:38",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92MUVoSk8wLUZxa3pGNnBFb3hzRGswRnFfWkpnd3RqR0lwcFpCaTVKZldTNzdqb2NtcnN0WVhSaXBibkx0NzJ5TnhqUEctOE0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "獨／害尹衍樑代墊上億！Gogoro陸學森欠債失聯挨告　在台資產曝光 | 社會 | CTWANT",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIQnJMUmhNMWhENnBreEVydGtaR0ZrMzZpclplaG51UDhMVUJnaVVmQzd0Vl9Zd3ZSNmFtZHc2UXU0aDhRSWFSbkZ5OHBkdDTSAVRBVV95cUxQN3VYSGlqTFRmOUdUUmxLZXY2LWdZYzA1RTJ6UXVSQy1KY3dJdERZUF8zci00NVRRdXQ4TmE1UGdod3JobHRkYVpxMG5DTzI0T2xGOUE?oc=5",
+          "source": "CTWANT",
+          "platform": "新闻参考",
+          "published_at": "12-24 13:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIQnJMUmhNMWhENnBreEVydGtaR0ZrMzZpclplaG51UDhMVUJnaVVmQzd0Vl9Zd3ZSNmFtZHc2UXU0aDhRSWFSbkZ5OHBkdDTSAVRBVV95cUxQN3VYSGlqTFRmOUdUUmxLZXY2LWdZYzA1RTJ6UXVSQy1KY3dJdERZUF8zci00NVRRdXQ4TmE1UGdod3JobHRkYVpxMG5DTzI0T2xGOUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "害尹衍樑代墊1.5億 Gogoro創辦人欠債潛逃在台資產曝光- 生活",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaUTduMXFXemhBYkNCM2UtV2tXUmlhTlI1dXVjanNXSVh4eUhfYWgyYkhtYW90cVdzUnQ5Y21jR1hod2xBNGNZdmhiZVNWMGdnb2k5Qmg5X0ZHQzVMNjN5eEN4VmpVUF85VWxqOUR3?oc=5",
+          "source": "中時新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-25 02:55",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaUTduMXFXemhBYkNCM2UtV2tXUmlhTlI1dXVjanNXSVh4eUhfYWgyYkhtYW90cVdzUnQ5Y21jR1hod2xBNGNZdmhiZVNWMGdnb2k5Qmg5X0ZHQzVMNjN5eEN4VmpVUF85VWxqOUR3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%99%B8%E5%AD%B8%E6%A3%AE",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%B8%E5%AD%B8%E6%A3%AE",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%99%B8%E5%AD%B8%E6%A3%AE"
+    },
+    {
+      "rank": 4,
+      "keyword": "議長選舉",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 90.9,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "議長",
+        "蔣根煌",
+        "台北市議長",
+        "張志豪",
+        "陳炳甫"
+      ],
+      "started_at": "2026-12-25T09:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.1
+        },
+        {
+          "label": "15:00",
+          "value": 4.7
+        },
+        {
+          "label": "17:00",
+          "value": 4.4
+        },
+        {
+          "label": "19:00",
+          "value": 3.6
+        },
+        {
+          "label": "21:00",
+          "value": 3.5
+        },
+        {
+          "label": "23:00",
+          "value": 4.2
+        },
+        {
+          "label": "01:00",
+          "value": 4.7
+        },
+        {
+          "label": "03:00",
+          "value": 4.3
+        },
+        {
+          "label": "05:00",
+          "value": 3.5
+        },
+        {
+          "label": "07:00",
+          "value": 3.6
+        },
+        {
+          "label": "09:00",
+          "value": 28.9
+        },
+        {
+          "label": "11:00",
+          "value": 90.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "國民黨彰化縣議長人選跌破眼鏡 謝系曾温泉出線",
+          "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOay0zRjJ1TWVhUDV3UWRnRGR5bDBHT1lReGszN3FxQjNJT1B5NVNBZnpWRGViQTNTUUt3aFFjSEhNdUZsYUtVM0ItdTcwRW9QVHZvM3BKdng4QlJiUUNFOHN6cnJCU1VyVGNDNkZ4c3piUzZETklXUWhmTERfRGJlNUVUeG1IQ3dCcHFnMGU2SG8xVVFJb05HSUhEQVRLMEN6UmpDSDBfMldtczlYSzZ5M2JvUmpOUDdadlZUbVpLY3Q4OEJNakRuMVp6VWUwc18tZjNfclkyOVdWaGVELVBVWENGTVZiQ3Y0X1oySlZseWxtb3l5cGxhVENrdUxvRk1rNEdmMm01T3gtNnBPU2gxNTZLa0VaQ3dkLW52RlVqeXl3MXU5dGE3aWR2RWt1RV9wQU94WjBqd2FRcnNwWGMtbUJCbXpQY05KSUVMeVh6UU0?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-24 14:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOay0zRjJ1TWVhUDV3UWRnRGR5bDBHT1lReGszN3FxQjNJT1B5NVNBZnpWRGViQTNTUUt3aFFjSEhNdUZsYUtVM0ItdTcwRW9QVHZvM3BKdng4QlJiUUNFOHN6cnJCU1VyVGNDNkZ4c3piUzZETklXUWhmTERfRGJlNUVUeG1IQ3dCcHFnMGU2SG8xVVFJb05HSUhEQVRLMEN6UmpDSDBfMldtczlYSzZ5M2JvUmpOUDdadlZUbVpLY3Q4OEJNakRuMVp6VWUwc18tZjNfclkyOVdWaGVELVBVWENGTVZiQ3Y0X1oySlZseWxtb3l5cGxhVENrdUxvRk1rNEdmMm01T3gtNnBPU2gxNTZLa0VaQ3dkLW52RlVqeXl3MXU5dGE3aWR2RWt1RV9wQU94WjBqd2FRcnNwWGMtbUJCbXpQY05KSUVMeVh6UU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "藍軍鬩牆…彰化議長 綠16席撐許原龍",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TTN0VXBsdUo1WHBJTTFodnhfSFZrRlZxNlZ6Y292c3M5WHdieFByMDRfTkxlTllCbnMtRklSM1RoT1ZKekJCdEpLbXJ4YW1aLWRN0gFYQVVfeXFMUDF6UXBQWkljUEJJcUU1dkQzRkNjaDlKT0djX3RMVXJVRmMzYUVqLW9ablhsQUZwa2djNzhxM2ZQbkJKZmQ2MFI1bEhobVdyYVBrMWdmQUdsbQ?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-25 00:31",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TTN0VXBsdUo1WHBJTTFodnhfSFZrRlZxNlZ6Y292c3M5WHdieFByMDRfTkxlTllCbnMtRklSM1RoT1ZKekJCdEpLbXJ4YW1aLWRN0gFYQVVfeXFMUDF6UXBQWkljUEJJcUU1dkQzRkNjaDlKT0djX3RMVXJVRmMzYUVqLW9ablhsQUZwa2djNzhxM2ZQbkJKZmQ2MFI1bEhobVdyYVBrMWdmQUdsbQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "彰化正副議長之爭》國民黨二度閉門會議26名議員來了20人 鄭汝芬：努力到最後",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBES0VPd2VhRFZ6WnZIZGZHSnBuaThxUFJnd0tsanA1Rk9aMV9EZEZycW5OTk5BcHFtbUxRaGFVYTl1QzFaSnN3U3VzS1hYQUNWcWYtWWxMb1dCV1pacFpyaXZROWJJeWpzMnfSAW9BVV95cUxPRFlCN2JWZ00yQkg1eTZXc0JmWXRzczc5X2NJUm4wczVnaDFkZG5WT1pUeHM5QUpVVnd5anp2bDRJSTBtMVJGQk9RakhFS0hleTl3Mmhlc3FYV1A0dnUtYklMUk1TV2hnb3A4emNmZzA?oc=5",
+          "source": "自由時報",
+          "platform": "新闻参考",
+          "published_at": "12-24 12:15",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBES0VPd2VhRFZ6WnZIZGZHSnBuaThxUFJnd0tsanA1Rk9aMV9EZEZycW5OTk5BcHFtbUxRaGFVYTl1QzFaSnN3U3VzS1hYQUNWcWYtWWxMb1dCV1pacFpyaXZROWJJeWpzMnfSAW9BVV95cUxPRFlCN2JWZ00yQkg1eTZXc0JmWXRzczc5X2NJUm4wczVnaDFkZG5WT1pUeHM5QUpVVnd5anp2bDRJSTBtMVJGQk9RakhFS0hleTl3Mmhlc3FYV1A0dnUtYklMUk1TV2hnb3A4emNmZzA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%89",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%89",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%89"
+    },
+    {
+      "rank": 5,
+      "keyword": "紫色大麗花",
+      "volume": 2000,
+      "growth_pct": 600,
+      "composite_score": 89.6,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "陳靖可",
+        "賈靜雯修杰楷"
+      ],
+      "started_at": "2026-12-24T14:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 14.3
+        },
+        {
+          "label": "15:00",
+          "value": 21.6
+        },
+        {
+          "label": "17:00",
+          "value": 31.0
+        },
+        {
+          "label": "19:00",
+          "value": 39.0
+        },
+        {
+          "label": "21:00",
+          "value": 46.4
+        },
+        {
+          "label": "23:00",
+          "value": 53.3
+        },
+        {
+          "label": "01:00",
+          "value": 59.9
+        },
+        {
+          "label": "03:00",
+          "value": 66.2
+        },
+        {
+          "label": "05:00",
+          "value": 72.3
+        },
+        {
+          "label": "07:00",
+          "value": 78.2
+        },
+        {
+          "label": "09:00",
+          "value": 84.0
+        },
+        {
+          "label": "11:00",
+          "value": 89.6
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "Netflix《紫色大麗花》賈靜雯年下激戀「破言承旭紀錄」？首集火速滾床單！輕井澤酒、陪玩搭子是什麼意思？",
+          "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQYWV2YWN5aUhmVXdRR3lUUlBWZmJ3S2VJTEdaODRXZG50dXVFMUtHSGZzVERUUnRyd3l3dHEzM01lMFhEU1BHTkxGaW44V3dyQ19RS2dlSXpKZmY2cGNQNE1BSVpVR0ZSVWdwTmZrWU9EbGpSVmZzRm9LWElwOTFMdHJRMm9pVURtTXhaeGxpal9aaW1QWVZRQ0Q5cVF2dWI1bm5CUWY1MTdWSUZzVVpiMDhHeXdWeVhJTVBpc3pjQ25Vamx0TnpnN09lNW1tT3ZnTXRlVlUzNG5UZjVMdldnZ2wwZWQzc2hYdF80VXJBdFcwSEczcEU4NTFSLUpicktVQ0VvQlZ2UkV0MXpTOXBfaFJxdEc2ZGFvZWwzVnduMnBXaXNFV1pmcjlrM1ZrMTlMRzZlc0dFZklUZzZ3RHFvOEZUY2J1Zk5iSE9jVVpLd1hFVHI3RWhsVlZJRXJFX3pHS3Zqc2g1RlZ0bGRxQ1B6YkZkbzY0SEVIMDVZWDc4bWJNYzUxYWxLTWxCbnFkYkNjRXJ0MEdGc1ZyRFhxWEtoczFSRlh1OTFPcERqNWVhbWlxVWo1UjVVcF9MZTFuTE4yZHlqRzVPXy1nVm5FWHhMdEhKV0hNenZjSmFHV3BJbVN0QVk1RENmUENsNEZsZkx6elBIRkhZN1dVRzlwT2UwQmpfTTFCcFpWdk9iWVFlVFhDLWVMTS0tdmszWHBqb2o3dUVQUnM0dHMwQm16RUtfTWxCX1NOOF93cmlUU21yb3pMQlhEQ2diVUZEbXVZZC1LOTFBUF9CUWxxQkRXcDMzNVIzVU9OV2ExdE1aZkZod0VhbFAxYkFNWWdGdVI4OVpyOFVGcw?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-24 17:16",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQYWV2YWN5aUhmVXdRR3lUUlBWZmJ3S2VJTEdaODRXZG50dXVFMUtHSGZzVERUUnRyd3l3dHEzM01lMFhEU1BHTkxGaW44V3dyQ19RS2dlSXpKZmY2cGNQNE1BSVpVR0ZSVWdwTmZrWU9EbGpSVmZzRm9LWElwOTFMdHJRMm9pVURtTXhaeGxpal9aaW1QWVZRQ0Q5cVF2dWI1bm5CUWY1MTdWSUZzVVpiMDhHeXdWeVhJTVBpc3pjQ25Vamx0TnpnN09lNW1tT3ZnTXRlVlUzNG5UZjVMdldnZ2wwZWQzc2hYdF80VXJBdFcwSEczcEU4NTFSLUpicktVQ0VvQlZ2UkV0MXpTOXBfaFJxdEc2ZGFvZWwzVnduMnBXaXNFV1pmcjlrM1ZrMTlMRzZlc0dFZklUZzZ3RHFvOEZUY2J1Zk5iSE9jVVpLd1hFVHI3RWhsVlZJRXJFX3pHS3Zqc2g1RlZ0bGRxQ1B6YkZkbzY0SEVIMDVZWDc4bWJNYzUxYWxLTWxCbnFkYkNjRXJ0MEdGc1ZyRFhxWEtoczFSRlh1OTFPcERqNWVhbWlxVWo1UjVVcF9MZTFuTE4yZHlqRzVPXy1nVm5FWHhMdEhKV0hNenZjSmFHV3BJbVN0QVk1RENmUENsNEZsZkx6elBIRkhZN1dVRzlwT2UwQmpfTTFCcFpWdk9iWVFlVFhDLWVMTS0tdmszWHBqb2o3dUVQUnM0dHMwQm16RUtfTWxCX1NOOF93cmlUU21yb3pMQlhEQ2diVUZEbXVZZC1LOTFBUF9CUWxxQkRXcDMzNVIzVU9OV2ExdE1aZkZod0VhbFAxYkFNWWdGdVI4OVpyOFVGcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "52歲王耀慶才剛爆斬斷25年婚姻...驚見遭「抓姦在床」畫面 怒喊「離就離」展開分家產戰爭",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZURLN2ZPel9kaV90ZWozVmJCbHV1T2hZaWFhd1UtdjVFalhsSmJBU0VGN2hqcWtUbmRIelBpMnlwdUlkYl9TbVRVdFlTRGdXczJBa2lCRkFZNEdJS01hVl9jLVM?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "platform": "新闻参考",
+          "published_at": "12-24 06:55",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZURLN2ZPel9kaV90ZWozVmJCbHV1T2hZaWFhd1UtdjVFalhsSmJBU0VGN2hqcWtUbmRIelBpMnlwdUlkYl9TbVRVdFlTRGdXczJBa2lCRkFZNEdJS01hVl9jLVM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "紫色大麗花 平安夜優酷開播 賈靜雯、陳靖可演相差26歲姊弟戀",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ZWdLbzNOcTA1NjJGVFlSTUVjTVYyYThyRjB6WVpORURrZ0hFdkdPSGhoOTAtanVqNTdfNnNfa2JOTk9KTlhoM1B6ZzdvMVU?oc=5",
+          "source": "品傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-24 15:40",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ZWdLbzNOcTA1NjJGVFlSTUVjTVYyYThyRjB6WVpORURrZ0hFdkdPSGhoOTAtanVqNTdfNnNfa2JOTk9KTlhoM1B6ZzdvMVU?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1"
+    },
+    {
+      "rank": 6,
+      "keyword": "高雄市長",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 89.1,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "賴瑞隆",
+        "陳其邁卸任"
+      ],
+      "started_at": "2026-12-24T20:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.0
+        },
+        {
+          "label": "15:00",
+          "value": 4.6
+        },
+        {
+          "label": "17:00",
+          "value": 4.3
+        },
+        {
+          "label": "19:00",
+          "value": 5.3
+        },
+        {
+          "label": "21:00",
+          "value": 26.2
+        },
+        {
+          "label": "23:00",
+          "value": 40.9
+        },
+        {
+          "label": "01:00",
+          "value": 51.8
+        },
+        {
+          "label": "03:00",
+          "value": 60.9
+        },
+        {
+          "label": "05:00",
+          "value": 68.9
+        },
+        {
+          "label": "07:00",
+          "value": 76.2
+        },
+        {
+          "label": "09:00",
+          "value": 82.9
+        },
+        {
+          "label": "11:00",
+          "value": 89.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "陳其邁卸任感性致詞：感謝市民6年託付 將人生最精采奉獻給高雄",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pOVVZQ3ZfR00zaFVQOExvTGVZMjZEYzFMY2FpZ3pfUnQ3MUZjT214cTR6eHhTZHZOTEdLcUJub2NlZF9jQk5VSjdwcGo5UkNlbTZKT2ZVRGZoUdIBX0FVX3lxTE0zOTAwUFB2M3dnd2o4NGMwbHNyQ3o0WDJCb2Nhc2ZkUy02ZEhLV29ZbXRGY2R4RkZ4N05Xd0hXdzlpTHNYRlBUWnpDek1WTmNMZno5ai1Yb2lNYTlLdXNR?oc=5",
+          "source": "經濟日報",
+          "platform": "新闻参考",
+          "published_at": "12-25 11:02",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pOVVZQ3ZfR00zaFVQOExvTGVZMjZEYzFMY2FpZ3pfUnQ3MUZjT214cTR6eHhTZHZOTEdLcUJub2NlZF9jQk5VSjdwcGo5UkNlbTZKT2ZVRGZoUdIBX0FVX3lxTE0zOTAwUFB2M3dnd2o4NGMwbHNyQ3o0WDJCb2Nhc2ZkUy02ZEhLV29ZbXRGY2R4RkZ4N05Xd0hXdzlpTHNYRlBUWnpDek1WTmNMZno5ai1Yb2lNYTlLdXNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "賴瑞隆就任高雄市長宣示四大願景面對挑戰無蜜月期| 地方",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zTXIwZ0pOTktVY0lHRFh3bF84dzY0MU81aUhKb0RnWDdZbFhzVUQzaHVURS16cDR3T2p3bklGeENIeWxnN0doTVdnVHQxT3pFeFVIdWF1clBmb2xSN0Fr?oc=5",
+          "source": "中央社 CNA",
+          "platform": "新闻参考",
+          "published_at": "12-25 11:01",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zTXIwZ0pOTktVY0lHRFh3bF84dzY0MU81aUhKb0RnWDdZbFhzVUQzaHVURS16cDR3T2p3bklGeENIeWxnN0doTVdnVHQxT3pFeFVIdWF1clBmb2xSN0Fr?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "市長任內最後公開活動！ 陳其邁「聖誕生活節」開金嗓- 政治",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53alYwWTJ5MVAyUmRTczZBV3VPMkVFOE1rZ0dfS1JyUnZtbmZPSnJMbjhnWU5ZN3RfTmt0UHZPeGFVTXpydlRveFI4V2NudDF2VUtXdHp4a3dRMFo5YjIyZkJUeVFkeERpOFFTNHBFS2tsdw?oc=5",
+          "source": "華視新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-25 09:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53alYwWTJ5MVAyUmRTczZBV3VPMkVFOE1rZ0dfS1JyUnZtbmZPSnJMbjhnWU5ZN3RfTmt0UHZPeGFVTXpydlRveFI4V2NudDF2VUtXdHp4a3dRMFo5YjIyZkJUeVFkeERpOFFTNHBFS2tsdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7"
+    },
+    {
+      "rank": 7,
+      "keyword": "母親",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 88.3,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-25T01:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 4.0
+        },
+        {
+          "label": "15:00",
+          "value": 4.6
+        },
+        {
+          "label": "17:00",
+          "value": 4.3
+        },
+        {
+          "label": "19:00",
+          "value": 3.5
+        },
+        {
+          "label": "21:00",
+          "value": 3.4
+        },
+        {
+          "label": "23:00",
+          "value": 4.1
+        },
+        {
+          "label": "01:00",
+          "value": 15.1
+        },
+        {
+          "label": "03:00",
+          "value": 41.1
+        },
+        {
+          "label": "05:00",
+          "value": 56.3
+        },
+        {
+          "label": "07:00",
+          "value": 68.4
+        },
+        {
+          "label": "09:00",
+          "value": 78.9
+        },
+        {
+          "label": "11:00",
+          "value": 88.3
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "83歲母月領2.2萬年金不夠花！女兒賣房送她去養老院 結局好心酸",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdTU2ZGNGRk9CTS05cTYxb0d4Z19IV0JyM20tTlM3YUxBN1hUNlYyNDZBN3E3bHQ4YXBpVkx4bWxneURTMW9ScWdBTmoycGtkQVhrV0dVODFFbE1PNzNz0gFkQVVfeXFMUG5aOW5oS2RXdlIxOGN5Mm1tNkxyVXNDcW5VaFJPVHg3V3BZcDRMbXRZZC1KeTd0WnFYZUdieGhoYU9JcWFaM01hSW1XajBUaUlLV25ZMWEydXNndlZxaVhtSUxYag?oc=5",
+          "source": "自由財經",
+          "platform": "新闻参考",
+          "published_at": "12-24 21:15",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdTU2ZGNGRk9CTS05cTYxb0d4Z19IV0JyM20tTlM3YUxBN1hUNlYyNDZBN3E3bHQ4YXBpVkx4bWxneURTMW9ScWdBTmoycGtkQVhrV0dVODFFbE1PNzNz0gFkQVVfeXFMUG5aOW5oS2RXdlIxOGN5Mm1tNkxyVXNDcW5VaFJPVHg3V3BZcDRMbXRZZC1KeTd0WnFYZUdieGhoYU9JcWFaM01hSW1XajBUaUlLV25ZMWEydXNndlZxaVhtSUxYag?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "薪水帳戶交母親保管+每月給1萬孝親 海軍軍官見戶頭剩662元提告",
+          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWXBsR2FnLTV1Zl9idFJ1dy1xbUQzZHZId3RzMWk1MFRxZ2dlUEZxbl9SaEFqSnBzeUFPVDF0U1ExNlhXTFJIcWZaOVN2cl9hWXJEVTVsa2g1TklSb3R4dlU1T3VYWmk1RWlqcEFvUTZkcGF6cjNrVWpNeTNzX2oxOHNLellRMi02WWJLU2tXNkluQ011Q0d6LUp0MW9tbzR4ekg3N0ZnY0ZmcVV3UGhKTEpTdVRVOURoVVYxTU5pM1VtVnpTWE1SQXAzX3F6aHBEU0hYa1ZubUEwdTlrY1J5U3l3SURpWVpJalF3T3oxMUhxRHFiQjl5eUZOYmplTEFkVV80LVBhYk52V0I1MGp3Y3FzbU9ZMkZ4TFNhak4tNFI1SmNaV3lrbFJPTFZFWjVETlM2ZXlpUGFBcWs4VHFraEh2aFdjUFdMblUtYmN3TmJJOWpFcVh1UHl4eXlnZDZDNDBHWWNSUExuSVFVMmdWa0tfSVhJWTE4R1BmYVRSUE5UVEs1MFBPZHRUN3RLUGswX3lN?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-23 07:05",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWXBsR2FnLTV1Zl9idFJ1dy1xbUQzZHZId3RzMWk1MFRxZ2dlUEZxbl9SaEFqSnBzeUFPVDF0U1ExNlhXTFJIcWZaOVN2cl9hWXJEVTVsa2g1TklSb3R4dlU1T3VYWmk1RWlqcEFvUTZkcGF6cjNrVWpNeTNzX2oxOHNLellRMi02WWJLU2tXNkluQ011Q0d6LUp0MW9tbzR4ekg3N0ZnY0ZmcVV3UGhKTEpTdVRVOURoVVYxTU5pM1VtVnpTWE1SQXAzX3F6aHBEU0hYa1ZubUEwdTlrY1J5U3l3SURpWVpJalF3T3oxMUhxRHFiQjl5eUZOYmplTEFkVV80LVBhYk52V0I1MGp3Y3FzbU9ZMkZ4TFNhak4tNFI1SmNaV3lrbFJPTFZFWjVETlM2ZXlpUGFBcWs4VHFraEh2aFdjUFdMblUtYmN3TmJJOWpFcVh1UHl4eXlnZDZDNDBHWWNSUExuSVFVMmdWa0tfSVhJWTE4R1BmYVRSUE5UVEs1MFBPZHRUN3RLUGswX3lN?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "53歲女年收104萬！為照顧老母放棄20年工作主管拿出1張紙救了她下半生| 世界萬象| 全球",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSUY3VWhqZFpzNnNnZm5EamlORjQwcTRFTTNha3Bxa1hTYmxLeTRZOEYyMTc1cVN5MFNHU3M2OG1YMmpDTmJlejJoN1dkVmNs?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-24 15:25",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSUY3VWhqZFpzNnNnZm5EamlORjQwcTRFTTNha3Bxa1hTYmxLeTRZOEYyMTc1cVN5MFNHU3M2OG1YMmpDTmJlejJoN1dkVmNs?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%AF%8D%E8%A6%AA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%AF%8D%E8%A6%AA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%AF%8D%E8%A6%AA"
+    },
+    {
+      "rank": 8,
+      "keyword": "曾馨瑩",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 85.7,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "郭台銘",
+        "曾馨瑩在平安夜發文感嘆經歷心碎與委屈,且未提及郭台銘的最新相關新聞是什麼?"
+      ],
+      "started_at": "2026-12-24T20:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.9
+        },
+        {
+          "label": "15:00",
+          "value": 4.5
+        },
+        {
+          "label": "17:00",
+          "value": 4.2
+        },
+        {
+          "label": "19:00",
+          "value": 5.1
+        },
+        {
+          "label": "21:00",
+          "value": 20.3
+        },
+        {
+          "label": "23:00",
+          "value": 36.9
+        },
+        {
+          "label": "01:00",
+          "value": 48.2
+        },
+        {
+          "label": "03:00",
+          "value": 57.5
+        },
+        {
+          "label": "05:00",
+          "value": 65.5
+        },
+        {
+          "label": "07:00",
+          "value": 72.8
+        },
+        {
+          "label": "09:00",
+          "value": 79.5
+        },
+        {
+          "label": "11:00",
+          "value": 85.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "曾馨瑩平安夜突吐「心碎、委屈」 全文未提郭台銘：不值得",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMmZtSkxBT1ZIVl85Z1lNdE4wTDlDYjJMUzdIeUNqWkVFdTY0YTJWdEJDM2FUYU9oRzNXYnViVUFHRnBRcXlPQmpHbzcxYmdFbXRhNEc2SUFGazRB0gFiQVVfeXFMTjVVZ0p2QUJLMnFGWVdLQ0lFd3JJam12QWYwWUxWODdNdFdUaDJWSDhGR2Iyb3pLR1FZLTM5dmFzYVpVRXY3ejZ5TmNPRkRodk5PRmU4eVlROG9wVEVCUVkzM3c?oc=5",
+          "source": "自由娛樂",
+          "platform": "新闻参考",
+          "published_at": "12-24 19:16",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMmZtSkxBT1ZIVl85Z1lNdE4wTDlDYjJMUzdIeUNqWkVFdTY0YTJWdEJDM2FUYU9oRzNXYnViVUFHRnBRcXlPQmpHbzcxYmdFbXRhNEc2SUFGazRB0gFiQVVfeXFMTjVVZ0p2QUJLMnFGWVdLQ0lFd3JJam12QWYwWUxWODdNdFdUaDJWSDhGR2Iyb3pLR1FZLTM5dmFzYVpVRXY3ejZ5TmNPRkRodk5PRmU4eVlROG9wVEVCUVkzM3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "曾馨瑩揮別郭台銘「女球友」緋聞！一身紅重返高爾夫球場 揪姐妹組「香檳隊」",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBncVNjaExFWDBVSnYteUxtdVpKQkVBQm52SmRBSWdZR2h1MUo4cXRsa3M1V1VvZGUwYUdKZnB3Z3BiT1VkQy1tU3d5NA?oc=5",
+          "source": "FTNN 新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-22 10:43",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBncVNjaExFWDBVSnYteUxtdVpKQkVBQm52SmRBSWdZR2h1MUo4cXRsa3M1V1VvZGUwYUdKZnB3Z3BiT1VkQy1tU3d5NA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "「曾經以為真心可以換來真心」 曾馨瑩平安夜吐心聲：不是所有相遇都能走到最後",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTDB5aHFwT3d2MGU2WXplQi0tM1luaHl2MWxUTVBuSnN5MkZKWFFsbG9UYTZIYkIwd1Z6R1V5aFRlYUNJYlBsQnhSanZVMGUtUzFmUFZYc1YzdXc?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "platform": "新闻参考",
+          "published_at": "12-24 22:05",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTDB5aHFwT3d2MGU2WXplQi0tM1luaHl2MWxUTVBuSnN5MkZKWFFsbG9UYTZIYkIwd1Z6R1V5aFRlYUNJYlBsQnhSanZVMGUtUzFmUFZYc1YzdXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%9B%BE%E9%A6%A8%E7%91%A9",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9B%BE%E9%A6%A8%E7%91%A9",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9B%BE%E9%A6%A8%E7%91%A9"
+    },
+    {
+      "rank": 9,
+      "keyword": "快 閃 記憶 體",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 83.9,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [
+        "快閃記憶體"
+      ],
+      "started_at": "2026-12-24T19:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.8
+        },
+        {
+          "label": "15:00",
+          "value": 4.4
+        },
+        {
+          "label": "17:00",
+          "value": 4.1
+        },
+        {
+          "label": "19:00",
+          "value": 8.1
+        },
+        {
+          "label": "21:00",
+          "value": 30.4
+        },
+        {
+          "label": "23:00",
+          "value": 42.0
+        },
+        {
+          "label": "01:00",
+          "value": 51.1
+        },
+        {
+          "label": "03:00",
+          "value": 59.0
+        },
+        {
+          "label": "05:00",
+          "value": 66.0
+        },
+        {
+          "label": "07:00",
+          "value": 72.4
+        },
+        {
+          "label": "09:00",
+          "value": 78.3
+        },
+        {
+          "label": "11:00",
+          "value": 83.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "快閃記憶體價跳水 華強北部分現貨跌回一年多前水準 不利旺宏、群聯等",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNmFkZmxuYm0wSWNrSXdFVDI5cDNaT1lnTmVjaDZiVjNhaU5mUnlfdFBhNnBSZGhCRC1KeUpPRDhBd3BOMHJfVXZfTHItM2UwaHpMejE3S25QZ9IBX0FVX3lxTE1vcGh0MGVLaU1FbVBXSHlkV3hadmNPdmhvSTBiUnlxRXpaZU9CR3V6OTlQWllEOFBBbWw2c0ZjZ0t3LTlfdndYNkJoT2tVZ0YwT19wYnh3cUZ1cFFHUEZV?oc=5",
+          "source": "經濟日報",
+          "platform": "新闻参考",
+          "published_at": "12-24 16:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNmFkZmxuYm0wSWNrSXdFVDI5cDNaT1lnTmVjaDZiVjNhaU5mUnlfdFBhNnBSZGhCRC1KeUpPRDhBd3BOMHJfVXZfTHItM2UwaHpMejE3S25QZ9IBX0FVX3lxTE1vcGh0MGVLaU1FbVBXSHlkV3hadmNPdmhvSTBiUnlxRXpaZU9CR3V6OTlQWllEOFBBbWw2c0ZjZ0t3LTlfdndYNkJoT2tVZ0YwT19wYnh3cUZ1cFFHUEZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "AI 需求激增 NOR Flash 價格飆漲、創史高",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnhMVldFbGtDdFM0S0l0ZlJhUXZYYmFRS3NkNEJKMDdXTEszaTg0dmpsRjJrOUZTaVdaNWF4UzBvYUkxZHF2d2o5eFlmUkdfbHRMalRycGltT2pnQzQ5d0FrbGFZTS1vdlJSbTRJYk0tU3ZHbVpTYnJKV1kyLVpiM1NwR05MbWM?oc=5",
+          "source": "TechNews 科技新報",
+          "platform": "新闻参考",
+          "published_at": "12-24 11:11",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnhMVldFbGtDdFM0S0l0ZlJhUXZYYmFRS3NkNEJKMDdXTEszaTg0dmpsRjJrOUZTaVdaNWF4UzBvYUkxZHF2d2o5eFlmUkdfbHRMalRycGltT2pnQzQ5d0FrbGFZTS1vdlJSbTRJYk0tU3ZHbVpTYnJKV1kyLVpiM1NwR05MbWM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "三星首款500層以上NAND快閃記憶體誕生！容量大增50%、成本直降33%",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlptZlRrR2lDR05OdlNhNUo4bE9vUHRSZFNYTWNFSmNROGluV2R6RDBjZGljRlZoTTNOSUNIaVE0elNobWlHdGZIQXd0T1ZxMzc1X3RsLTNtZklzVnZnVi1fa2YxZGNZVDhMUlZpVkJqNFM1ZTNDSENjOHhJb3dESG5uUDFwMlRXeHJleWN0REEzVmtPdzJpYQ?oc=5",
+          "source": "T客邦",
+          "platform": "新闻参考",
+          "published_at": "12-24 09:30",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlptZlRrR2lDR05OdlNhNUo4bE9vUHRSZFNYTWNFSmNROGluV2R6RDBjZGljRlZoTTNOSUNIaVE0elNobWlHdGZIQXd0T1ZxMzc1X3RsLTNtZklzVnZnVi1fa2YxZGNZVDhMUlZpVkJqNFM1ZTNDSENjOHhJb3dESG5uUDFwMlRXeHJleWN0REEzVmtPdzJpYQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%BF%AB%20%E9%96%83%20%E8%A8%98%E6%86%B6%20%E9%AB%94",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BF%AB%20%E9%96%83%20%E8%A8%98%E6%86%B6%20%E9%AB%94",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%BF%AB%20%E9%96%83%20%E8%A8%98%E6%86%B6%20%E9%AB%94"
+    },
+    {
+      "rank": 10,
+      "keyword": "管 中 閔",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 81.9,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "管中閔"
+      ],
+      "started_at": "2026-12-25T07:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.7
+        },
+        {
+          "label": "15:00",
+          "value": 4.3
+        },
+        {
+          "label": "17:00",
+          "value": 4.0
+        },
+        {
+          "label": "19:00",
+          "value": 3.3
+        },
+        {
+          "label": "21:00",
+          "value": 3.2
+        },
+        {
+          "label": "23:00",
+          "value": 3.8
+        },
+        {
+          "label": "01:00",
+          "value": 4.3
+        },
+        {
+          "label": "03:00",
+          "value": 3.9
+        },
+        {
+          "label": "05:00",
+          "value": 3.2
+        },
+        {
+          "label": "07:00",
+          "value": 4.9
+        },
+        {
+          "label": "09:00",
+          "value": 56.6
+        },
+        {
+          "label": "11:00",
+          "value": 81.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "為何管中閔、柯文哲會被搞？沈政男：威脅到“四合一綠色怪獸”",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uMTNPN2c0SW9ETUhPeE1wTmpGOUVrbjZ2RzFsZHhUWjdQRGU0MUN0c2Jua0NRUVV2VEhtdklkWjdUQm1xd0ZxR2JGSnh1LUpyaEwyeHBMTVZjTF9RWExfZi1n?oc=5",
+          "source": "中國評論新聞",
+          "platform": "新闻参考",
+          "published_at": "12-25 01:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uMTNPN2c0SW9ETUhPeE1wTmpGOUVrbjZ2RzFsZHhUWjdQRGU0MUN0c2Jua0NRUVV2VEhtdklkWjdUQm1xd0ZxR2JGSnh1LUpyaEwyeHBMTVZjTF9RWExfZi1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "中午來開匯／讚管中閔是正副總統好人選 張啓楷：可以扮演如蕭萬長角色",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQRHU4R2ZoR280dVBUdFpCdW1Sa19pLTI2V2FVR3B4bnpiRHVaUVhfSk4wb0FzLUo4NGtNLUxOSTRuNDJ0bDdjc0M3OXpDMmt0d2dGZGRfbjVHN3hOZmZGY1dXc0k2N1l5SXdEQm01dlo4Z1U1S1VYOWFySUpkLUpPTDVoXzd4TXVaVkVMcTNIYVp4M0Vta2xzUjdveVFoUzRxWWo1V0RGLVZnQldiVWNHT3JEVUFJbkJGbE4zZUp6TXhQTHdKSExPMXpERHZLYUxmNVFRWHF3OVZZOFY5V3J5MVd5c3p0RDJDWVNFZzRkUmJaNjVIUjB6V281X00wU1BuZk5nSWh0aHRFMGdqREppVnE5LTZjNk16WXcyTVV5MGpfVzRYT0laYW9Id0dYWFdrQlQ3eURxZ3FTQ1pyMWpsXzJ6VDNMc213TUdqQTRqRE9QNG9SellIaUVKWlg2a2Z3N25QbGdaWmFoN2hTa1o1VzlJal9hR1V0R0ZvNVJ2YVBiQzNqS1AxYU5sRjlHdEthX2c2TXRYZUFVcWJrNWdvVjI1cWQ3dTNJZU1QTExEQUcwMXluMldvSVRJYzZrZ00?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-23 14:02",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQRHU4R2ZoR280dVBUdFpCdW1Sa19pLTI2V2FVR3B4bnpiRHVaUVhfSk4wb0FzLUo4NGtNLUxOSTRuNDJ0bDdjc0M3OXpDMmt0d2dGZGRfbjVHN3hOZmZGY1dXc0k2N1l5SXdEQm01dlo4Z1U1S1VYOWFySUpkLUpPTDVoXzd4TXVaVkVMcTNIYVp4M0Vta2xzUjdveVFoUzRxWWo1V0RGLVZnQldiVWNHT3JEVUFJbkJGbE4zZUp6TXhQTHdKSExPMXpERHZLYUxmNVFRWHF3OVZZOFY5V3J5MVd5c3p0RDJDWVNFZzRkUmJaNjVIUjB6V281X00wU1BuZk5nSWh0aHRFMGdqREppVnE5LTZjNk16WXcyTVV5MGpfVzRYT0laYW9Id0dYWFdrQlQ3eURxZ3FTQ1pyMWpsXzJ6VDNMc213TUdqQTRqRE9QNG9SellIaUVKWlg2a2Z3N25QbGdaWmFoN2hTa1o1VzlJal9hR1V0R0ZvNVJ2YVBiQzNqS1AxYU5sRjlHdEthX2c2TXRYZUFVcWJrNWdvVjI1cWQ3dTNJZU1QTExEQUcwMXluMldvSVRJYzZrZ00?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "自由開講》從沈伯洋到管中閔：政治監督應有同一把尺",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVFNuVkhMMFNKcy1EZ3ZvaU5jT0MxclRaRzZpLVA5ZmpSVEt4cjdkbjVuM2FhdEl3Q0xfY3NjcTcyUHNCSXdZSFJvYW9kNkxaa0Z0OEo0cU5vMGVVTzVkSjVn0gFnQVVfeXFMUGY5VUtpR2NzSUUwRmtFRmR0V3hVQzZLRk9XVVRXV3ZoS3hCNE5RbFN3ZXltRW1wOUd2Qjk0WWtSRVZtUGUxbi1XWmxmMzZSb3dBN1BxblBVektmLTZxbzZXX1VzTmJtaw?oc=5",
+          "source": "自由評論網",
+          "platform": "新闻参考",
+          "published_at": "12-22 17:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVFNuVkhMMFNKcy1EZ3ZvaU5jT0MxclRaRzZpLVA5ZmpSVEt4cjdkbjVuM2FhdEl3Q0xfY3NjcTcyUHNCSXdZSFJvYW9kNkxaa0Z0OEo0cU5vMGVVTzVkSjVn0gFnQVVfeXFMUGY5VUtpR2NzSUUwRmtFRmR0V3hVQzZLRk9XVVRXV3ZoS3hCNE5RbFN3ZXltRW1wOUd2Qjk0WWtSRVZtUGUxbi1XWmxmMzZSb3dBN1BxblBVektmLTZxbzZXX1VzTmJtaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%AE%A1%20%E4%B8%AD%20%E9%96%94",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%AE%A1%20%E4%B8%AD%20%E9%96%94",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%AE%A1%20%E4%B8%AD%20%E9%96%94"
+    },
+    {
+      "rank": 11,
+      "keyword": "李稻葵",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 80.0,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-24T23:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.6
+        },
+        {
+          "label": "15:00",
+          "value": 4.2
+        },
+        {
+          "label": "17:00",
+          "value": 3.9
+        },
+        {
+          "label": "19:00",
+          "value": 3.2
+        },
+        {
+          "label": "21:00",
+          "value": 3.1
+        },
+        {
+          "label": "23:00",
+          "value": 4.8
+        },
+        {
+          "label": "01:00",
+          "value": 32.1
+        },
+        {
+          "label": "03:00",
+          "value": 45.4
+        },
+        {
+          "label": "05:00",
+          "value": 55.9
+        },
+        {
+          "label": "07:00",
+          "value": 64.8
+        },
+        {
+          "label": "09:00",
+          "value": 72.7
+        },
+        {
+          "label": "11:00",
+          "value": 80.0
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOFdUMFhiWUFjV3FDYlcwV0RTT0lWcVRkQVRPVjRhRDBMWWl3T2FvTG5DVjVON3c0OVpKNlVPZXRWMVQzMTZ1YzJCclZPMU11NDVnTlpLYWdFSFFSdVZuVVhn0gFnQVVfeXFMUDF6bGZCb1g5a0QwalZ0X243aC1saEZXaFNSTGpDd2otQUNiRzZvQ1JWaXFxQms4ai1JdjVZUlFPNnBJbTBOMGZPVmJQQV9QYUxsSGlrSXllOW9vZEM2STdCVGhYOWljTQ?oc=5",
+          "source": "世界新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-24 18:30",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOFdUMFhiWUFjV3FDYlcwV0RTT0lWcVRkQVRPVjRhRDBMWWl3T2FvTG5DVjVON3c0OVpKNlVPZXRWMVQzMTZ1YzJCclZPMU11NDVnTlpLYWdFSFFSdVZuVVhn0gFnQVVfeXFMUDF6bGZCb1g5a0QwalZ0X243aC1saEZXaFNSTGpDd2otQUNiRzZvQ1JWaXFxQms4ai1JdjVZUlFPNnBJbTBOMGZPVmJQQV9QYUxsSGlrSXllOW9vZEM2STdCVGhYOWljTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "清華教授李稻葵：財富自由要20倍家庭年開支，中國多數人一生難達",
+          "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOU2YxMUp2MG42emZndFNYUzdIcXBHbm5uLThDN2oxYi1weUROVlZ3TkRMVWI1TWlFU2tONFBRU0lzbDg5WVJ4SmhZdTNjQkZ5SlJmWEh0ek15TkJpM3lQQnhZa2xxb0dtSkRBblVraXVTTklkd2dKX0k1dW16Mi0wMkpzWS00MkxCOHlQVHZHYmZMd0dBUUxvNTlCR3RTTFgtOWtMOTI5WlZfM1AtUC04RnFPZTNYdWs5UmxVSjFrbkFqblM5OTRTclUwUG5EelJEX2hocWZ2cjNLRHlNNVVuZ0xMZkJPWXR6RTc4MGpZRDRSd2o1NDc2YzM2ckc1ZUk5eWJPRVBoVDd5LWFQeC1GajN1YkdzWl94aXIyazdvcmtZdmdRcWVCYlFUeXdZd253WHFPNUlhVDNfZkJVSU9RaGtaTk9oWFYtazZWR2tVV1QzcUtLenpaelozaEUxN2l4WjNCUDJuMnY1NWItY3pFOU1qdHhEaEpjNTluN1hnOXprdjQtMmliMm43Y0FhUmJQS2NBbVdrOUFGUndBcjM0Q0JqVzNlaW5ueXVvV0wzUG5iODBULUhkeklxeWlMcnc?oc=5",
+          "source": "香港01",
+          "platform": "新闻参考",
+          "published_at": "12-24 16:12",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOU2YxMUp2MG42emZndFNYUzdIcXBHbm5uLThDN2oxYi1weUROVlZ3TkRMVWI1TWlFU2tONFBRU0lzbDg5WVJ4SmhZdTNjQkZ5SlJmWEh0ek15TkJpM3lQQnhZa2xxb0dtSkRBblVraXVTTklkd2dKX0k1dW16Mi0wMkpzWS00MkxCOHlQVHZHYmZMd0dBUUxvNTlCR3RTTFgtOWtMOTI5WlZfM1AtUC04RnFPZTNYdWs5UmxVSjFrbkFqblM5OTRTclUwUG5EelJEX2hocWZ2cjNLRHlNNVVuZ0xMZkJPWXR6RTc4MGpZRDRSd2o1NDc2YzM2ckc1ZUk5eWJPRVBoVDd5LWFQeC1GajN1YkdzWl94aXIyazdvcmtZdmdRcWVCYlFUeXdZd253WHFPNUlhVDNfZkJVSU9RaGtaTk9oWFYtazZWR2tVV1QzcUtLenpaelozaEUxN2l4WjNCUDJuMnY1NWItY3pFOU1qdHhEaEpjNTluN1hnOXprdjQtMmliMm43Y0FhUmJQS2NBbVdrOUFGUndBcjM0Q0JqVzNlaW5ueXVvV0wzUG5iODBULUhkeklxeWlMcnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "財富自由一生難求？陸教授曝四點原因：九成人一輩子難實現",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YWjVLOUZxNVV1LXdEMUxOejBKcmIxRURKeE40eVJKSzVpbVdiNU5uYXdpSjB5UmxWa2FnMUx3YWFkaDFOVktFSERETmtKc3RWTTdDQ1VGVGdnM3FTZFFHMXU2UFJpeFhzNzlXeWx3?oc=5",
+          "source": "中時新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-25 11:17",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YWjVLOUZxNVV1LXdEMUxOejBKcmIxRURKeE40eVJKSzVpbVdiNU5uYXdpSjB5UmxWa2FnMUx3YWFkaDFOVktFSERETmtKc3RWTTdDQ1VGVGdnM3FTZFFHMXU2UFJpeFhzNzlXeWx3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E7%A8%BB%E8%91%B5",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E7%A8%BB%E8%91%B5",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%9D%8E%E7%A8%BB%E8%91%B5"
+    },
+    {
+      "rank": 12,
+      "keyword": "何欣純",
+      "volume": 1000,
+      "growth_pct": 400,
+      "composite_score": 79.4,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "何欣纯",
+        "台中市長"
+      ],
+      "started_at": "2026-12-25T07:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 9.5
+        },
+        {
+          "label": "15:00",
+          "value": 11.0
+        },
+        {
+          "label": "17:00",
+          "value": 10.3
+        },
+        {
+          "label": "19:00",
+          "value": 8.5
+        },
+        {
+          "label": "21:00",
+          "value": 8.2
+        },
+        {
+          "label": "23:00",
+          "value": 9.9
+        },
+        {
+          "label": "01:00",
+          "value": 11.1
+        },
+        {
+          "label": "03:00",
+          "value": 10.0
+        },
+        {
+          "label": "05:00",
+          "value": 8.3
+        },
+        {
+          "label": "07:00",
+          "value": 19.1
+        },
+        {
+          "label": "09:00",
+          "value": 53.0
+        },
+        {
+          "label": "11:00",
+          "value": 79.4
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "台中就職典禮卡司超狂！何欣純「政界第一任老闆」現身力挺 | 政治快訊 | 要聞",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kSXRXVDlXR09fME9UY1d0dXc5S2xGUEVXaU50eVJlZFluODJhelp5SGVwVE4wQTgzeFJEWmZWR3BZd0tWVXN3TU5FSXY?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-24 16:09",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kSXRXVDlXR09fME9UY1d0dXc5S2xGUEVXaU50eVJlZFluODJhelp5SGVwVE4wQTgzeFJEWmZWR3BZd0tWVXN3TU5FSXY?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "不實爆料？黃國昌驚爆綠開「2職位」換台中議長 何欣純陣營回擊了",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RV0tjMEJmQk8yZng1V0w4VTdiSnV3akNpTzhHSUxsRkhBWFJITDEtbTJsNUw0c3lyLWJ6Z3lSN2QtM3R6ZmlsdzFpTjVKRUFGNDY3bWo1aGtBSWk4bjhoNg?oc=5",
+          "source": "民視新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-23 10:55",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RV0tjMEJmQk8yZng1V0w4VTdiSnV3akNpTzhHSUxsRkhBWFJITDEtbTJsNUw0c3lyLWJ6Z3lSN2QtM3R6ZmlsdzFpTjVKRUFGNDY3bWo1aGtBSWk4bjhoNg?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "影／何欣純宣示三大施政準則 行動、溫度、創新打造新台中",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZXNYOUVGYnRlaS1JMHR5eEZjVmxiNkF4TEFVemZSWkNYNFBEbW91Y3ZfUG8yX1lrMmZEWE1jNlhFRFJYWC1tNUI4Vkw2SUtYYUJ0ZnZ30gFWQVVfeXFMTk9na0xVWUZNYmlQRnBweUlrbUNnMVRyaDlLdExQRS1vbVJqODNZNzBhdFBUTkxsaGlhUXRFcTZSZlVEdmwtZ3E0NTJuX1dEcHJtM0xsN0E?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-25 11:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZXNYOUVGYnRlaS1JMHR5eEZjVmxiNkF4TEFVemZSWkNYNFBEbW91Y3ZfUG8yX1lrMmZEWE1jNlhFRFJYWC1tNUI4Vkw2SUtYYUJ0ZnZ30gFWQVVfeXFMTk9na0xVWUZNYmlQRnBweUlrbUNnMVRyaDlLdExQRS1vbVJqODNZNzBhdFBUTkxsaGlhUXRFcTZSZlVEdmwtZ3E0NTJuX1dEcHJtM0xsN0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%BD%95%E6%AC%A3%E7%B4%94",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E4%BD%95%E6%AC%A3%E7%B4%94"
+    },
+    {
+      "rank": 13,
+      "keyword": "短劇",
+      "volume": 2000,
+      "growth_pct": 900,
+      "composite_score": 77.5,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [],
+      "started_at": "2026-12-24T20:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 3.5
+        },
+        {
+          "label": "15:00",
+          "value": 4.0
+        },
+        {
+          "label": "17:00",
+          "value": 3.8
+        },
+        {
+          "label": "19:00",
+          "value": 4.6
+        },
+        {
+          "label": "21:00",
+          "value": 22.8
+        },
+        {
+          "label": "23:00",
+          "value": 35.6
+        },
+        {
+          "label": "01:00",
+          "value": 45.1
+        },
+        {
+          "label": "03:00",
+          "value": 53.0
+        },
+        {
+          "label": "05:00",
+          "value": 59.9
+        },
+        {
+          "label": "07:00",
+          "value": 66.2
+        },
+        {
+          "label": "09:00",
+          "value": 72.1
+        },
+        {
+          "label": "11:00",
+          "value": 77.5
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "AI短劇熱潮變「韭菜」？跨界老闆慘虧解散 苦主自嘲：原來大家都在虧",
+          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNV0x3eUs5aFdPemNNN045ZDNtZ2xacnp6X3FUa3hXTzNvMmpMQURNay1ONGNobWNhdGNKaGV5VkdVSnZ3NFhINEhLOVgwY3FNNWF3SnlyWXBCSW1OM21yekM1SVAtZ01rWDJuaHZubi1OZ0N1eDFlbm1oZjBGTGFjTm9TcGpLcnZEZnBkSFhqa0hDclc4d1E2cmtITlMwdzN3M2FualFaQVpXQWRfTGhIZ20tMUFPTGlZYTZpNjFueVQ5V3FDLW0tSk9jMFpQV0FLTVU5dnNYRTVEZDZIZzRTU1Q1c09PVm0xei1wZ3dDangxNVpCQkVhTmp1dUpMbndhLVgyU2QwOFcyMmFrUnlmVHVtcUxiZWxXQmdwTm5HbTBvejBvVklaVTZYMWE1b2k3UWhVSEJpMWh6Wkxvem9IN0Y2Y2NSbGRFV0hvTGoxY24zNDlGZ2t5VHVXWDUtZE5WX1lpck5uTkVVTWFkUS1nOHVSSzE0Ym0tVkRoZHRGbEdXYkYwNjlEYzVCcGtuNG5CNFBn?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-25 08:44",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNV0x3eUs5aFdPemNNN045ZDNtZ2xacnp6X3FUa3hXTzNvMmpMQURNay1ONGNobWNhdGNKaGV5VkdVSnZ3NFhINEhLOVgwY3FNNWF3SnlyWXBCSW1OM21yekM1SVAtZ01rWDJuaHZubi1OZ0N1eDFlbm1oZjBGTGFjTm9TcGpLcnZEZnBkSFhqa0hDclc4d1E2cmtITlMwdzN3M2FualFaQVpXQWRfTGhIZ20tMUFPTGlZYTZpNjFueVQ5V3FDLW0tSk9jMFpQV0FLTVU5dnNYRTVEZDZIZzRTU1Q1c09PVm0xei1wZ3dDangxNVpCQkVhTmp1dUpMbndhLVgyU2QwOFcyMmFrUnlmVHVtcUxiZWxXQmdwTm5HbTBvejBvVklaVTZYMWE1b2k3UWhVSEJpMWh6Wkxvem9IN0Y2Y2NSbGRFV0hvTGoxY24zNDlGZ2t5VHVXWDUtZE5WX1lpck5uTkVVTWFkUS1nOHVSSzE0Ym0tVkRoZHRGbEdXYkYwNjlEYzVCcGtuNG5CNFBn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        },
+        {
+          "title": "中國十大流行語：China+、短劇、手搓，累了來句「愛你老己」",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1Z2hwT2lfY0JsREY1RXBNQl9YOFY4QTdVU2RmNmMyUUx0Mm8tTFlfZDRWb2ZzSVlPY2VhNlVKbnY4alJrUFN1dkRnTGZUUQ?oc=5",
+          "source": "遠見雜誌",
+          "platform": "新闻参考",
+          "published_at": "12-23 14:58",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1Z2hwT2lfY0JsREY1RXBNQl9YOFY4QTdVU2RmNmMyUUx0Mm8tTFlfZDRWb2ZzSVlPY2VhNlVKbnY4alJrUFN1dkRnTGZUUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "全球微短劇年吸金 110 億美元 AI 生成內容成新威脅",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVJOLXVRUTdTdi1PREdrLUtOR3VNakFyYkExYlBmVnVmSWNGblcyMHFjMHVtclE3bE50Q3dFN1EyODYwRDN1ckZfQXFJU29zajMweEpGUUlydlJLdnVJQkJ6SmdJUmlJYS11U3J4TUVFdm9pbGFlaXBFWndLRFhIX2VRand3UjNPaWVGbw?oc=5",
+          "source": "PChome Online 新聞",
+          "platform": "新闻参考",
+          "published_at": "12-25 01:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVJOLXVRUTdTdi1PREdrLUtOR3VNakFyYkExYlBmVnVmSWNGblcyMHFjMHVtclE3bE50Q3dFN1EyODYwRDN1ckZfQXFJU29zajMweEpGUUlydlJLdnVJQkJ6SmdJUmlJYS11U3J4TUVFdm9pbGFlaXBFWndLRFhIX2VRand3UjNPaWVGbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%9F%AD%E5%8A%87",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%9F%AD%E5%8A%87",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%9F%AD%E5%8A%87"
+    },
+    {
+      "rank": 14,
+      "keyword": "7-11福袋",
+      "volume": 2000,
+      "growth_pct": 400,
+      "composite_score": 75.9,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "711福袋",
+        "7 11 福袋 2027"
+      ],
+      "started_at": "2026-12-24T12:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 17.8
+        },
+        {
+          "label": "15:00",
+          "value": 25.3
+        },
+        {
+          "label": "17:00",
+          "value": 31.6
+        },
+        {
+          "label": "19:00",
+          "value": 37.4
+        },
+        {
+          "label": "21:00",
+          "value": 42.9
+        },
+        {
+          "label": "23:00",
+          "value": 48.1
+        },
+        {
+          "label": "01:00",
+          "value": 53.0
+        },
+        {
+          "label": "03:00",
+          "value": 57.9
+        },
+        {
+          "label": "05:00",
+          "value": 62.5
+        },
+        {
+          "label": "07:00",
+          "value": 67.1
+        },
+        {
+          "label": "09:00",
+          "value": 71.5
+        },
+        {
+          "label": "11:00",
+          "value": 75.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "7-11福袋2027搶先看！KITTY、布丁狗、史努比等13大肖像新年福袋，8種價格140款一次看",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95VWh2UFdJdU1wQkxZelJObjVvUGxzZzFsYWo1MEpXRWJjUVAxU2pPakFRY2dQVmZMbFoxQlZMS21EOFpDUFJyMzNmclHSAVJBVV95cUxNMmNKaFlsdEhLQ2NiTGhKakNBZzlvWThZQ2VzMFdnbUdTUC13SHR3N0lhSDdUY2d6UEQweUg1T25CbjN5S2dXVThVQmlYWnBNb3VB?oc=5",
+          "source": "BEAUTY美人圈",
+          "platform": "新闻参考",
+          "published_at": "12-24 16:50",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95VWh2UFdJdU1wQkxZelJObjVvUGxzZzFsYWo1MEpXRWJjUVAxU2pPakFRY2dQVmZMbFoxQlZMS21EOFpDUFJyMzNmclHSAVJBVV95cUxNMmNKaFlsdEhLQ2NiTGhKakNBZzlvWThZQ2VzMFdnbUdTUC13SHR3N0lhSDdUY2d6UEQweUg1T25CbjN5S2dXVThVQmlYWnBNb3VB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "7-ELEVEN羊年福袋來了！499元拚抽300萬0050投資金、特斯拉、金磚開賣時間曝光- 產業",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HSEozbXRmVlR6S3pNejVxMXJjYUhFOXdCUnFCM1FDUkZFUXVQUEZWc25NaVBFMmdZaDBSZ3k5M21xclJ6NUIwRDBUdTVvbWZBcmwxS0R4VDRVSEQ2eUpn?oc=5",
+          "source": "工商時報",
+          "platform": "新闻参考",
+          "published_at": "12-22 11:16",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HSEozbXRmVlR6S3pNejVxMXJjYUhFOXdCUnFCM1FDUkZFUXVQUEZWc25NaVBFMmdZaDBSZ3k5M21xclJ6NUIwRDBUdTVvbWZBcmwxS0R4VDRVSEQ2eUpn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "2027「7-11新年福袋」1/6開搶！必收Hello Kitty聯名黃金，大獎抽300萬元投資金",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UXVsZnI3clNtS29FdUxvU080aHZ4ZGZIZjZCZ0txeVNISU96OFRzd3JtUE9WSjd3OHZ5a09oNjZ0YjY5MnZsdVQ4Uzg2blBvQzBZdDFxMl9WdWJTcS1FYWFkUGRBbDI2WDU1TnI2YmxEN2U2UlMw?oc=5",
+          "source": "ELLE",
+          "platform": "新闻参考",
+          "published_at": "12-25 01:18",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UXVsZnI3clNtS29FdUxvU080aHZ4ZGZIZjZCZ0txeVNISU96OFRzd3JtUE9WSjd3OHZ5a09oNjZ0YjY5MnZsdVQ4Uzg2blBvQzBZdDFxMl9WdWJTcS1FYWFkUGRBbDI2WDU1TnI2YmxEN2U2UlMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:38+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=7-11%E7%A6%8F%E8%A2%8B",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=7-11%E7%A6%8F%E8%A2%8B",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=7-11%E7%A6%8F%E8%A2%8B"
+    },
+    {
+      "rank": 15,
+      "keyword": "中職會長",
+      "volume": 1000,
+      "growth_pct": 600,
+      "composite_score": 73.7,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [
+        "蔡其昌"
+      ],
+      "started_at": "2026-12-24T22:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "13:00",
+          "value": 8.8
+        },
+        {
+          "label": "15:00",
+          "value": 10.2
+        },
+        {
+          "label": "17:00",
+          "value": 9.6
+        },
+        {
+          "label": "19:00",
+          "value": 7.9
+        },
+        {
+          "label": "21:00",
+          "value": 11.8
+        },
+        {
+          "label": "23:00",
+          "value": 19.4
+        },
+        {
+          "label": "01:00",
+          "value": 31.0
+        },
+        {
+          "label": "03:00",
+          "value": 40.8
+        },
+        {
+          "label": "05:00",
+          "value": 49.7
+        },
+        {
+          "label": "07:00",
+          "value": 58.1
+        },
+        {
+          "label": "09:00",
+          "value": 66.1
+        },
+        {
+          "label": "11:00",
+          "value": 73.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "接棒蔡其昌？傳沈伯洋有意出任中職會長 沈辦揭2大目標",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYjk0cHZTdmtNaE00LUpMckotWmNOTHItUkt0S1dqbDM2S2FHSFdSNzVTY0o3QTFpdEpSOUVxRFI4Mmdralk1ZksxcC1NaUkzYTZBajBqRl9NVFpFbXJ1UEVVejUzNXpNVVHSAW9BVV95cUxORGtYelBUTG9qaHpsSEtPbDFfQTRkSkU1OE1LM2VkU2QzZEN0ZjJqaTYwck51Ykh0eVpxQk12eTlWbkxPZkZBdEJuVENQeG8yeWtqY1JzNzJ1QkFRUmpHa3BXM28wVHVUdXluVUdGWlk?oc=5",
+          "source": "自由時報",
+          "platform": "新闻参考",
+          "published_at": "12-24 23:06",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYjk0cHZTdmtNaE00LUpMckotWmNOTHItUkt0S1dqbDM2S2FHSFdSNzVTY0o3QTFpdEpSOUVxRFI4Mmdralk1ZksxcC1NaUkzYTZBajBqRl9NVFpFbXJ1UEVVejUzNXpNVVHSAW9BVV95cUxORGtYelBUTG9qaHpsSEtPbDFfQTRkSkU1OE1LM2VkU2QzZEN0ZjJqaTYwck51Ykh0eVpxQk12eTlWbkxPZkZBdEJuVENQeG8yeWtqY1JzNzJ1QkFRUmpHa3BXM28wVHVUdXluVUdGWlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "【獨家】台鋼勸進沈伯洋接中職會長 看準「洋流」壯大棒運",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRGlyVU4tRGxRSFVVckNodFFyQXJMZjRDa3p0NFRIT2psV2M5dDB5MktfdnVMYUtHUlRtR2x6amZ6aTFWUmtqaFlqT2dqQjJBVV92Vm01cW4wNHNlaTg4U1B4djBhZw?oc=5",
+          "source": "上報Up Media",
+          "platform": "新闻参考",
+          "published_at": "12-24 23:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRGlyVU4tRGxRSFVVckNodFFyQXJMZjRDa3p0NFRIT2psV2M5dDB5MktfdnVMYUtHUlRtR2x6amZ6aTFWUmtqaFlqT2dqQjJBVV92Vm01cW4wNHNlaTg4U1B4djBhZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        },
+        {
+          "title": "「年輕超新星」接中職會長？蔡其昌表態了 親曝選上條件",
+          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM0JzYnBYU2RaMS0tdmM2a3Z6UjAxTDFGWkJ0NGhSNFZvTmwxdE1LM1FwUnc5dU90U09hZzcxc0R5eEtSY2F1R1JtOE1HbmJvTTY5NS1YQlpkSko2WXg0RkRTc3ZERF8wSzBGSmtGS3BnQ0tOeFdDellOQjhhV2ZfbzZUMVV5bXZUaWNPR3puaVBLb1hiN0kzN0FPQncwMGRtWktNQ3VnWVlsUG40enZDQWl2dEJrVHdpbHQ5QnFGbjdMMTF5dE51MkcybHlzWG5WVG91MnZZNE1lcVJJZmYwNGJxZ2FzTExVVUQwckkyS3B3M2pLRzlwRHVMWnE5WFpwUVdNVExYc1NjTGFOcnhtNDFsQzJ1bEpsY3VDQUlhNXBETjZlZGR2TzhzQ011VVNFZ0lSb19DQVo2Nlo5YnVNNHEwOEZxczBnRGlVTGh3RWdyRFROUWhpaGZRaEFHNXM?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-25 10:57",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM0JzYnBYU2RaMS0tdmM2a3Z6UjAxTDFGWkJ0NGhSNFZvTmwxdE1LM1FwUnc5dU90U09hZzcxc0R5eEtSY2F1R1JtOE1HbmJvTTY5NS1YQlpkSko2WXg0RkRTc3ZERF8wSzBGSmtGS3BnQ0tOeFdDellOQjhhV2ZfbzZUMVV5bXZUaWNPR3puaVBLb1hiN0kzN0FPQncwMGRtWktNQ3VnWVlsUG40enZDQWl2dEJrVHdpbHQ5QnFGbjdMMTF5dE51MkcybHlzWG5WVG91MnZZNE1lcVJJZmYwNGJxZ2FzTExVVUQwckkyS3B3M2pLRzlwRHVMWnE5WFpwUVdNVExYc1NjTGFOcnhtNDFsQzJ1bEpsY3VDQUlhNXBETjZlZGR2TzhzQ011VVNFZ0lSb19DQVo2Nlo5YnVNNHEwOEZxczBnRGlVTGh3RWdyRFROUWhpaGZRaEFHNXM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-25T03:32:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7"
+    }
+  ],
+  "representative_posts": {
+    "threads_live_updated": "2026-12-25T11:05:01+08:00",
+    "threads_live_snapshots": 48,
+    "threads_hot": [
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "三重警車闖紅燈撞死男大生",
+        "summary": "新北三重警車鳴笛執勤闖紅燈，在路口碰撞機車騎士致男大生傷重不治",
+        "keyword": "三重警車闖紅燈撞死男大生",
+        "url": "https://www.threads.net/search?q=%E4%B8%89%E9%87%8D%E8%AD%A6%E8%BB%8A%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%B8%89%E9%87%8D%E8%AD%A6%E8%BB%8A%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "peak_posts": 3000,
+        "appears": 12,
+        "weighted": 27.9,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-25 09:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "三重車禍男大生生前言論曝光",
+        "summary": "新北三重一名男大生車禍身亡，其生前詛咒他人被撞死等過激言論遭翻出",
+        "keyword": "三重車禍男大生生前言論曝光",
+        "url": "https://www.threads.net/search?q=%E4%B8%89%E9%87%8D%E8%BB%8A%E7%A6%8D%E7%94%B7%E5%A4%A7%E7%94%9F%E7%94%9F%E5%89%8D%E8%A8%80%E8%AB%96%E6%9B%9D%E5%85%89",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%B8%89%E9%87%8D%E8%BB%8A%E7%A6%8D%E7%94%B7%E5%A4%A7%E7%94%9F%E7%94%9F%E5%89%8D%E8%A8%80%E8%AB%96%E6%9B%9D%E5%85%89",
+        "peak_posts": 975,
+        "appears": 7,
+        "weighted": 15.8,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-24 18:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "八炯發布統戰臥底紀錄片下集",
+        "summary": "紀錄片記錄施芊妘調查中共協助台人辦身分證與貸款產業鏈，目前她已在安全屋休養",
+        "keyword": "八炯發布統戰臥底紀錄片下集",
+        "url": "https://www.threads.net/search?q=%E5%85%AB%E7%82%AF%E7%99%BC%E5%B8%83%E7%B5%B1%E6%88%B0%E8%87%A5%E5%BA%95%E7%B4%80%E9%8C%84%E7%89%87%E4%B8%8B%E9%9B%86",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%85%AB%E7%82%AF%E7%99%BC%E5%B8%83%E7%B5%B1%E6%88%B0%E8%87%A5%E5%BA%95%E7%B4%80%E9%8C%84%E7%89%87%E4%B8%8B%E9%9B%86",
+        "peak_posts": 955,
+        "appears": 7,
+        "weighted": 15.0,
+        "best_rank": 3,
+        "trend": "new",
+        "last_seen": "12-25 06:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "何欣純宣誓就職台中市長",
+        "summary": "何欣純接替盧秀燕宣誓就任台中市長，市府廣場湧入排隊觀禮人潮",
+        "keyword": "何欣純宣誓就職台中市長",
+        "url": "https://www.threads.net/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%B7%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%95%B7",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%BD%95%E6%AC%A3%E7%B4%94%E5%AE%A3%E8%AA%93%E5%B0%B1%E8%81%B7%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%95%B7",
+        "peak_posts": 4000,
+        "appears": 6,
+        "weighted": 13.3,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-25 10:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "三重警車鳴笛闖紅燈撞死男大生",
+        "summary": "新北三重員警執勤鳴笛通過路口時與機車碰撞，導致21歲男大生傷重不治",
+        "keyword": "三重警車鳴笛闖紅燈撞死男大生",
+        "url": "https://www.threads.net/search?q=%E4%B8%89%E9%87%8D%E8%AD%A6%E8%BB%8A%E9%B3%B4%E7%AC%9B%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%B8%89%E9%87%8D%E8%AD%A6%E8%BB%8A%E9%B3%B4%E7%AC%9B%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "peak_posts": 3000,
+        "appears": 6,
+        "weighted": 12.9,
+        "best_rank": 2,
+        "trend": "up",
+        "last_seen": "12-25 08:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "沈伯洋傳接任中職會長",
+        "summary": "立委沈伯洋傳為中職會長接棒人選，已接觸各球團展開拜會",
+        "keyword": "沈伯洋傳接任中職會長",
+        "url": "https://www.threads.net/search?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%82%B3%E6%8E%A5%E4%BB%BB%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%82%B3%E6%8E%A5%E4%BB%BB%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+        "peak_posts": 10000,
+        "appears": 5,
+        "weighted": 11.7,
+        "best_rank": 1,
+        "trend": "up",
+        "last_seen": "12-25 02:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台南柳營工廠火警傳爆炸",
+        "summary": "台南柳營科工區一間環保工廠起火燃燒並傳出爆炸聲，消防人員已派員到場搶救",
+        "keyword": "台南柳營工廠火警傳爆炸",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E5%8D%97%E6%9F%B3%E7%87%9F%E5%B7%A5%E5%BB%A0%E7%81%AB%E8%AD%A6%E5%82%B3%E7%88%86%E7%82%B8",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E5%8D%97%E6%9F%B3%E7%87%9F%E5%B7%A5%E5%BB%A0%E7%81%AB%E8%AD%A6%E5%82%B3%E7%88%86%E7%82%B8",
+        "peak_posts": 24,
+        "appears": 5,
+        "weighted": 11.6,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-24 16:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "民眾黨議長挺藍副議長自提",
+        "summary": "黃國昌宣布北市議長挺國民黨陳炳甫，副議長支持自家張志豪使藍白合作破局",
+        "keyword": "民眾黨議長挺藍副議長自提",
+        "url": "https://www.threads.net/search?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E8%AD%B0%E9%95%B7%E6%8C%BA%E8%97%8D%E5%89%AF%E8%AD%B0%E9%95%B7%E8%87%AA%E6%8F%90",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%B0%91%E7%9C%BE%E9%BB%A8%E8%AD%B0%E9%95%B7%E6%8C%BA%E8%97%8D%E5%89%AF%E8%AD%B0%E9%95%B7%E8%87%AA%E6%8F%90",
+        "peak_posts": 10000,
+        "appears": 5,
+        "weighted": 11.2,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-24 20:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "陶晶瑩節目談沈伯洋選舉花費",
+        "summary": "陶晶瑩專訪陳世軒探討立委沈伯洋選舉支出，陳世軒估算金額絕對破億",
+        "keyword": "陶晶瑩節目談沈伯洋選舉花費",
+        "url": "https://www.threads.net/search?q=%E9%99%B6%E6%99%B6%E7%91%A9%E7%AF%80%E7%9B%AE%E8%AB%87%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%81%B8%E8%88%89%E8%8A%B1%E8%B2%BB",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%B6%E6%99%B6%E7%91%A9%E7%AF%80%E7%9B%AE%E8%AB%87%E6%B2%88%E4%BC%AF%E6%B4%8B%E9%81%B8%E8%88%89%E8%8A%B1%E8%B2%BB",
+        "peak_posts": 1000,
+        "appears": 4,
+        "weighted": 9.7,
+        "best_rank": 1,
+        "trend": "up",
+        "last_seen": "12-25 00:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "日本神奈川規模4.3地震",
+        "summary": "神奈川東部發生規模4.3地震，東京都多處觀測到震度3級且有明顯震感",
+        "keyword": "日本神奈川規模4.3地震",
+        "url": "https://www.threads.net/search?q=%E6%97%A5%E6%9C%AC%E7%A5%9E%E5%A5%88%E5%B7%9D%E8%A6%8F%E6%A8%A14.3%E5%9C%B0%E9%9C%87",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%97%A5%E6%9C%AC%E7%A5%9E%E5%A5%88%E5%B7%9D%E8%A6%8F%E6%A8%A14.3%E5%9C%B0%E9%9C%87",
+        "peak_posts": 191,
+        "appears": 4,
+        "weighted": 9.6,
+        "best_rank": 2,
+        "trend": "new",
+        "last_seen": "12-25 11:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "警車闖紅燈撞死男大生",
+        "summary": "新北三重警車趕赴支援時闖紅燈撞上機車，男大生傷重不治員警交保",
+        "keyword": "警車闖紅燈撞死男大生",
+        "url": "https://www.threads.net/search?q=%E8%AD%A6%E8%BB%8A%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AD%A6%E8%BB%8A%E9%97%96%E7%B4%85%E7%87%88%E6%92%9E%E6%AD%BB%E7%94%B7%E5%A4%A7%E7%94%9F",
+        "peak_posts": 3000,
+        "appears": 4,
+        "weighted": 9.2,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-24 23:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "何欣純就職台中市長",
+        "summary": "台中新任市長何欣純舉行就職典禮，大批民眾清晨湧入市府廣場排隊觀禮",
+        "keyword": "何欣純就職台中市長",
+        "url": "https://www.threads.net/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94%E5%B0%B1%E8%81%B7%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%95%B7",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%BD%95%E6%AC%A3%E7%B4%94%E5%B0%B1%E8%81%B7%E5%8F%B0%E4%B8%AD%E5%B8%82%E9%95%B7",
+        "peak_posts": 3000,
+        "appears": 4,
+        "weighted": 9.2,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-25 09:00"
+      }
+    ],
+    "collector_posts": [],
+    "collector_statuses": {
+      "threads_private_api": "已预留接口（配置 molkex/threads-private-api 启用）",
+      "threads_scraper": "已预留接口（配置 omkarcloud/threads-scraper 启用）",
+      "instaloader": "未安装 instaloader（pip install instaloader 即可启用）",
+      "brightdata": "未配置 BRIGHTDATA_API_KEY（按需启用）"
+    },
+    "trends_featured": [
+      {
+        "rank": 1,
+        "keyword": "军 公教",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 99.9,
+        "threads_url": "https://www.threads.net/search?q=%E5%86%9B%20%E5%85%AC%E6%95%99",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%86%9B%20%E5%85%AC%E6%95%99",
+        "posts": [
+          {
+            "title": "軍公教調薪再加碼！專業加給簡併拍板，21.9 萬人受惠、基層調幅最高 13.21%",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5",
+            "source": "經理人",
+            "platform": "新闻参考",
+            "published_at": "12-25 02:22",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUV81TlROVWtHa0Q2dGNpSnlKcWQ1VUNaUHE0Sk00ZVNNZEUzSzhWMzFMS3dqcmpMbldCdzRPbks4WUNrYmN2Rm1YZFBlVVJHQ29LS1pScjJzWWxGUEIwUw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "2027軍公教調薪》公務員加薪4%何時定案？薪資試算一次看",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2ZXeFM2bnoxeEJVUzViQUxIQ0NsdWVvM0FqOWRCcmVfcmZuWUxaSW1kcjVQb3ZLUUpFVG1aVHpMZnF3T0xmYndLcm9hTi00OFgwU2w3S3lKNk42eTBVSVhR?oc=5",
+            "source": "商業周刊",
+            "platform": "新闻参考",
+            "published_at": "12-23 16:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10R2ZXeFM2bnoxeEJVUzViQUxIQ0NsdWVvM0FqOWRCcmVfcmZuWUxaSW1kcjVQb3ZLUUpFVG1aVHpMZnF3T0xmYndLcm9hTi00OFgwU2w3S3lKNk42eTBVSVhR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "新闻",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 94.7,
+        "threads_url": "https://www.threads.net/search?q=%E6%96%B0%E9%97%BB",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%B0%E9%97%BB",
+        "posts": [
+          {
+            "title": "快訊／新北議長選舉結果出爐：37：31藍白合擊敗李余典 蔣根煌連任議長",
+            "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPRUphb2xmb0VtOGQyZmpIZ0pTMnFvVWZ2Ym81ajVYYzVPRVRkNjlsSldDUUJPdDhwX3ptbjljeGQ2dEtmMTVvMG9rTmQ2anR0WV8zZTNKOEl2VUdHMVB2dXAyVUVXOTh4UVJwdWdUZFA0cG9HRXU2VUg3VEZ2elRVVll0WUNJT1V3ZktBbHpMQ1dBRWFuS242OC1uR1FCaTdCR2Ffc3FoREkxSkFvb0loMVdXOHlIX0tyUEp2Ty1UWWcxcjdZcmRieElFbVRaRmMyTUNUVi1FUjNIRkp0RkF3MDdWT3hmM2RWLS13ZjNrLXZKRWVhczVoSDIyVFBJVjMxcVdDYzVXZzZSclQzclZxNUFpeWUwOVFPdGNpeVRPak5DeW9RODN4UDA4SnhuTkFwcXp2VGsxc3pwRzYyeDBoZzFpODZTVjNEZFUwekJDMjVUNURZTXBqZjhGbGhmYWs3REZFTFgyUkMzLUpKWjRQdmZkUFNXWk5PS3Q0Z2ZJeno2ZUk2cWpSYnFVcU9BcVNXQjFmb0R1MGJqVzNhSlFnTk9R?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-25 10:45",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPRUphb2xmb0VtOGQyZmpIZ0pTMnFvVWZ2Ym81ajVYYzVPRVRkNjlsSldDUUJPdDhwX3ptbjljeGQ2dEtmMTVvMG9rTmQ2anR0WV8zZTNKOEl2VUdHMVB2dXAyVUVXOTh4UVJwdWdUZFA0cG9HRXU2VUg3VEZ2elRVVll0WUNJT1V3ZktBbHpMQ1dBRWFuS242OC1uR1FCaTdCR2Ffc3FoREkxSkFvb0loMVdXOHlIX0tyUEp2Ty1UWWcxcjdZcmRieElFbVRaRmMyTUNUVi1FUjNIRkp0RkF3MDdWT3hmM2RWLS13ZjNrLXZKRWVhczVoSDIyVFBJVjMxcVdDYzVXZzZSclQzclZxNUFpeWUwOVFPdGNpeVRPak5DeW9RODN4UDA4SnhuTkFwcXp2VGsxc3pwRzYyeDBoZzFpODZTVjNEZFUwekJDMjVUNURZTXBqZjhGbGhmYWs3REZFTFgyUkMzLUpKWjRQdmZkUFNXWk5PS3Q0Z2ZJeno2ZUk2cWpSYnFVcU9BcVNXQjFmb0R1MGJqVzNhSlFnTk9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "入冬首波寒流連凍3天、吳聖宇示警最冷時刻 台北市恐連凍48小時",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9obFdWbU4wOFhsSHZ4YmtKcllqcVBZcmF2MWxYTG1uZ0lZX2xteUVJeUEtQjBFa2o1eEROdlVMWEN3V1RLVGVCSjBEMlpncFlj0gFWQVVfeXFMTWpEWHBjZHd0QWxzUDlOTm9YaENxU25ra2pPSnhuR3lOa3dhaFQwckczX3h1UjJsU29pWjZoX2wyWjM0dVd3SFM2a1BKUE5kNUpkYXB2dXc?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-25 08:42",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9obFdWbU4wOFhsSHZ4YmtKcllqcVBZcmF2MWxYTG1uZ0lZX2xteUVJeUEtQjBFa2o1eEROdlVMWEN3V1RLVGVCSjBEMlpncFlj0gFWQVVfeXFMTWpEWHBjZHd0QWxzUDlOTm9YaENxU25ra2pPSnhuR3lOa3dhaFQwckczX3h1UjJsU29pWjZoX2wyWjM0dVd3SFM2a1BKUE5kNUpkYXB2dXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "林姿妙捲信大水泥弊案裁定羈押 缺席議員兒就職典禮",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydEYxQzQyUWNKZzlNWW5WblJQTjZKMkM1WlA2S1VLZFJsM1hwSnprUU1MbzN0YUVFVUNXM2lKMTZoS1l1SWYyaWdTbHB0Wm9x0gFWQVVfeXFMTXpka08xaWN1ZnVYYy1hOGhhcExnaEoybFZ4am1xRmd4a1pvMzN0dlNOWjlyV0twSWx5bGZ5LXRsbnBjekJTZExLYnV6dldQTGp0ZjZId1E?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-25 10:13",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0ydEYxQzQyUWNKZzlNWW5WblJQTjZKMkM1WlA2S1VLZFJsM1hwSnprUU1MbzN0YUVFVUNXM2lKMTZoS1l1SWYyaWdTbHB0Wm9x0gFWQVVfeXFMTXpka08xaWN1ZnVYYy1hOGhhcExnaEoybFZ4am1xRmd4a1pvMzN0dlNOWjlyV0twSWx5bGZ5LXRsbnBjekJTZExLYnV6dldQTGp0ZjZId1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "keyword": "陸學森",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 93.4,
+        "threads_url": "https://www.threads.net/search?q=%E9%99%B8%E5%AD%B8%E6%A3%AE",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%B8%E5%AD%B8%E6%A3%AE",
+        "posts": [
+          {
+            "title": "尹衍樑代償1.4億追債案北院辯論終結 陸學森未到庭明年1月5日宣判",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92MUVoSk8wLUZxa3pGNnBFb3hzRGswRnFfWkpnd3RqR0lwcFpCaTVKZldTNzdqb2NtcnN0WVhSaXBibkx0NzJ5TnhqUEctOE0?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-25 09:38",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92MUVoSk8wLUZxa3pGNnBFb3hzRGswRnFfWkpnd3RqR0lwcFpCaTVKZldTNzdqb2NtcnN0WVhSaXBibkx0NzJ5TnhqUEctOE0?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "獨／害尹衍樑代墊上億！Gogoro陸學森欠債失聯挨告　在台資產曝光 | 社會 | CTWANT",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIQnJMUmhNMWhENnBreEVydGtaR0ZrMzZpclplaG51UDhMVUJnaVVmQzd0Vl9Zd3ZSNmFtZHc2UXU0aDhRSWFSbkZ5OHBkdDTSAVRBVV95cUxQN3VYSGlqTFRmOUdUUmxLZXY2LWdZYzA1RTJ6UXVSQy1KY3dJdERZUF8zci00NVRRdXQ4TmE1UGdod3JobHRkYVpxMG5DTzI0T2xGOUE?oc=5",
+            "source": "CTWANT",
+            "platform": "新闻参考",
+            "published_at": "12-24 13:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIQnJMUmhNMWhENnBreEVydGtaR0ZrMzZpclplaG51UDhMVUJnaVVmQzd0Vl9Zd3ZSNmFtZHc2UXU0aDhRSWFSbkZ5OHBkdDTSAVRBVV95cUxQN3VYSGlqTFRmOUdUUmxLZXY2LWdZYzA1RTJ6UXVSQy1KY3dJdERZUF8zci00NVRRdXQ4TmE1UGdod3JobHRkYVpxMG5DTzI0T2xGOUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "害尹衍樑代墊1.5億 Gogoro創辦人欠債潛逃在台資產曝光- 生活",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaUTduMXFXemhBYkNCM2UtV2tXUmlhTlI1dXVjanNXSVh4eUhfYWgyYkhtYW90cVdzUnQ5Y21jR1hod2xBNGNZdmhiZVNWMGdnb2k5Qmg5X0ZHQzVMNjN5eEN4VmpVUF85VWxqOUR3?oc=5",
+            "source": "中時新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-25 02:55",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaUTduMXFXemhBYkNCM2UtV2tXUmlhTlI1dXVjanNXSVh4eUhfYWgyYkhtYW90cVdzUnQ5Y21jR1hod2xBNGNZdmhiZVNWMGdnb2k5Qmg5X0ZHQzVMNjN5eEN4VmpVUF85VWxqOUR3?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "keyword": "議長選舉",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 90.9,
+        "threads_url": "https://www.threads.net/search?q=%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%89",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AD%B0%E9%95%B7%E9%81%B8%E8%88%89",
+        "posts": [
+          {
+            "title": "國民黨彰化縣議長人選跌破眼鏡 謝系曾温泉出線",
+            "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOay0zRjJ1TWVhUDV3UWRnRGR5bDBHT1lReGszN3FxQjNJT1B5NVNBZnpWRGViQTNTUUt3aFFjSEhNdUZsYUtVM0ItdTcwRW9QVHZvM3BKdng4QlJiUUNFOHN6cnJCU1VyVGNDNkZ4c3piUzZETklXUWhmTERfRGJlNUVUeG1IQ3dCcHFnMGU2SG8xVVFJb05HSUhEQVRLMEN6UmpDSDBfMldtczlYSzZ5M2JvUmpOUDdadlZUbVpLY3Q4OEJNakRuMVp6VWUwc18tZjNfclkyOVdWaGVELVBVWENGTVZiQ3Y0X1oySlZseWxtb3l5cGxhVENrdUxvRk1rNEdmMm01T3gtNnBPU2gxNTZLa0VaQ3dkLW52RlVqeXl3MXU5dGE3aWR2RWt1RV9wQU94WjBqd2FRcnNwWGMtbUJCbXpQY05KSUVMeVh6UU0?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-24 14:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOay0zRjJ1TWVhUDV3UWRnRGR5bDBHT1lReGszN3FxQjNJT1B5NVNBZnpWRGViQTNTUUt3aFFjSEhNdUZsYUtVM0ItdTcwRW9QVHZvM3BKdng4QlJiUUNFOHN6cnJCU1VyVGNDNkZ4c3piUzZETklXUWhmTERfRGJlNUVUeG1IQ3dCcHFnMGU2SG8xVVFJb05HSUhEQVRLMEN6UmpDSDBfMldtczlYSzZ5M2JvUmpOUDdadlZUbVpLY3Q4OEJNakRuMVp6VWUwc18tZjNfclkyOVdWaGVELVBVWENGTVZiQ3Y0X1oySlZseWxtb3l5cGxhVENrdUxvRk1rNEdmMm01T3gtNnBPU2gxNTZLa0VaQ3dkLW52RlVqeXl3MXU5dGE3aWR2RWt1RV9wQU94WjBqd2FRcnNwWGMtbUJCbXpQY05KSUVMeVh6UU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "藍軍鬩牆…彰化議長 綠16席撐許原龍",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TTN0VXBsdUo1WHBJTTFodnhfSFZrRlZxNlZ6Y292c3M5WHdieFByMDRfTkxlTllCbnMtRklSM1RoT1ZKekJCdEpLbXJ4YW1aLWRN0gFYQVVfeXFMUDF6UXBQWkljUEJJcUU1dkQzRkNjaDlKT0djX3RMVXJVRmMzYUVqLW9ablhsQUZwa2djNzhxM2ZQbkJKZmQ2MFI1bEhobVdyYVBrMWdmQUdsbQ?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-25 00:31",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81TTN0VXBsdUo1WHBJTTFodnhfSFZrRlZxNlZ6Y292c3M5WHdieFByMDRfTkxlTllCbnMtRklSM1RoT1ZKekJCdEpLbXJ4YW1aLWRN0gFYQVVfeXFMUDF6UXBQWkljUEJJcUU1dkQzRkNjaDlKT0djX3RMVXJVRmMzYUVqLW9ablhsQUZwa2djNzhxM2ZQbkJKZmQ2MFI1bEhobVdyYVBrMWdmQUdsbQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "彰化正副議長之爭》國民黨二度閉門會議26名議員來了20人 鄭汝芬：努力到最後",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBES0VPd2VhRFZ6WnZIZGZHSnBuaThxUFJnd0tsanA1Rk9aMV9EZEZycW5OTk5BcHFtbUxRaGFVYTl1QzFaSnN3U3VzS1hYQUNWcWYtWWxMb1dCV1pacFpyaXZROWJJeWpzMnfSAW9BVV95cUxPRFlCN2JWZ00yQkg1eTZXc0JmWXRzczc5X2NJUm4wczVnaDFkZG5WT1pUeHM5QUpVVnd5anp2bDRJSTBtMVJGQk9RakhFS0hleTl3Mmhlc3FYV1A0dnUtYklMUk1TV2hnb3A4emNmZzA?oc=5",
+            "source": "自由時報",
+            "platform": "新闻参考",
+            "published_at": "12-24 12:15",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBES0VPd2VhRFZ6WnZIZGZHSnBuaThxUFJnd0tsanA1Rk9aMV9EZEZycW5OTk5BcHFtbUxRaGFVYTl1QzFaSnN3U3VzS1hYQUNWcWYtWWxMb1dCV1pacFpyaXZROWJJeWpzMnfSAW9BVV95cUxPRFlCN2JWZ00yQkg1eTZXc0JmWXRzczc5X2NJUm4wczVnaDFkZG5WT1pUeHM5QUpVVnd5anp2bDRJSTBtMVJGQk9RakhFS0hleTl3Mmhlc3FYV1A0dnUtYklMUk1TV2hnb3A4emNmZzA?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "keyword": "紫色大麗花",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 2000,
+        "growth_pct": 600,
+        "composite_score": 89.6,
+        "threads_url": "https://www.threads.net/search?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B4%AB%E8%89%B2%E5%A4%A7%E9%BA%97%E8%8A%B1",
+        "posts": [
+          {
+            "title": "Netflix《紫色大麗花》賈靜雯年下激戀「破言承旭紀錄」？首集火速滾床單！輕井澤酒、陪玩搭子是什麼意思？",
+            "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQYWV2YWN5aUhmVXdRR3lUUlBWZmJ3S2VJTEdaODRXZG50dXVFMUtHSGZzVERUUnRyd3l3dHEzM01lMFhEU1BHTkxGaW44V3dyQ19RS2dlSXpKZmY2cGNQNE1BSVpVR0ZSVWdwTmZrWU9EbGpSVmZzRm9LWElwOTFMdHJRMm9pVURtTXhaeGxpal9aaW1QWVZRQ0Q5cVF2dWI1bm5CUWY1MTdWSUZzVVpiMDhHeXdWeVhJTVBpc3pjQ25Vamx0TnpnN09lNW1tT3ZnTXRlVlUzNG5UZjVMdldnZ2wwZWQzc2hYdF80VXJBdFcwSEczcEU4NTFSLUpicktVQ0VvQlZ2UkV0MXpTOXBfaFJxdEc2ZGFvZWwzVnduMnBXaXNFV1pmcjlrM1ZrMTlMRzZlc0dFZklUZzZ3RHFvOEZUY2J1Zk5iSE9jVVpLd1hFVHI3RWhsVlZJRXJFX3pHS3Zqc2g1RlZ0bGRxQ1B6YkZkbzY0SEVIMDVZWDc4bWJNYzUxYWxLTWxCbnFkYkNjRXJ0MEdGc1ZyRFhxWEtoczFSRlh1OTFPcERqNWVhbWlxVWo1UjVVcF9MZTFuTE4yZHlqRzVPXy1nVm5FWHhMdEhKV0hNenZjSmFHV3BJbVN0QVk1RENmUENsNEZsZkx6elBIRkhZN1dVRzlwT2UwQmpfTTFCcFpWdk9iWVFlVFhDLWVMTS0tdmszWHBqb2o3dUVQUnM0dHMwQm16RUtfTWxCX1NOOF93cmlUU21yb3pMQlhEQ2diVUZEbXVZZC1LOTFBUF9CUWxxQkRXcDMzNVIzVU9OV2ExdE1aZkZod0VhbFAxYkFNWWdGdVI4OVpyOFVGcw?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-24 17:16",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxQYWV2YWN5aUhmVXdRR3lUUlBWZmJ3S2VJTEdaODRXZG50dXVFMUtHSGZzVERUUnRyd3l3dHEzM01lMFhEU1BHTkxGaW44V3dyQ19RS2dlSXpKZmY2cGNQNE1BSVpVR0ZSVWdwTmZrWU9EbGpSVmZzRm9LWElwOTFMdHJRMm9pVURtTXhaeGxpal9aaW1QWVZRQ0Q5cVF2dWI1bm5CUWY1MTdWSUZzVVpiMDhHeXdWeVhJTVBpc3pjQ25Vamx0TnpnN09lNW1tT3ZnTXRlVlUzNG5UZjVMdldnZ2wwZWQzc2hYdF80VXJBdFcwSEczcEU4NTFSLUpicktVQ0VvQlZ2UkV0MXpTOXBfaFJxdEc2ZGFvZWwzVnduMnBXaXNFV1pmcjlrM1ZrMTlMRzZlc0dFZklUZzZ3RHFvOEZUY2J1Zk5iSE9jVVpLd1hFVHI3RWhsVlZJRXJFX3pHS3Zqc2g1RlZ0bGRxQ1B6YkZkbzY0SEVIMDVZWDc4bWJNYzUxYWxLTWxCbnFkYkNjRXJ0MEdGc1ZyRFhxWEtoczFSRlh1OTFPcERqNWVhbWlxVWo1UjVVcF9MZTFuTE4yZHlqRzVPXy1nVm5FWHhMdEhKV0hNenZjSmFHV3BJbVN0QVk1RENmUENsNEZsZkx6elBIRkhZN1dVRzlwT2UwQmpfTTFCcFpWdk9iWVFlVFhDLWVMTS0tdmszWHBqb2o3dUVQUnM0dHMwQm16RUtfTWxCX1NOOF93cmlUU21yb3pMQlhEQ2diVUZEbXVZZC1LOTFBUF9CUWxxQkRXcDMzNVIzVU9OV2ExdE1aZkZod0VhbFAxYkFNWWdGdVI4OVpyOFVGcw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "52歲王耀慶才剛爆斬斷25年婚姻...驚見遭「抓姦在床」畫面 怒喊「離就離」展開分家產戰爭",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZURLN2ZPel9kaV90ZWozVmJCbHV1T2hZaWFhd1UtdjVFalhsSmJBU0VGN2hqcWtUbmRIelBpMnlwdUlkYl9TbVRVdFlTRGdXczJBa2lCRkFZNEdJS01hVl9jLVM?oc=5",
+            "source": "鏡週刊Mirror Media",
+            "platform": "新闻参考",
+            "published_at": "12-24 06:55",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fZURLN2ZPel9kaV90ZWozVmJCbHV1T2hZaWFhd1UtdjVFalhsSmJBU0VGN2hqcWtUbmRIelBpMnlwdUlkYl9TbVRVdFlTRGdXczJBa2lCRkFZNEdJS01hVl9jLVM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "紫色大麗花 平安夜優酷開播 賈靜雯、陳靖可演相差26歲姊弟戀",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ZWdLbzNOcTA1NjJGVFlSTUVjTVYyYThyRjB6WVpORURrZ0hFdkdPSGhoOTAtanVqNTdfNnNfa2JOTk9KTlhoM1B6ZzdvMVU?oc=5",
+            "source": "品傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-24 15:40",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14ZWdLbzNOcTA1NjJGVFlSTUVjTVYyYThyRjB6WVpORURrZ0hFdkdPSGhoOTAtanVqNTdfNnNfa2JOTk9KTlhoM1B6ZzdvMVU?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "keyword": "高雄市長",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 900,
+        "composite_score": 89.1,
+        "threads_url": "https://www.threads.net/search?q=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AB%98%E9%9B%84%E5%B8%82%E9%95%B7",
+        "posts": [
+          {
+            "title": "陳其邁卸任感性致詞：感謝市民6年託付 將人生最精采奉獻給高雄",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pOVVZQ3ZfR00zaFVQOExvTGVZMjZEYzFMY2FpZ3pfUnQ3MUZjT214cTR6eHhTZHZOTEdLcUJub2NlZF9jQk5VSjdwcGo5UkNlbTZKT2ZVRGZoUdIBX0FVX3lxTE0zOTAwUFB2M3dnd2o4NGMwbHNyQ3o0WDJCb2Nhc2ZkUy02ZEhLV29ZbXRGY2R4RkZ4N05Xd0hXdzlpTHNYRlBUWnpDek1WTmNMZno5ai1Yb2lNYTlLdXNR?oc=5",
+            "source": "經濟日報",
+            "platform": "新闻参考",
+            "published_at": "12-25 11:02",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pOVVZQ3ZfR00zaFVQOExvTGVZMjZEYzFMY2FpZ3pfUnQ3MUZjT214cTR6eHhTZHZOTEdLcUJub2NlZF9jQk5VSjdwcGo5UkNlbTZKT2ZVRGZoUdIBX0FVX3lxTE0zOTAwUFB2M3dnd2o4NGMwbHNyQ3o0WDJCb2Nhc2ZkUy02ZEhLV29ZbXRGY2R4RkZ4N05Xd0hXdzlpTHNYRlBUWnpDek1WTmNMZno5ai1Yb2lNYTlLdXNR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "賴瑞隆就任高雄市長宣示四大願景面對挑戰無蜜月期| 地方",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zTXIwZ0pOTktVY0lHRFh3bF84dzY0MU81aUhKb0RnWDdZbFhzVUQzaHVURS16cDR3T2p3bklGeENIeWxnN0doTVdnVHQxT3pFeFVIdWF1clBmb2xSN0Fr?oc=5",
+            "source": "中央社 CNA",
+            "platform": "新闻参考",
+            "published_at": "12-25 11:01",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zTXIwZ0pOTktVY0lHRFh3bF84dzY0MU81aUhKb0RnWDdZbFhzVUQzaHVURS16cDR3T2p3bklGeENIeWxnN0doTVdnVHQxT3pFeFVIdWF1clBmb2xSN0Fr?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "市長任內最後公開活動！ 陳其邁「聖誕生活節」開金嗓- 政治",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53alYwWTJ5MVAyUmRTczZBV3VPMkVFOE1rZ0dfS1JyUnZtbmZPSnJMbjhnWU5ZN3RfTmt0UHZPeGFVTXpydlRveFI4V2NudDF2VUtXdHp4a3dRMFo5YjIyZkJUeVFkeERpOFFTNHBFS2tsdw?oc=5",
+            "source": "華視新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-25 09:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53alYwWTJ5MVAyUmRTczZBV3VPMkVFOE1rZ0dfS1JyUnZtbmZPSnJMbjhnWU5ZN3RfTmt0UHZPeGFVTXpydlRveFI4V2NudDF2VUtXdHp4a3dRMFo5YjIyZkJUeVFkeERpOFFTNHBFS2tsdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "keyword": "母親",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 88.3,
+        "threads_url": "https://www.threads.net/search?q=%E6%AF%8D%E8%A6%AA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%AF%8D%E8%A6%AA",
+        "posts": [
+          {
+            "title": "83歲母月領2.2萬年金不夠花！女兒賣房送她去養老院 結局好心酸",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdTU2ZGNGRk9CTS05cTYxb0d4Z19IV0JyM20tTlM3YUxBN1hUNlYyNDZBN3E3bHQ4YXBpVkx4bWxneURTMW9ScWdBTmoycGtkQVhrV0dVODFFbE1PNzNz0gFkQVVfeXFMUG5aOW5oS2RXdlIxOGN5Mm1tNkxyVXNDcW5VaFJPVHg3V3BZcDRMbXRZZC1KeTd0WnFYZUdieGhoYU9JcWFaM01hSW1XajBUaUlLV25ZMWEydXNndlZxaVhtSUxYag?oc=5",
+            "source": "自由財經",
+            "platform": "新闻参考",
+            "published_at": "12-24 21:15",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MdTU2ZGNGRk9CTS05cTYxb0d4Z19IV0JyM20tTlM3YUxBN1hUNlYyNDZBN3E3bHQ4YXBpVkx4bWxneURTMW9ScWdBTmoycGtkQVhrV0dVODFFbE1PNzNz0gFkQVVfeXFMUG5aOW5oS2RXdlIxOGN5Mm1tNkxyVXNDcW5VaFJPVHg3V3BZcDRMbXRZZC1KeTd0WnFYZUdieGhoYU9JcWFaM01hSW1XajBUaUlLV25ZMWEydXNndlZxaVhtSUxYag?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "薪水帳戶交母親保管+每月給1萬孝親 海軍軍官見戶頭剩662元提告",
+            "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWXBsR2FnLTV1Zl9idFJ1dy1xbUQzZHZId3RzMWk1MFRxZ2dlUEZxbl9SaEFqSnBzeUFPVDF0U1ExNlhXTFJIcWZaOVN2cl9hWXJEVTVsa2g1TklSb3R4dlU1T3VYWmk1RWlqcEFvUTZkcGF6cjNrVWpNeTNzX2oxOHNLellRMi02WWJLU2tXNkluQ011Q0d6LUp0MW9tbzR4ekg3N0ZnY0ZmcVV3UGhKTEpTdVRVOURoVVYxTU5pM1VtVnpTWE1SQXAzX3F6aHBEU0hYa1ZubUEwdTlrY1J5U3l3SURpWVpJalF3T3oxMUhxRHFiQjl5eUZOYmplTEFkVV80LVBhYk52V0I1MGp3Y3FzbU9ZMkZ4TFNhak4tNFI1SmNaV3lrbFJPTFZFWjVETlM2ZXlpUGFBcWs4VHFraEh2aFdjUFdMblUtYmN3TmJJOWpFcVh1UHl4eXlnZDZDNDBHWWNSUExuSVFVMmdWa0tfSVhJWTE4R1BmYVRSUE5UVEs1MFBPZHRUN3RLUGswX3lN?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-23 07:05",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPWXBsR2FnLTV1Zl9idFJ1dy1xbUQzZHZId3RzMWk1MFRxZ2dlUEZxbl9SaEFqSnBzeUFPVDF0U1ExNlhXTFJIcWZaOVN2cl9hWXJEVTVsa2g1TklSb3R4dlU1T3VYWmk1RWlqcEFvUTZkcGF6cjNrVWpNeTNzX2oxOHNLellRMi02WWJLU2tXNkluQ011Q0d6LUp0MW9tbzR4ekg3N0ZnY0ZmcVV3UGhKTEpTdVRVOURoVVYxTU5pM1VtVnpTWE1SQXAzX3F6aHBEU0hYa1ZubUEwdTlrY1J5U3l3SURpWVpJalF3T3oxMUhxRHFiQjl5eUZOYmplTEFkVV80LVBhYk52V0I1MGp3Y3FzbU9ZMkZ4TFNhak4tNFI1SmNaV3lrbFJPTFZFWjVETlM2ZXlpUGFBcWs4VHFraEh2aFdjUFdMblUtYmN3TmJJOWpFcVh1UHl4eXlnZDZDNDBHWWNSUExuSVFVMmdWa0tfSVhJWTE4R1BmYVRSUE5UVEs1MFBPZHRUN3RLUGswX3lN?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "53歲女年收104萬！為照顧老母放棄20年工作主管拿出1張紙救了她下半生| 世界萬象| 全球",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSUY3VWhqZFpzNnNnZm5EamlORjQwcTRFTTNha3Bxa1hTYmxLeTRZOEYyMTc1cVN5MFNHU3M2OG1YMmpDTmJlejJoN1dkVmNs?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-24 15:25",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RSUY3VWhqZFpzNnNnZm5EamlORjQwcTRFTTNha3Bxa1hTYmxLeTRZOEYyMTc1cVN5MFNHU3M2OG1YMmpDTmJlejJoN1dkVmNs?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "keyword": "曾馨瑩",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 85.7,
+        "threads_url": "https://www.threads.net/search?q=%E6%9B%BE%E9%A6%A8%E7%91%A9",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9B%BE%E9%A6%A8%E7%91%A9",
+        "posts": [
+          {
+            "title": "曾馨瑩平安夜突吐「心碎、委屈」 全文未提郭台銘：不值得",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMmZtSkxBT1ZIVl85Z1lNdE4wTDlDYjJMUzdIeUNqWkVFdTY0YTJWdEJDM2FUYU9oRzNXYnViVUFHRnBRcXlPQmpHbzcxYmdFbXRhNEc2SUFGazRB0gFiQVVfeXFMTjVVZ0p2QUJLMnFGWVdLQ0lFd3JJam12QWYwWUxWODdNdFdUaDJWSDhGR2Iyb3pLR1FZLTM5dmFzYVpVRXY3ejZ5TmNPRkRodk5PRmU4eVlROG9wVEVCUVkzM3c?oc=5",
+            "source": "自由娛樂",
+            "platform": "新闻参考",
+            "published_at": "12-24 19:16",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFMmZtSkxBT1ZIVl85Z1lNdE4wTDlDYjJMUzdIeUNqWkVFdTY0YTJWdEJDM2FUYU9oRzNXYnViVUFHRnBRcXlPQmpHbzcxYmdFbXRhNEc2SUFGazRB0gFiQVVfeXFMTjVVZ0p2QUJLMnFGWVdLQ0lFd3JJam12QWYwWUxWODdNdFdUaDJWSDhGR2Iyb3pLR1FZLTM5dmFzYVpVRXY3ejZ5TmNPRkRodk5PRmU4eVlROG9wVEVCUVkzM3c?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "曾馨瑩揮別郭台銘「女球友」緋聞！一身紅重返高爾夫球場 揪姐妹組「香檳隊」",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBncVNjaExFWDBVSnYteUxtdVpKQkVBQm52SmRBSWdZR2h1MUo4cXRsa3M1V1VvZGUwYUdKZnB3Z3BiT1VkQy1tU3d5NA?oc=5",
+            "source": "FTNN 新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-22 10:43",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBncVNjaExFWDBVSnYteUxtdVpKQkVBQm52SmRBSWdZR2h1MUo4cXRsa3M1V1VvZGUwYUdKZnB3Z3BiT1VkQy1tU3d5NA?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "「曾經以為真心可以換來真心」 曾馨瑩平安夜吐心聲：不是所有相遇都能走到最後",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTDB5aHFwT3d2MGU2WXplQi0tM1luaHl2MWxUTVBuSnN5MkZKWFFsbG9UYTZIYkIwd1Z6R1V5aFRlYUNJYlBsQnhSanZVMGUtUzFmUFZYc1YzdXc?oc=5",
+            "source": "鏡週刊Mirror Media",
+            "platform": "新闻参考",
+            "published_at": "12-24 22:05",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zTDB5aHFwT3d2MGU2WXplQi0tM1luaHl2MWxUTVBuSnN5MkZKWFFsbG9UYTZIYkIwd1Z6R1V5aFRlYUNJYlBsQnhSanZVMGUtUzFmUFZYc1YzdXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "keyword": "快 閃 記憶 體",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 900,
+        "composite_score": 83.9,
+        "threads_url": "https://www.threads.net/search?q=%E5%BF%AB%20%E9%96%83%20%E8%A8%98%E6%86%B6%20%E9%AB%94",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BF%AB%20%E9%96%83%20%E8%A8%98%E6%86%B6%20%E9%AB%94",
+        "posts": [
+          {
+            "title": "快閃記憶體價跳水 華強北部分現貨跌回一年多前水準 不利旺宏、群聯等",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNmFkZmxuYm0wSWNrSXdFVDI5cDNaT1lnTmVjaDZiVjNhaU5mUnlfdFBhNnBSZGhCRC1KeUpPRDhBd3BOMHJfVXZfTHItM2UwaHpMejE3S25QZ9IBX0FVX3lxTE1vcGh0MGVLaU1FbVBXSHlkV3hadmNPdmhvSTBiUnlxRXpaZU9CR3V6OTlQWllEOFBBbWw2c0ZjZ0t3LTlfdndYNkJoT2tVZ0YwT19wYnh3cUZ1cFFHUEZV?oc=5",
+            "source": "經濟日報",
+            "platform": "新闻参考",
+            "published_at": "12-24 16:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5sNmFkZmxuYm0wSWNrSXdFVDI5cDNaT1lnTmVjaDZiVjNhaU5mUnlfdFBhNnBSZGhCRC1KeUpPRDhBd3BOMHJfVXZfTHItM2UwaHpMejE3S25QZ9IBX0FVX3lxTE1vcGh0MGVLaU1FbVBXSHlkV3hadmNPdmhvSTBiUnlxRXpaZU9CR3V6OTlQWllEOFBBbWw2c0ZjZ0t3LTlfdndYNkJoT2tVZ0YwT19wYnh3cUZ1cFFHUEZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "AI 需求激增 NOR Flash 價格飆漲、創史高",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnhMVldFbGtDdFM0S0l0ZlJhUXZYYmFRS3NkNEJKMDdXTEszaTg0dmpsRjJrOUZTaVdaNWF4UzBvYUkxZHF2d2o5eFlmUkdfbHRMalRycGltT2pnQzQ5d0FrbGFZTS1vdlJSbTRJYk0tU3ZHbVpTYnJKV1kyLVpiM1NwR05MbWM?oc=5",
+            "source": "TechNews 科技新報",
+            "platform": "新闻参考",
+            "published_at": "12-24 11:11",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdnhMVldFbGtDdFM0S0l0ZlJhUXZYYmFRS3NkNEJKMDdXTEszaTg0dmpsRjJrOUZTaVdaNWF4UzBvYUkxZHF2d2o5eFlmUkdfbHRMalRycGltT2pnQzQ5d0FrbGFZTS1vdlJSbTRJYk0tU3ZHbVpTYnJKV1kyLVpiM1NwR05MbWM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "三星首款500層以上NAND快閃記憶體誕生！容量大增50%、成本直降33%",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlptZlRrR2lDR05OdlNhNUo4bE9vUHRSZFNYTWNFSmNROGluV2R6RDBjZGljRlZoTTNOSUNIaVE0elNobWlHdGZIQXd0T1ZxMzc1X3RsLTNtZklzVnZnVi1fa2YxZGNZVDhMUlZpVkJqNFM1ZTNDSENjOHhJb3dESG5uUDFwMlRXeHJleWN0REEzVmtPdzJpYQ?oc=5",
+            "source": "T客邦",
+            "platform": "新闻参考",
+            "published_at": "12-24 09:30",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlptZlRrR2lDR05OdlNhNUo4bE9vUHRSZFNYTWNFSmNROGluV2R6RDBjZGljRlZoTTNOSUNIaVE0elNobWlHdGZIQXd0T1ZxMzc1X3RsLTNtZklzVnZnVi1fa2YxZGNZVDhMUlZpVkJqNFM1ZTNDSENjOHhJb3dESG5uUDFwMlRXeHJleWN0REEzVmtPdzJpYQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "管 中 閔",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 81.9,
+        "threads_url": "https://www.threads.net/search?q=%E7%AE%A1%20%E4%B8%AD%20%E9%96%94",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%AE%A1%20%E4%B8%AD%20%E9%96%94",
+        "posts": [
+          {
+            "title": "為何管中閔、柯文哲會被搞？沈政男：威脅到“四合一綠色怪獸”",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uMTNPN2c0SW9ETUhPeE1wTmpGOUVrbjZ2RzFsZHhUWjdQRGU0MUN0c2Jua0NRUVV2VEhtdklkWjdUQm1xd0ZxR2JGSnh1LUpyaEwyeHBMTVZjTF9RWExfZi1n?oc=5",
+            "source": "中國評論新聞",
+            "platform": "新闻参考",
+            "published_at": "12-25 01:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uMTNPN2c0SW9ETUhPeE1wTmpGOUVrbjZ2RzFsZHhUWjdQRGU0MUN0c2Jua0NRUVV2VEhtdklkWjdUQm1xd0ZxR2JGSnh1LUpyaEwyeHBMTVZjTF9RWExfZi1n?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "中午來開匯／讚管中閔是正副總統好人選 張啓楷：可以扮演如蕭萬長角色",
+            "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQRHU4R2ZoR280dVBUdFpCdW1Sa19pLTI2V2FVR3B4bnpiRHVaUVhfSk4wb0FzLUo4NGtNLUxOSTRuNDJ0bDdjc0M3OXpDMmt0d2dGZGRfbjVHN3hOZmZGY1dXc0k2N1l5SXdEQm01dlo4Z1U1S1VYOWFySUpkLUpPTDVoXzd4TXVaVkVMcTNIYVp4M0Vta2xzUjdveVFoUzRxWWo1V0RGLVZnQldiVWNHT3JEVUFJbkJGbE4zZUp6TXhQTHdKSExPMXpERHZLYUxmNVFRWHF3OVZZOFY5V3J5MVd5c3p0RDJDWVNFZzRkUmJaNjVIUjB6V281X00wU1BuZk5nSWh0aHRFMGdqREppVnE5LTZjNk16WXcyTVV5MGpfVzRYT0laYW9Id0dYWFdrQlQ3eURxZ3FTQ1pyMWpsXzJ6VDNMc213TUdqQTRqRE9QNG9SellIaUVKWlg2a2Z3N25QbGdaWmFoN2hTa1o1VzlJal9hR1V0R0ZvNVJ2YVBiQzNqS1AxYU5sRjlHdEthX2c2TXRYZUFVcWJrNWdvVjI1cWQ3dTNJZU1QTExEQUcwMXluMldvSVRJYzZrZ00?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-23 14:02",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQRHU4R2ZoR280dVBUdFpCdW1Sa19pLTI2V2FVR3B4bnpiRHVaUVhfSk4wb0FzLUo4NGtNLUxOSTRuNDJ0bDdjc0M3OXpDMmt0d2dGZGRfbjVHN3hOZmZGY1dXc0k2N1l5SXdEQm01dlo4Z1U1S1VYOWFySUpkLUpPTDVoXzd4TXVaVkVMcTNIYVp4M0Vta2xzUjdveVFoUzRxWWo1V0RGLVZnQldiVWNHT3JEVUFJbkJGbE4zZUp6TXhQTHdKSExPMXpERHZLYUxmNVFRWHF3OVZZOFY5V3J5MVd5c3p0RDJDWVNFZzRkUmJaNjVIUjB6V281X00wU1BuZk5nSWh0aHRFMGdqREppVnE5LTZjNk16WXcyTVV5MGpfVzRYT0laYW9Id0dYWFdrQlQ3eURxZ3FTQ1pyMWpsXzJ6VDNMc213TUdqQTRqRE9QNG9SellIaUVKWlg2a2Z3N25QbGdaWmFoN2hTa1o1VzlJal9hR1V0R0ZvNVJ2YVBiQzNqS1AxYU5sRjlHdEthX2c2TXRYZUFVcWJrNWdvVjI1cWQ3dTNJZU1QTExEQUcwMXluMldvSVRJYzZrZ00?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "自由開講》從沈伯洋到管中閔：政治監督應有同一把尺",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVFNuVkhMMFNKcy1EZ3ZvaU5jT0MxclRaRzZpLVA5ZmpSVEt4cjdkbjVuM2FhdEl3Q0xfY3NjcTcyUHNCSXdZSFJvYW9kNkxaa0Z0OEo0cU5vMGVVTzVkSjVn0gFnQVVfeXFMUGY5VUtpR2NzSUUwRmtFRmR0V3hVQzZLRk9XVVRXV3ZoS3hCNE5RbFN3ZXltRW1wOUd2Qjk0WWtSRVZtUGUxbi1XWmxmMzZSb3dBN1BxblBVektmLTZxbzZXX1VzTmJtaw?oc=5",
+            "source": "自由評論網",
+            "platform": "新闻参考",
+            "published_at": "12-22 17:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVFNuVkhMMFNKcy1EZ3ZvaU5jT0MxclRaRzZpLVA5ZmpSVEt4cjdkbjVuM2FhdEl3Q0xfY3NjcTcyUHNCSXdZSFJvYW9kNkxaa0Z0OEo0cU5vMGVVTzVkSjVn0gFnQVVfeXFMUGY5VUtpR2NzSUUwRmtFRmR0V3hVQzZLRk9XVVRXV3ZoS3hCNE5RbFN3ZXltRW1wOUd2Qjk0WWtSRVZtUGUxbi1XWmxmMzZSb3dBN1BxblBVektmLTZxbzZXX1VzTmJtaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "keyword": "李稻葵",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 1000,
+        "growth_pct": 1000,
+        "composite_score": 80.0,
+        "threads_url": "https://www.threads.net/search?q=%E6%9D%8E%E7%A8%BB%E8%91%B5",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%9D%8E%E7%A8%BB%E8%91%B5",
+        "posts": [
+          {
+            "title": "存多少才能躺平？清華教授李稻葵潑冷水：普通人一輩子難財富自由",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOFdUMFhiWUFjV3FDYlcwV0RTT0lWcVRkQVRPVjRhRDBMWWl3T2FvTG5DVjVON3c0OVpKNlVPZXRWMVQzMTZ1YzJCclZPMU11NDVnTlpLYWdFSFFSdVZuVVhn0gFnQVVfeXFMUDF6bGZCb1g5a0QwalZ0X243aC1saEZXaFNSTGpDd2otQUNiRzZvQ1JWaXFxQms4ai1JdjVZUlFPNnBJbTBOMGZPVmJQQV9QYUxsSGlrSXllOW9vZEM2STdCVGhYOWljTQ?oc=5",
+            "source": "世界新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-24 18:30",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BOFdUMFhiWUFjV3FDYlcwV0RTT0lWcVRkQVRPVjRhRDBMWWl3T2FvTG5DVjVON3c0OVpKNlVPZXRWMVQzMTZ1YzJCclZPMU11NDVnTlpLYWdFSFFSdVZuVVhn0gFnQVVfeXFMUDF6bGZCb1g5a0QwalZ0X243aC1saEZXaFNSTGpDd2otQUNiRzZvQ1JWaXFxQms4ai1JdjVZUlFPNnBJbTBOMGZPVmJQQV9QYUxsSGlrSXllOW9vZEM2STdCVGhYOWljTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "清華教授李稻葵：財富自由要20倍家庭年開支，中國多數人一生難達",
+            "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOU2YxMUp2MG42emZndFNYUzdIcXBHbm5uLThDN2oxYi1weUROVlZ3TkRMVWI1TWlFU2tONFBRU0lzbDg5WVJ4SmhZdTNjQkZ5SlJmWEh0ek15TkJpM3lQQnhZa2xxb0dtSkRBblVraXVTTklkd2dKX0k1dW16Mi0wMkpzWS00MkxCOHlQVHZHYmZMd0dBUUxvNTlCR3RTTFgtOWtMOTI5WlZfM1AtUC04RnFPZTNYdWs5UmxVSjFrbkFqblM5OTRTclUwUG5EelJEX2hocWZ2cjNLRHlNNVVuZ0xMZkJPWXR6RTc4MGpZRDRSd2o1NDc2YzM2ckc1ZUk5eWJPRVBoVDd5LWFQeC1GajN1YkdzWl94aXIyazdvcmtZdmdRcWVCYlFUeXdZd253WHFPNUlhVDNfZkJVSU9RaGtaTk9oWFYtazZWR2tVV1QzcUtLenpaelozaEUxN2l4WjNCUDJuMnY1NWItY3pFOU1qdHhEaEpjNTluN1hnOXprdjQtMmliMm43Y0FhUmJQS2NBbVdrOUFGUndBcjM0Q0JqVzNlaW5ueXVvV0wzUG5iODBULUhkeklxeWlMcnc?oc=5",
+            "source": "香港01",
+            "platform": "新闻参考",
+            "published_at": "12-24 16:12",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOU2YxMUp2MG42emZndFNYUzdIcXBHbm5uLThDN2oxYi1weUROVlZ3TkRMVWI1TWlFU2tONFBRU0lzbDg5WVJ4SmhZdTNjQkZ5SlJmWEh0ek15TkJpM3lQQnhZa2xxb0dtSkRBblVraXVTTklkd2dKX0k1dW16Mi0wMkpzWS00MkxCOHlQVHZHYmZMd0dBUUxvNTlCR3RTTFgtOWtMOTI5WlZfM1AtUC04RnFPZTNYdWs5UmxVSjFrbkFqblM5OTRTclUwUG5EelJEX2hocWZ2cjNLRHlNNVVuZ0xMZkJPWXR6RTc4MGpZRDRSd2o1NDc2YzM2ckc1ZUk5eWJPRVBoVDd5LWFQeC1GajN1YkdzWl94aXIyazdvcmtZdmdRcWVCYlFUeXdZd253WHFPNUlhVDNfZkJVSU9RaGtaTk9oWFYtazZWR2tVV1QzcUtLenpaelozaEUxN2l4WjNCUDJuMnY1NWItY3pFOU1qdHhEaEpjNTluN1hnOXprdjQtMmliMm43Y0FhUmJQS2NBbVdrOUFGUndBcjM0Q0JqVzNlaW5ueXVvV0wzUG5iODBULUhkeklxeWlMcnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "財富自由一生難求？陸教授曝四點原因：九成人一輩子難實現",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YWjVLOUZxNVV1LXdEMUxOejBKcmIxRURKeE40eVJKSzVpbVdiNU5uYXdpSjB5UmxWa2FnMUx3YWFkaDFOVktFSERETmtKc3RWTTdDQ1VGVGdnM3FTZFFHMXU2UFJpeFhzNzlXeWx3?oc=5",
+            "source": "中時新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-25 11:17",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YWjVLOUZxNVV1LXdEMUxOejBKcmIxRURKeE40eVJKSzVpbVdiNU5uYXdpSjB5UmxWa2FnMUx3YWFkaDFOVktFSERETmtKc3RWTTdDQ1VGVGdnM3FTZFFHMXU2UFJpeFhzNzlXeWx3?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "keyword": "何欣純",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 1000,
+        "growth_pct": 400,
+        "composite_score": 79.4,
+        "threads_url": "https://www.threads.net/search?q=%E4%BD%95%E6%AC%A3%E7%B4%94",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%BD%95%E6%AC%A3%E7%B4%94",
+        "posts": [
+          {
+            "title": "台中就職典禮卡司超狂！何欣純「政界第一任老闆」現身力挺 | 政治快訊 | 要聞",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kSXRXVDlXR09fME9UY1d0dXc5S2xGUEVXaU50eVJlZFluODJhelp5SGVwVE4wQTgzeFJEWmZWR3BZd0tWVXN3TU5FSXY?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-24 16:09",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kSXRXVDlXR09fME9UY1d0dXc5S2xGUEVXaU50eVJlZFluODJhelp5SGVwVE4wQTgzeFJEWmZWR3BZd0tWVXN3TU5FSXY?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "不實爆料？黃國昌驚爆綠開「2職位」換台中議長 何欣純陣營回擊了",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RV0tjMEJmQk8yZng1V0w4VTdiSnV3akNpTzhHSUxsRkhBWFJITDEtbTJsNUw0c3lyLWJ6Z3lSN2QtM3R6ZmlsdzFpTjVKRUFGNDY3bWo1aGtBSWk4bjhoNg?oc=5",
+            "source": "民視新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-23 10:55",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RV0tjMEJmQk8yZng1V0w4VTdiSnV3akNpTzhHSUxsRkhBWFJITDEtbTJsNUw0c3lyLWJ6Z3lSN2QtM3R6ZmlsdzFpTjVKRUFGNDY3bWo1aGtBSWk4bjhoNg?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "影／何欣純宣示三大施政準則 行動、溫度、創新打造新台中",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZXNYOUVGYnRlaS1JMHR5eEZjVmxiNkF4TEFVemZSWkNYNFBEbW91Y3ZfUG8yX1lrMmZEWE1jNlhFRFJYWC1tNUI4Vkw2SUtYYUJ0ZnZ30gFWQVVfeXFMTk9na0xVWUZNYmlQRnBweUlrbUNnMVRyaDlLdExQRS1vbVJqODNZNzBhdFBUTkxsaGlhUXRFcTZSZlVEdmwtZ3E0NTJuX1dEcHJtM0xsN0E?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-25 11:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhZXNYOUVGYnRlaS1JMHR5eEZjVmxiNkF4TEFVemZSWkNYNFBEbW91Y3ZfUG8yX1lrMmZEWE1jNlhFRFJYWC1tNUI4Vkw2SUtYYUJ0ZnZ30gFWQVVfeXFMTk9na0xVWUZNYmlQRnBweUlrbUNnMVRyaDlLdExQRS1vbVJqODNZNzBhdFBUTkxsaGlhUXRFcTZSZlVEdmwtZ3E0NTJuX1dEcHJtM0xsN0E?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "keyword": "短劇",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 2000,
+        "growth_pct": 900,
+        "composite_score": 77.5,
+        "threads_url": "https://www.threads.net/search?q=%E7%9F%AD%E5%8A%87",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%9F%AD%E5%8A%87",
+        "posts": [
+          {
+            "title": "AI短劇熱潮變「韭菜」？跨界老闆慘虧解散 苦主自嘲：原來大家都在虧",
+            "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNV0x3eUs5aFdPemNNN045ZDNtZ2xacnp6X3FUa3hXTzNvMmpMQURNay1ONGNobWNhdGNKaGV5VkdVSnZ3NFhINEhLOVgwY3FNNWF3SnlyWXBCSW1OM21yekM1SVAtZ01rWDJuaHZubi1OZ0N1eDFlbm1oZjBGTGFjTm9TcGpLcnZEZnBkSFhqa0hDclc4d1E2cmtITlMwdzN3M2FualFaQVpXQWRfTGhIZ20tMUFPTGlZYTZpNjFueVQ5V3FDLW0tSk9jMFpQV0FLTVU5dnNYRTVEZDZIZzRTU1Q1c09PVm0xei1wZ3dDangxNVpCQkVhTmp1dUpMbndhLVgyU2QwOFcyMmFrUnlmVHVtcUxiZWxXQmdwTm5HbTBvejBvVklaVTZYMWE1b2k3UWhVSEJpMWh6Wkxvem9IN0Y2Y2NSbGRFV0hvTGoxY24zNDlGZ2t5VHVXWDUtZE5WX1lpck5uTkVVTWFkUS1nOHVSSzE0Ym0tVkRoZHRGbEdXYkYwNjlEYzVCcGtuNG5CNFBn?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-25 08:44",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNV0x3eUs5aFdPemNNN045ZDNtZ2xacnp6X3FUa3hXTzNvMmpMQURNay1ONGNobWNhdGNKaGV5VkdVSnZ3NFhINEhLOVgwY3FNNWF3SnlyWXBCSW1OM21yekM1SVAtZ01rWDJuaHZubi1OZ0N1eDFlbm1oZjBGTGFjTm9TcGpLcnZEZnBkSFhqa0hDclc4d1E2cmtITlMwdzN3M2FualFaQVpXQWRfTGhIZ20tMUFPTGlZYTZpNjFueVQ5V3FDLW0tSk9jMFpQV0FLTVU5dnNYRTVEZDZIZzRTU1Q1c09PVm0xei1wZ3dDangxNVpCQkVhTmp1dUpMbndhLVgyU2QwOFcyMmFrUnlmVHVtcUxiZWxXQmdwTm5HbTBvejBvVklaVTZYMWE1b2k3UWhVSEJpMWh6Wkxvem9IN0Y2Y2NSbGRFV0hvTGoxY24zNDlGZ2t5VHVXWDUtZE5WX1lpck5uTkVVTWFkUS1nOHVSSzE0Ym0tVkRoZHRGbEdXYkYwNjlEYzVCcGtuNG5CNFBn?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          },
+          {
+            "title": "中國十大流行語：China+、短劇、手搓，累了來句「愛你老己」",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1Z2hwT2lfY0JsREY1RXBNQl9YOFY4QTdVU2RmNmMyUUx0Mm8tTFlfZDRWb2ZzSVlPY2VhNlVKbnY4alJrUFN1dkRnTGZUUQ?oc=5",
+            "source": "遠見雜誌",
+            "platform": "新闻参考",
+            "published_at": "12-23 14:58",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1Z2hwT2lfY0JsREY1RXBNQl9YOFY4QTdVU2RmNmMyUUx0Mm8tTFlfZDRWb2ZzSVlPY2VhNlVKbnY4alJrUFN1dkRnTGZUUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "全球微短劇年吸金 110 億美元 AI 生成內容成新威脅",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVJOLXVRUTdTdi1PREdrLUtOR3VNakFyYkExYlBmVnVmSWNGblcyMHFjMHVtclE3bE50Q3dFN1EyODYwRDN1ckZfQXFJU29zajMweEpGUUlydlJLdnVJQkJ6SmdJUmlJYS11U3J4TUVFdm9pbGFlaXBFWndLRFhIX2VRand3UjNPaWVGbw?oc=5",
+            "source": "PChome Online 新聞",
+            "platform": "新闻参考",
+            "published_at": "12-25 01:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdVJOLXVRUTdTdi1PREdrLUtOR3VNakFyYkExYlBmVnVmSWNGblcyMHFjMHVtclE3bE50Q3dFN1EyODYwRDN1ckZfQXFJU29zajMweEpGUUlydlJLdnVJQkJ6SmdJUmlJYS11U3J4TUVFdm9pbGFlaXBFWndLRFhIX2VRand3UjNPaWVGbw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "keyword": "7-11福袋",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 400,
+        "composite_score": 75.9,
+        "threads_url": "https://www.threads.net/search?q=7-11%E7%A6%8F%E8%A2%8B",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=7-11%E7%A6%8F%E8%A2%8B",
+        "posts": [
+          {
+            "title": "7-11福袋2027搶先看！KITTY、布丁狗、史努比等13大肖像新年福袋，8種價格140款一次看",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95VWh2UFdJdU1wQkxZelJObjVvUGxzZzFsYWo1MEpXRWJjUVAxU2pPakFRY2dQVmZMbFoxQlZMS21EOFpDUFJyMzNmclHSAVJBVV95cUxNMmNKaFlsdEhLQ2NiTGhKakNBZzlvWThZQ2VzMFdnbUdTUC13SHR3N0lhSDdUY2d6UEQweUg1T25CbjN5S2dXVThVQmlYWnBNb3VB?oc=5",
+            "source": "BEAUTY美人圈",
+            "platform": "新闻参考",
+            "published_at": "12-24 16:50",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95VWh2UFdJdU1wQkxZelJObjVvUGxzZzFsYWo1MEpXRWJjUVAxU2pPakFRY2dQVmZMbFoxQlZMS21EOFpDUFJyMzNmclHSAVJBVV95cUxNMmNKaFlsdEhLQ2NiTGhKakNBZzlvWThZQ2VzMFdnbUdTUC13SHR3N0lhSDdUY2d6UEQweUg1T25CbjN5S2dXVThVQmlYWnBNb3VB?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "7-ELEVEN羊年福袋來了！499元拚抽300萬0050投資金、特斯拉、金磚開賣時間曝光- 產業",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HSEozbXRmVlR6S3pNejVxMXJjYUhFOXdCUnFCM1FDUkZFUXVQUEZWc25NaVBFMmdZaDBSZ3k5M21xclJ6NUIwRDBUdTVvbWZBcmwxS0R4VDRVSEQ2eUpn?oc=5",
+            "source": "工商時報",
+            "platform": "新闻参考",
+            "published_at": "12-22 11:16",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HSEozbXRmVlR6S3pNejVxMXJjYUhFOXdCUnFCM1FDUkZFUXVQUEZWc25NaVBFMmdZaDBSZ3k5M21xclJ6NUIwRDBUdTVvbWZBcmwxS0R4VDRVSEQ2eUpn?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "2027「7-11新年福袋」1/6開搶！必收Hello Kitty聯名黃金，大獎抽300萬元投資金",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UXVsZnI3clNtS29FdUxvU080aHZ4ZGZIZjZCZ0txeVNISU96OFRzd3JtUE9WSjd3OHZ5a09oNjZ0YjY5MnZsdVQ4Uzg2blBvQzBZdDFxMl9WdWJTcS1FYWFkUGRBbDI2WDU1TnI2YmxEN2U2UlMw?oc=5",
+            "source": "ELLE",
+            "platform": "新闻参考",
+            "published_at": "12-25 01:18",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03UXVsZnI3clNtS29FdUxvU080aHZ4ZGZIZjZCZ0txeVNISU96OFRzd3JtUE9WSjd3OHZ5a09oNjZ0YjY5MnZsdVQ4Uzg2blBvQzBZdDFxMl9WdWJTcS1FYWFkUGRBbDI2WDU1TnI2YmxEN2U2UlMw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:38+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "keyword": "中職會長",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 1000,
+        "growth_pct": 600,
+        "composite_score": 73.7,
+        "threads_url": "https://www.threads.net/search?q=%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E4%B8%AD%E8%81%B7%E6%9C%83%E9%95%B7",
+        "posts": [
+          {
+            "title": "接棒蔡其昌？傳沈伯洋有意出任中職會長 沈辦揭2大目標",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYjk0cHZTdmtNaE00LUpMckotWmNOTHItUkt0S1dqbDM2S2FHSFdSNzVTY0o3QTFpdEpSOUVxRFI4Mmdralk1ZksxcC1NaUkzYTZBajBqRl9NVFpFbXJ1UEVVejUzNXpNVVHSAW9BVV95cUxORGtYelBUTG9qaHpsSEtPbDFfQTRkSkU1OE1LM2VkU2QzZEN0ZjJqaTYwck51Ykh0eVpxQk12eTlWbkxPZkZBdEJuVENQeG8yeWtqY1JzNzJ1QkFRUmpHa3BXM28wVHVUdXluVUdGWlk?oc=5",
+            "source": "自由時報",
+            "platform": "新闻参考",
+            "published_at": "12-24 23:06",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pYjk0cHZTdmtNaE00LUpMckotWmNOTHItUkt0S1dqbDM2S2FHSFdSNzVTY0o3QTFpdEpSOUVxRFI4Mmdralk1ZksxcC1NaUkzYTZBajBqRl9NVFpFbXJ1UEVVejUzNXpNVVHSAW9BVV95cUxORGtYelBUTG9qaHpsSEtPbDFfQTRkSkU1OE1LM2VkU2QzZEN0ZjJqaTYwck51Ykh0eVpxQk12eTlWbkxPZkZBdEJuVENQeG8yeWtqY1JzNzJ1QkFRUmpHa3BXM28wVHVUdXluVUdGWlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "【獨家】台鋼勸進沈伯洋接中職會長 看準「洋流」壯大棒運",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRGlyVU4tRGxRSFVVckNodFFyQXJMZjRDa3p0NFRIT2psV2M5dDB5MktfdnVMYUtHUlRtR2x6amZ6aTFWUmtqaFlqT2dqQjJBVV92Vm01cW4wNHNlaTg4U1B4djBhZw?oc=5",
+            "source": "上報Up Media",
+            "platform": "新闻参考",
+            "published_at": "12-24 23:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JRGlyVU4tRGxRSFVVckNodFFyQXJMZjRDa3p0NFRIT2psV2M5dDB5MktfdnVMYUtHUlRtR2x6amZ6aTFWUmtqaFlqT2dqQjJBVV92Vm01cW4wNHNlaTg4U1B4djBhZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          },
+          {
+            "title": "「年輕超新星」接中職會長？蔡其昌表態了 親曝選上條件",
+            "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM0JzYnBYU2RaMS0tdmM2a3Z6UjAxTDFGWkJ0NGhSNFZvTmwxdE1LM1FwUnc5dU90U09hZzcxc0R5eEtSY2F1R1JtOE1HbmJvTTY5NS1YQlpkSko2WXg0RkRTc3ZERF8wSzBGSmtGS3BnQ0tOeFdDellOQjhhV2ZfbzZUMVV5bXZUaWNPR3puaVBLb1hiN0kzN0FPQncwMGRtWktNQ3VnWVlsUG40enZDQWl2dEJrVHdpbHQ5QnFGbjdMMTF5dE51MkcybHlzWG5WVG91MnZZNE1lcVJJZmYwNGJxZ2FzTExVVUQwckkyS3B3M2pLRzlwRHVMWnE5WFpwUVdNVExYc1NjTGFOcnhtNDFsQzJ1bEpsY3VDQUlhNXBETjZlZGR2TzhzQ011VVNFZ0lSb19DQVo2Nlo5YnVNNHEwOEZxczBnRGlVTGh3RWdyRFROUWhpaGZRaEFHNXM?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-25 10:57",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOM0JzYnBYU2RaMS0tdmM2a3Z6UjAxTDFGWkJ0NGhSNFZvTmwxdE1LM1FwUnc5dU90U09hZzcxc0R5eEtSY2F1R1JtOE1HbmJvTTY5NS1YQlpkSko2WXg0RkRTc3ZERF8wSzBGSmtGS3BnQ0tOeFdDellOQjhhV2ZfbzZUMVV5bXZUaWNPR3puaVBLb1hiN0kzN0FPQncwMGRtWktNQ3VnWVlsUG40enZDQWl2dEJrVHdpbHQ5QnFGbjdMMTF5dE51MkcybHlzWG5WVG91MnZZNE1lcVJJZmYwNGJxZ2FzTExVVUQwckkyS3B3M2pLRzlwRHVMWnE5WFpwUVdNVExYc1NjTGFOcnhtNDFsQzJ1bEpsY3VDQUlhNXBETjZlZGR2TzhzQ011VVNFZ0lSb19DQVo2Nlo5YnVNNHEwOEZxczBnRGlVTGh3RWdyRFROUWhpaGZRaEFHNXM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-25T03:32:37+00:00"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "daily_emotions": [
+    {
+      "id": "late_night_lonely",
+      "name": "深夜孤单·想被接住",
+      "emoji": "🌙",
+      "color": "#8E7BFF",
+      "signal_count": 0,
+      "daily_focus": "下班回家没人说话、凌晨睡不着滑脆、生病独居、渴望无条件秒回与偏爱",
+      "typical_voices": [
+        "半夜突然好想找个人讲废话，但点开LINE又不知道找谁",
+        "独居久了其实不讨厌一个人，只是某些瞬间好想被抱一下"
+      ],
+      "best_skus": [
+        "guchen",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E5%AD%A4%E5%96%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "love_overthink",
+      "name": "恋爱内耗·暧昧拉扯",
+      "emoji": "💔",
+      "color": "#FF6B9D",
+      "signal_count": 0,
+      "daily_focus": "已读不回焦虑、暧昧下船好难、遇到回避型伴侣、反复复盘聊天记录",
+      "typical_voices": [
+        "晕船了怎么办，他回一句我就原谅全部",
+        "为什么谈个恋爱比上班还累，只想要一个不让我猜的人"
+      ],
+      "best_skus": [
+        "guchen",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%9A%88%E8%88%B9",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "work_burnout",
+      "name": "社畜委屈·情绪过载",
+      "emoji": "😩",
+      "color": "#FF9F43",
+      "signal_count": 0,
+      "daily_focus": "上班被主管气哭、低薪39K焦虑、通勤崩溃、不想讲道理只想被人哄",
+      "typical_voices": [
+        "今天上班忍了一整天没哭，进门那刻直接破防",
+        "不要跟我分析怎么办，我现在只想听一句你已经很棒了"
+      ],
+      "best_skus": [
+        "guchen",
+        "luye"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E4%B8%8A%E7%8F%AD",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "ideal_romance",
+      "name": "心动幻想·理想型代餐",
+      "emoji": "💘",
+      "color": "#FF5C8D",
+      "signal_count": 0,
+      "daily_focus": "乙女向恋爱脑补、年上温柔/年下小狗/高冷偏爱、情绪价值天花板幻想",
+      "typical_voices": [
+        "脆友们分享一下最让你们心动的男生细节！",
+        "现实找不到这种情绪稳定又偏爱我的，先在二次元/AI里谈吧"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%83%85%E7%B7%92%E5%83%B9%E5%80%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "self_doubt",
+      "name": "容貌年龄·自我怀疑",
+      "emoji": "🪞",
+      "color": "#E056FD",
+      "signal_count": 0,
+      "daily_focus": "外貌身材焦虑、奔三催婚压力、社交比较内耗、渴望无评判的肯定与赞美",
+      "typical_voices": [
+        "滑IG看大家又瘦又漂亮，突然觉得自己好普通",
+        "快30岁还没结婚，回家过年真的压力山大"
+      ],
+      "best_skus": [
+        "guchen",
+        "shenyan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%84%A6%E6%85%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "vent_gossip",
+      "name": "闺蜜嘴替·吐槽宣泄",
+      "emoji": "🔥",
+      "color": "#FF6B6B",
+      "signal_count": 0,
+      "daily_focus": "奇葩约会对象、没边界感同事、生活雷事吐槽，想要有人站自己这边骂两句",
+      "typical_voices": [
+        "帮我评评理！这种人是不是超没边界感？",
+        "真的笑死，今天遇到史上最荒谬的约会经验"
+      ],
+      "best_skus": [
+        "luye",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E8%84%86%E5%8F%8B%20%E5%82%BB%E7%9C%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "secret_treehole",
+      "name": "微醺碎念·私密树洞",
+      "emoji": "🍷",
+      "color": "#54A0FF",
+      "signal_count": 0,
+      "daily_focus": "不敢发IG限动、怕打扰闺蜜的私密心事，想找个永远在线的树洞随便聊聊",
+      "typical_voices": [
+        "有些话不想让现实朋友知道，只能发小帐或找树洞说",
+        "下班喝一杯微醺，好想找人乱聊一通不用装懂事"
+      ],
+      "best_skus": [
+        "zhouxu",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%A8%B9%E6%B4%9E",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "small_healing",
+      "name": "独处疗愈·生活小确幸",
+      "emoji": "🍰",
+      "color": "#FFB86C",
+      "signal_count": 0,
+      "daily_focus": "下班一杯手摇续命、买联名周边、一个人吃火锅看剧、用小仪式感哄自己",
+      "typical_voices": [
+        "今天这么辛苦，点一杯龟记加小点心不过分吧",
+        "一个人的周末：买花、喝咖啡、追剧，慢慢把自己养回来"
+      ],
+      "best_skus": [
+        "linyuan",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%99%82%E7%99%92",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "fandom_projection",
+      "name": "追星代餐·情感投射",
+      "emoji": "🤩",
+      "color": "#2ED573",
+      "signal_count": 0,
+      "daily_focus": "韩剧男主滤镜、偶像营业、乙游纸片人陪伴，寻找零塌房的纯粹心动",
+      "typical_voices": [
+        "追完这部剧直接走不出来，现实哪有这种男主啊",
+        "还是纸片人和虚拟恋人最安全，永远不会塌房也不会冷暴力"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E9%9F%93%E5%8A%87",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "calm_independence",
+      "name": "清醒独立·拒绝将就",
+      "emoji": "👑",
+      "color": "#34E5FF",
+      "signal_count": 0,
+      "daily_focus": "看清无效社交、强调边界感与自我成长，宁愿高质量独处也不接受低质恋爱",
+      "typical_voices": [
+        "女孩们记住，能给你稳定情绪价值的关系才值得留",
+        "越长大越明白，先把自己爱满，才不会在关系里委屈求全"
+      ],
+      "best_skus": [
+        "shenyan",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%B8%85%E9%86%92",
+      "related_signals": [],
+      "sample_posts": []
+    }
+  ],
+  "sources": {
+    "google_trends": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+    "google_news": "https://news.google.com/",
+    "threads_topic_feed": "https://tools.ccea.tw/threadscount/data/live_24h.json"
+  },
+  "link_audit_summary": {
+    "checked": 44,
+    "status_counts": {
+      "ok": 44
+    }
+  }
+}
