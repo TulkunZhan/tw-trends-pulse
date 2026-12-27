@@ -1,0 +1,3029 @@
+{
+  "schema_version": "3.0",
+  "region": "TW",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:58:33.845018+08:00",
+  "next_update_hint": "2026-12-28 10:58 +08:00",
+  "total_scanned": 110,
+  "top15": [
+    {
+      "rank": 1,
+      "keyword": "張晨光",
+      "volume": 20000,
+      "growth_pct": 1000,
+      "composite_score": 96.9,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [],
+      "started_at": "2026-12-26T14:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 5.8
+        },
+        {
+          "label": "14:00",
+          "value": 19.3
+        },
+        {
+          "label": "16:00",
+          "value": 35.2
+        },
+        {
+          "label": "18:00",
+          "value": 45.9
+        },
+        {
+          "label": "20:00",
+          "value": 54.6
+        },
+        {
+          "label": "22:00",
+          "value": 62.2
+        },
+        {
+          "label": "00:00",
+          "value": 69.1
+        },
+        {
+          "label": "02:00",
+          "value": 75.4
+        },
+        {
+          "label": "04:00",
+          "value": 81.2
+        },
+        {
+          "label": "06:00",
+          "value": 86.7
+        },
+        {
+          "label": "08:00",
+          "value": 91.9
+        },
+        {
+          "label": "10:00",
+          "value": 96.9
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "70歲張晨光昔遭刑事起訴！一度被反鎖攝影棚 官司結局竟改寫影帝人生",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FOWtLTDNBQ1Z0SVdLWktPZWRRZ0xTZ2ZNdTB6YUhaN0lLYWllYWRwZ3RBQ1VCbW0tYzBwc2ZRc1c2bHhIYmVCUGdmU1QwaVlHUXFn?oc=5",
+          "source": "鏡報",
+          "platform": "新闻参考",
+          "published_at": "12-27 08:51",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FOWtLTDNBQ1Z0SVdLWktPZWRRZ0xTZ2ZNdTB6YUhaN0lLYWllYWRwZ3RBQ1VCbW0tYzBwc2ZRc1c2bHhIYmVCUGdmU1QwaVlHUXFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "張晨光曾被反鎖攝影棚！陳剛信揭「檢察官突襲搜證」告到底反捧出金鐘影帝",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDVZNVQtWmt5UWYwajVIeGhfUFQ5V1owbC0yczlfMVZJWUhQd2ZuMk9xd3lzRlRtX3A5amhpZ3BzYjNhbVFmSlIwNTBBTHIwNFZ1ZWJZUjNxb0ZsanhDNmxZd1RNQkM4alhWSUVWY0lYM0NRUFlfeDV4a2xIUjMtLVZFbURZWEJiTXc?oc=5",
+          "source": "壹蘋新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-26 18:55",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDVZNVQtWmt5UWYwajVIeGhfUFQ5V1owbC0yczlfMVZJWUhQd2ZuMk9xd3lzRlRtX3A5amhpZ3BzYjNhbVFmSlIwNTBBTHIwNFZ1ZWJZUjNxb0ZsanhDNmxZd1RNQkM4alhWSUVWY0lYM0NRUFlfeDV4a2xIUjMtLVZFbURZWEJiTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "台男星曾遭刑事起訴 檢察官搜索中視 結局竟成就金鐘影帝",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ODd4Q2hTSWloUVhzYWlDZy1MZF9BMVE1bHlwRjktb2dxMzBaenlyVnJncmE2SC1kejFubUNIUlNXNjJ4T25ZaXJ4dmlsNXFYSFlsclAyNVZMRmxzWFcxMjRB0gFnQVVfeXFMTnI1di10MGNjd2hNUVFzQ3k4VDk3c3FhakxxRmtCb2ZacmhMWGtnTmVfZEhqeG8yOENNMS0yUzBxSVcxSzluc25aTEM5b0R2WjIzOVQ5a192RnkxZmFPRkNYc3JMSUhSaw?oc=5",
+          "source": "世界新聞網",
+          "platform": "新闻参考",
+          "published_at": "12-26 22:28",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ODd4Q2hTSWloUVhzYWlDZy1MZF9BMVE1bHlwRjktb2dxMzBaenlyVnJncmE2SC1kejFubUNIUlNXNjJ4T25ZaXJ4dmlsNXFYSFlsclAyNVZMRmxzWFcxMjRB0gFnQVVfeXFMTnI1di10MGNjd2hNUVFzQ3k4VDk3c3FhakxxRmtCb2ZacmhMWGtnTmVfZEhqeG8yOENNMS0yUzBxSVcxSzluc25aTEM5b0R2WjIzOVQ5a192RnkxZmFPRkNYc3JMSUhSaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%BC%B5%E6%99%A8%E5%85%89",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BC%B5%E6%99%A8%E5%85%89",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%BC%B5%E6%99%A8%E5%85%89"
+    },
+    {
+      "rank": 2,
+      "keyword": "陽明山下雪",
+      "volume": 50000,
+      "growth_pct": 1000,
+      "composite_score": 96.1,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "請告訴我關於東亞寒潮南下以及台灣轉乾冷天氣的最新消息與保暖建議",
+        "請告訴我入冬首波寒流與19縣市低溫特報的最新天氣預報,以及跨年元旦冷氣團的資訊。",
+        "鄭 明典",
+        "明天的天氣",
+        "氣溫",
+        "溫度"
+      ],
+      "started_at": "2026-12-26T13:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 5.8
+        },
+        {
+          "label": "14:00",
+          "value": 29.8
+        },
+        {
+          "label": "16:00",
+          "value": 41.0
+        },
+        {
+          "label": "18:00",
+          "value": 49.9
+        },
+        {
+          "label": "20:00",
+          "value": 57.5
+        },
+        {
+          "label": "22:00",
+          "value": 64.3
+        },
+        {
+          "label": "00:00",
+          "value": 70.5
+        },
+        {
+          "label": "02:00",
+          "value": 76.2
+        },
+        {
+          "label": "04:00",
+          "value": 81.6
+        },
+        {
+          "label": "06:00",
+          "value": 86.6
+        },
+        {
+          "label": "08:00",
+          "value": 91.5
+        },
+        {
+          "label": "10:00",
+          "value": 96.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "陽明山追雪注意！26日晚間起可能降雪，北市3階段交管、過管制點須掛雪鏈！",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mLVZoTlNaeV9iU2EtVjB2UnhMZUJuOEc2Y2F0Z3FpbjFDUkZOaUZUdHhCNFVFemEzVV9vZHRRbk1aOHZXVVp1U09FN00?oc=5",
+          "source": "JUKSY 街星",
+          "platform": "新闻参考",
+          "published_at": "12-26 14:35",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mLVZoTlNaeV9iU2EtVjB2UnhMZUJuOEc2Y2F0Z3FpbjFDUkZOaUZUdHhCNFVFemEzVV9vZHRRbk1aOHZXVVp1U09FN00?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "寒流追雪去》陽明山會下雪嗎？太平山、合歡山急交管 最新雪況一次看",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNSFBzVGRXa0tBVi04RjlJaWw5cExHbjBad2lhZ1dEcUFOQU14TmtHR3d6OG5oUHh1MERqWFRScGxJM3ZPbnBRTXRMc0xjQmpUZ09SaTI0aF9YWHhKd3RjR1JyUFpqSER4cHQ0TDc1cUZFRzY1MERfN0F2dWx6dW1iSUdickdwQ195eWQ4cURvQkRuTzRiQjdXR2k5YndPZWp4cmxpNUNkUDktVVcxR1RKTVRLRGNEdFNJa2RDV1YtQWx0YzZ3NngtTzNobkUxWGlZa0NiMDdqZHExVTBvd1FFazFGTXdjNHppUk5heGR6cmFZajhCWTEtY3k4M0t1Yjc5MGY2c1dWQVlpb3QySkJNd1NxN2M3SWlUQ01sRDlEQkNIU1ZncWFNS1c2X3JHcmJnMm9jMHRSN1BzZ2k3NTdRRXZnVmVqZWROQXlhOUtySHN4SEE3MzZWeFcxMjUtZXpIajJ4OTNlbG9aaEJTcDZXenlsT29qd2JFRUpPejhQVHhmekJD?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-26 17:09",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNSFBzVGRXa0tBVi04RjlJaWw5cExHbjBad2lhZ1dEcUFOQU14TmtHR3d6OG5oUHh1MERqWFRScGxJM3ZPbnBRTXRMc0xjQmpUZ09SaTI0aF9YWHhKd3RjR1JyUFpqSER4cHQ0TDc1cUZFRzY1MERfN0F2dWx6dW1iSUdickdwQ195eWQ4cURvQkRuTzRiQjdXR2k5YndPZWp4cmxpNUNkUDktVVcxR1RKTVRLRGNEdFNJa2RDV1YtQWx0YzZ3NngtTzNobkUxWGlZa0NiMDdqZHExVTBvd1FFazFGTXdjNHppUk5heGR6cmFZajhCWTEtY3k4M0t1Yjc5MGY2c1dWQVlpb3QySkJNd1NxN2M3SWlUQ01sRDlEQkNIU1ZncWFNS1c2X3JHcmJnMm9jMHRSN1BzZ2k3NTdRRXZnVmVqZWROQXlhOUtySHN4SEE3MzZWeFcxMjUtZXpIajJ4OTNlbG9aaEJTcDZXenlsT29qd2JFRUpPejhQVHhmekJD?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "急凍！陽明山體感逼近0度 北市可望「降雪」須掛雪鏈",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iWWpEZ1dablRwQ255a1Bwc1Y4cVFGVllmdWVUeVFaQlFTUklLOVhKQlVXUHd2Qk1FTFdpNG9Fc2hPOGxHNlgzRmloTG9pMnBpelIzag?oc=5",
+          "source": "東森新聞",
+          "platform": "新闻参考",
+          "published_at": "12-26 19:44",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iWWpEZ1dablRwQ255a1Bwc1Y4cVFGVllmdWVUeVFaQlFTUklLOVhKQlVXUHd2Qk1FTFdpNG9Fc2hPOGxHNlgzRmloTG9pMnBpelIzag?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%8B%E9%9B%AA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%8B%E9%9B%AA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%8B%E9%9B%AA"
+    },
+    {
+      "rank": 3,
+      "keyword": "line 綁 定",
+      "volume": 10000,
+      "growth_pct": 1000,
+      "composite_score": 93.1,
+      "is_active": true,
+      "category_id": "tech",
+      "category_name": "科技数码",
+      "category_color": "#34E5FF",
+      "related_queries": [
+        "line 綁定"
+      ],
+      "started_at": "2026-12-26T22:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 4.2
+        },
+        {
+          "label": "14:00",
+          "value": 4.8
+        },
+        {
+          "label": "16:00",
+          "value": 4.5
+        },
+        {
+          "label": "18:00",
+          "value": 3.7
+        },
+        {
+          "label": "20:00",
+          "value": 3.6
+        },
+        {
+          "label": "22:00",
+          "value": 20.1
+        },
+        {
+          "label": "00:00",
+          "value": 41.5
+        },
+        {
+          "label": "02:00",
+          "value": 55.4
+        },
+        {
+          "label": "04:00",
+          "value": 66.6
+        },
+        {
+          "label": "06:00",
+          "value": 76.3
+        },
+        {
+          "label": "08:00",
+          "value": 85.1
+        },
+        {
+          "label": "10:00",
+          "value": 93.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "LINE不能用了！官方宣布1/1起「帳號直接刪除」無法傳訊息打電話，1 類人服務全面終止",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uMGNDaXM4V0FleGZRUkJMeTEzajlnOGZfbGo0Z2g5UE50MnRFeS0xdjJodUhKTTcwRW9ITHhFdTN0SHl1X2V0djRmbXlwWkd0?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-26 14:58",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uMGNDaXM4V0FleGZRUkJMeTEzajlnOGZfbGo0Z2g5UE50MnRFeS0xdjJodUhKTTcwRW9ITHhFdTN0SHl1X2V0djRmbXlwWkd0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "小心Line帳號被砍掉！你綁定電話了嗎？ 自救3步驟一次看- 生活",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbmZJbWJSQTNsbW1Fck5ERENZdGY3YjFmYmVTQUhkdXU3VmxQTUJMR3o0SV9pR0lJZ0lHOHpfRTFmMC14QmpFZjl6eXp2XzlENU9semlmQWZ6S1ZGU3hr?oc=5",
+          "source": "工商時報",
+          "platform": "新闻参考",
+          "published_at": "12-22 15:08",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbmZJbWJSQTNsbW1Fck5ERENZdGY3YjFmYmVTQUhkdXU3VmxQTUJMR3o0SV9pR0lJZ0lHOHpfRTFmMC14QmpFZjl6eXp2XzlENU9semlmQWZ6S1ZGU3hr?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "LINE帳號沒綁定手機1/1秒被砍？3步驟自保，沒門號、換過電話怎辦？手機號碼已綁也要防2地雷",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R2xELXZzZmJZQTRHZjE2bnBrY3hMNTM4OHh4MW9GZWx4Ym14aUV4M1psUm9CcVJPOTZyMmY4N29ZQ2Y5bjBOV3RJTk1EVkE?oc=5",
+          "source": "城市學",
+          "platform": "新闻参考",
+          "published_at": "12-27 00:43",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R2xELXZzZmJZQTRHZjE2bnBrY3hMNTM4OHh4MW9GZWx4Ym14aUV4M1psUm9CcVJPOTZyMmY4N29ZQ2Y5bjBOV3RJTk1EVkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=line%20%E7%B6%81%20%E5%AE%9A",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=line%20%E7%B6%81%20%E5%AE%9A",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=line%20%E7%B6%81%20%E5%AE%9A"
+    },
+    {
+      "rank": 4,
+      "keyword": "阿部翔太",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 86.7,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [
+        "台鋼雄鷹",
+        "台鋼",
+        "台 鋼 雄 鷹"
+      ],
+      "started_at": "2026-12-26T21:10:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.9
+        },
+        {
+          "label": "14:00",
+          "value": 4.5
+        },
+        {
+          "label": "16:00",
+          "value": 4.2
+        },
+        {
+          "label": "18:00",
+          "value": 3.5
+        },
+        {
+          "label": "20:00",
+          "value": 5.2
+        },
+        {
+          "label": "22:00",
+          "value": 31.9
+        },
+        {
+          "label": "00:00",
+          "value": 45.3
+        },
+        {
+          "label": "02:00",
+          "value": 55.8
+        },
+        {
+          "label": "04:00",
+          "value": 64.8
+        },
+        {
+          "label": "06:00",
+          "value": 72.7
+        },
+        {
+          "label": "08:00",
+          "value": 80.0
+        },
+        {
+          "label": "10:00",
+          "value": 86.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "中職／台鋼罕見凌晨發重大消息！官宣簽下阿部翔太",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMnlXc0lQMlh6VWdJTW8wOHRhdkIyUFZhMWdKSXF4WEFEWmZYb1hFMUZFS3diMno2SVVOVExvbld3Y2c2WFROT2VsaDdmaDJYUFlv?oc=5",
+          "source": "東森新聞",
+          "platform": "新闻参考",
+          "published_at": "12-27 08:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMnlXc0lQMlh6VWdJTW8wOHRhdkIyUFZhMWdKSXF4WEFEWmZYb1hFMUZFS3diMno2SVVOVExvbld3Y2c2WFROT2VsaDdmaDJYUFlv?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "台鋼半夜宣布重磅補強！阿部翔太確定加盟 洪一中早給3字暗示",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQUkFqUXVZOEM0b0N1M1BWLXdzalNtS25zWEdUOU4wUkJwczhpQ1NjSjJwc0dKMU10eHNhSnFoWk1fVThxcnI5bFN5eFJjUWlGbDdocmFZWUdzZjdqZmZCVkp6Mm5WLW9kTDBDSGpRdWxTb1ZFeUF5NHhlSmVVZmN6Xzk0XzRETV9OeENNZW5qWDlnRDdRakdNamFoVDJ5MmdCb3BFbjhFVTVRd2kzRmhHZ3FXOW5kdzZWVlVfRGE2bEpCLUxYXy1nOTRpZXJnamR2MzQycnFUQkE2dWVBbEVyQlpmdjFMY1RWQ1dyYVBqc3hNUVRLcEotdVZtNlBWUm5tdHRWZ1ZHQUNoTGx6RlhmWGZXQjIxYTc0ZS1Tak5SOTJweEZ5WUpNMmRMLUF2c2VOVm9RX1N4R1pZOTVnS2dkNGNBTmt1aUFQQ2I5cEx6RWhQNFJMNVFwcmZVWG9nV1UyV1I3ck5xRktwYk4wRnROV0lWblpKU3NMci12bU5HYlNETEZK?oc=5",
+          "source": "Yahoo新聞",
+          "platform": "新闻参考",
+          "published_at": "12-27 05:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQUkFqUXVZOEM0b0N1M1BWLXdzalNtS25zWEdUOU4wUkJwczhpQ1NjSjJwc0dKMU10eHNhSnFoWk1fVThxcnI5bFN5eFJjUWlGbDdocmFZWUdzZjdqZmZCVkp6Mm5WLW9kTDBDSGpRdWxTb1ZFeUF5NHhlSmVVZmN6Xzk0XzRETV9OeENNZW5qWDlnRDdRakdNamFoVDJ5MmdCb3BFbjhFVTVRd2kzRmhHZ3FXOW5kdzZWVlVfRGE2bEpCLUxYXy1nOTRpZXJnamR2MzQycnFUQkE2dWVBbEVyQlpmdjFMY1RWQ1dyYVBqc3hNUVRLcEotdVZtNlBWUm5tdHRWZ1ZHQUNoTGx6RlhmWGZXQjIxYTc0ZS1Tak5SOTJweEZ5WUpNMmRMLUF2c2VOVm9RX1N4R1pZOTVnS2dkNGNBTmt1aUFQQ2I5cEx6RWhQNFJMNVFwcmZVWG9nV1UyV1I3ck5xRktwYk4wRnROV0lWblpKU3NMci12bU5HYlNETEZK?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "愛爾達體育家族. . 11月台捷交流賽首戰，阿部翔太先發3局\n讓捷克打線9上9下，飆出7次三振\n當時洪一中總教練一句「明年見」如今成真\n2027球季阿部翔太將披上台鋼雄鷹87號戰袍！\n-\n立刻訂閱收看\n➠ https://eltaott.tv/purchase/\n手機/行動/智慧電視一次滿足\n-\n#CPBL38 #CPBLonELTA",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHRoQllhUGVYRVFobGZPcjB0Z2VwYVI3eGNQNVZnRXZHQ0pLQ1Z3bnhxRm1SMHJEZFREclY5MTZhOEJuZ00zMnZpcGZDSHUyR3VwTG5WZUgxNHh3S3drcUdVR1U4dVU1YVpNZTlwcVpMLXltMko1RWhTLWdkaDlJM3loWHo1Q2gzMnFHdW9naWVPbzc4a0o4b1lWWG9LR2FXZTNQbTFQeGpQVS1ZdVVDd0dOano4WHhlQWp3X0NWWXU0ckNobUVpdHc3enQ0R092bHNCSjR3X09aYmk5UTRUX0tCZ0xhVEFTLUdXWUtqbXEyRDJCc2ozNDlrYmhwTFVNVDlUN20zaUdGcEN4dDVxV2hFRkdPR00ySVFDQXR0N1ZiT1Y0eERyOEIyVTZtZVdKaUE?oc=5",
+          "source": "Facebook",
+          "platform": "新闻参考",
+          "published_at": "12-27 08:51",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHRoQllhUGVYRVFobGZPcjB0Z2VwYVI3eGNQNVZnRXZHQ0pLQ1Z3bnhxRm1SMHJEZFREclY5MTZhOEJuZ00zMnZpcGZDSHUyR3VwTG5WZUgxNHh3S3drcUdVR1U4dVU1YVpNZTlwcVpMLXltMko1RWhTLWdkaDlJM3loWHo1Q2gzMnFHdW9naWVPbzc4a0o4b1lWWG9LR2FXZTNQbTFQeGpQVS1ZdVVDd0dOano4WHhlQWp3X0NWWXU0ckNobUVpdHc3enQ0R092bHNCSjR3X09aYmk5UTRUX0tCZ0xhVEFTLUdXWUtqbXEyRDJCc2ozNDlrYmhwTFVNVDlUN20zaUdGcEN4dDVxV2hFRkdPR00ySVFDQXR0N1ZiT1Y0eERyOEIyVTZtZVdKaUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA"
+    },
+    {
+      "rank": 5,
+      "keyword": "台鐵",
+      "volume": 20000,
+      "growth_pct": 200,
+      "composite_score": 85.8,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "台鐵出軌",
+        "火車出軌",
+        "自強號出軌",
+        "脫軌",
+        "出軌",
+        "請告訴我台鐵132次新自強號在台南柳營站出軌的最新狀況與疏運情形"
+      ],
+      "started_at": "2026-12-26T15:50:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 10.3
+        },
+        {
+          "label": "14:00",
+          "value": 13.7
+        },
+        {
+          "label": "16:00",
+          "value": 21.7
+        },
+        {
+          "label": "18:00",
+          "value": 31.3
+        },
+        {
+          "label": "20:00",
+          "value": 39.6
+        },
+        {
+          "label": "22:00",
+          "value": 47.1
+        },
+        {
+          "label": "00:00",
+          "value": 54.2
+        },
+        {
+          "label": "02:00",
+          "value": 61.0
+        },
+        {
+          "label": "04:00",
+          "value": 67.5
+        },
+        {
+          "label": "06:00",
+          "value": 73.8
+        },
+        {
+          "label": "08:00",
+          "value": 79.9
+        },
+        {
+          "label": "10:00",
+          "value": 85.8
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "台鐵新自強號柳營站昨出軌 今上午7時14分恢復單線雙向通車",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZDdLNXE3OFVkSy1vZlI1elRSRG5BVkhLaWR4WkpEWHRFRG82YnF6Y1NjT19GUTBDTGZZUmhhTWM3OE9tTld4NWhrLTBfekpj0gFWQVVfeXFMTnpzS3BNTFdBN1Q4dndsaDRyc2IxYVU3QjZGMkljdlZ0NFNyY3pkMHQ5TExWMWRQeWdWSkJJTXpabUVYOTFJWUg3SkhtbEsyVVNkcktvRnc?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-27 08:32",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZDdLNXE3OFVkSy1vZlI1elRSRG5BVkhLaWR4WkpEWHRFRG82YnF6Y1NjT19GUTBDTGZZUmhhTWM3OE9tTld4NWhrLTBfekpj0gFWQVVfeXFMTnpzS3BNTFdBN1Q4dndsaDRyc2IxYVU3QjZGMkljdlZ0NFNyY3pkMHQ5TExWMWRQeWdWSkJJTXpabUVYOTFJWUg3SkhtbEsyVVNkcktvRnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "台鐵重要新制「1/12全國同步實施」！火車票價錢不同了， 優惠資格方式一文看",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HREVycGd0Njc2djcyQ2EybmlUN3NQVFhWc3NUZ2JxSXJfc3BuaFVqT0oxZ3FKcTlLcGx0d0p0MEdzcHRsYjVIZ2QxdGlOcVRp?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-27 10:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HREVycGd0Njc2djcyQ2EybmlUN3NQVFhWc3NUZ2JxSXJfc3BuaFVqT0oxZ3FKcTlLcGx0d0p0MEdzcHRsYjVIZ2QxdGlOcVRp?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "【快訊／台鐵150次自強號凌晨故障！「中壢=七堵」路段停駛】\n（#起啵）",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQa3RGenY3S0Vqc1ViS0RjaFhkdk9aLTNQOU9GUjdzcWN1SDlrTjh3NWpJWjVFZHNXNFJrVlRwZnJvUGR1YWxmbk9XSENoRWFJYjhFbDZLRGpBbHJ3OU96S3NOVTN0U2xtcVBEX2gxbWo5N0hrM2hGN3Awc3hXVEpiWjRQWmlRcFZ0SmhOc2JMd0ZfRzZJMm9RSkRfRm0xdEw5dWxleGtaT2tmaUlMbHVjYzZ3MUI1ZGRFRVJ5WlRYRGF0MDFwUkEyeWItN1NHZmo2SDd6aTVmRk5RVGJEb1oxSi1ER0tfUUxFUzZZbjRRek5KcTZydlhkUldlekpOM1ZGUlZtZTR3LXEtVXFocGozd3JRLVltZmg2T3E3ZWtvMWRuMlpNQWxnRDdwS3oxdmcxZEJMTDhxTVVFQkZxY1JmZnZQTE0zWHhla0ZsWFRPWUFmTG9xM1J2Z0RXb053Q1BhekdCVzcwYmxGT3RKc054N0VXdmJRVXc?oc=5",
+          "source": "Facebook",
+          "platform": "新闻参考",
+          "published_at": "12-27 07:39",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQa3RGenY3S0Vqc1ViS0RjaFhkdk9aLTNQOU9GUjdzcWN1SDlrTjh3NWpJWjVFZHNXNFJrVlRwZnJvUGR1YWxmbk9XSENoRWFJYjhFbDZLRGpBbHJ3OU96S3NOVTN0U2xtcVBEX2gxbWo5N0hrM2hGN3Awc3hXVEpiWjRQWmlRcFZ0SmhOc2JMd0ZfRzZJMm9RSkRfRm0xdEw5dWxleGtaT2tmaUlMbHVjYzZ3MUI1ZGRFRVJ5WlRYRGF0MDFwUkEyeWItN1NHZmo2SDd6aTVmRk5RVGJEb1oxSi1ER0tfUUxFUzZZbjRRek5KcTZydlhkUldlekpOM1ZGUlZtZTR3LXEtVXFocGozd3JRLVltZmg2T3E3ZWtvMWRuMlpNQWxnRDdwS3oxdmcxZEJMTDhxTVVFQkZxY1JmZnZQTE0zWHhla0ZsWFRPWUFmTG9xM1J2Z0RXb053Q1BhekdCVzcwYmxGT3RKc054N0VXdmJRVXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E9%90%B5",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E9%90%B5",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%8F%B0%E9%90%B5"
+    },
+    {
+      "rank": 6,
+      "keyword": "股災",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 85.4,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-27T06:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.8
+        },
+        {
+          "label": "14:00",
+          "value": 4.4
+        },
+        {
+          "label": "16:00",
+          "value": 4.2
+        },
+        {
+          "label": "18:00",
+          "value": 3.4
+        },
+        {
+          "label": "20:00",
+          "value": 3.3
+        },
+        {
+          "label": "22:00",
+          "value": 4.0
+        },
+        {
+          "label": "00:00",
+          "value": 4.5
+        },
+        {
+          "label": "02:00",
+          "value": 4.0
+        },
+        {
+          "label": "04:00",
+          "value": 5.1
+        },
+        {
+          "label": "06:00",
+          "value": 32.2
+        },
+        {
+          "label": "08:00",
+          "value": 64.0
+        },
+        {
+          "label": "10:00",
+          "value": 85.4
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "杜金龍股災攻略1／股災敢買到99.9％滿倉！揭明年退場劇本 這檔擬出清",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TEgyR1pHcjdFY2FQeVFPNjdXUnY0czhReEpFaTc3a3hfMFozTEx1eHJocjJzTml5andsTjI4dWdfS2xpSE5NWjdhdVk0cHk2QXJhTDVIN083MUdZUGRYQXN6dWs?oc=5",
+          "source": "鏡週刊Mirror Media",
+          "platform": "新闻参考",
+          "published_at": "12-24 07:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TEgyR1pHcjdFY2FQeVFPNjdXUnY0czhReEpFaTc3a3hfMFozTEx1eHJocjJzTml5andsTjI4dWdfS2xpSE5NWjdhdVk0cHk2QXJhTDVIN083MUdZUGRYQXN6dWs?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "手握現金等2027年股災抄底恐吃大虧？專家揭美股歷史數據：恐錯過90%漲幅",
+          "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPSVMxYll1bW9RMHZoNWpBYkxGck1iQkdCRkZzV2Qzb29yWVRSaERhdHBadml4VUtRcURZUUp6UkJDaC1zUzVfdkZnMVpiX0diWVlJMy0zR29JVDNjMURKaGFxVWtJUWpmWjQ4VUlwYnRaeWRlaFhuckszc3k3aDRBN0czbktWZXJGWUtIVkFkMFRNM3dpUFd6V0pTUjdPZ3FRYm9YNmZiYnFBMTRaUTljUmEtaHQ3TFNtNzVZRE16SDBGQklGenZGdTlKWW1pckZsSmY1YWR5TzJEU2hkWlU2ZDNGQktSRWFITExKaUNzUVpLX1VRS1RvalZrczBWa2JCQ0xNY202ME9BbVRHWWhIRFJ2WkE5RG9uUU9Zb21ON2taLUxrNFR1U0FKZG5kU0ZqTmhkZ1F6V0RPSlRLY1dwYU5LVDVJb2JnSXloXzFEWlVxb3NPWnpPaEpWNzV1UERGT29tWmN5S3dpT2dsTGVWMG15S3hSdG1SUExaa0w3RVkwdl9SdGdySnB2SkM4dzYzOTFzZVJGa20yX3E2b3ZNUkZBaUF4MlN0NjRTODI2RmdCUjd6T09j?oc=5",
+          "source": "Yahoo股市",
+          "platform": "新闻参考",
+          "published_at": "12-26 22:50",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPSVMxYll1bW9RMHZoNWpBYkxGck1iQkdCRkZzV2Qzb29yWVRSaERhdHBadml4VUtRcURZUUp6UkJDaC1zUzVfdkZnMVpiX0diWVlJMy0zR29JVDNjMURKaGFxVWtJUWpmWjQ4VUlwYnRaeWRlaFhuckszc3k3aDRBN0czbktWZXJGWUtIVkFkMFRNM3dpUFd6V0pTUjdPZ3FRYm9YNmZiYnFBMTRaUTljUmEtaHQ3TFNtNzVZRE16SDBGQklGenZGdTlKWW1pckZsSmY1YWR5TzJEU2hkWlU2ZDNGQktSRWFITExKaUNzUVpLX1VRS1RvalZrczBWa2JCQ0xNY202ME9BbVRHWWhIRFJ2WkE5RG9uUU9Zb21ON2taLUxrNFR1U0FKZG5kU0ZqTmhkZ1F6V0RPSlRLY1dwYU5LVDVJb2JnSXloXzFEWlVxb3NPWnpPaEpWNzV1UERGT29tWmN5S3dpT2dsTGVWMG15S3hSdG1SUExaa0w3RVkwdl9SdGdySnB2SkM4dzYzOTFzZVJGa20yX3E2b3ZNUkZBaUF4MlN0NjRTODI2RmdCUjd6T09j?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "股災與經濟衰退警報響？ 避險錢流急搶貴金屬真相曝光",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FUHpYZlVGWDRmSHphRTFWbWpac3Q0UmJfdWpGVGQ3bFV4Y1NQMWltajVtMDhkVU5aRUpuSllKcHFVWTJYUkQyN1ZKTQ?oc=5",
+          "source": "三立新聞",
+          "platform": "新闻参考",
+          "published_at": "12-26 12:11",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FUHpYZlVGWDRmSHphRTFWbWpac3Q0UmJfdWpGVGQ3bFV4Y1NQMWltajVtMDhkVU5aRUpuSllKcHFVWTJYUkQyN1ZKTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%82%A1%E7%81%BD",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%82%A1%E7%81%BD",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%82%A1%E7%81%BD"
+    },
+    {
+      "rank": 7,
+      "keyword": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 84.2,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "539開獎",
+        "三星彩"
+      ],
+      "started_at": "2026-12-26T23:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.8
+        },
+        {
+          "label": "14:00",
+          "value": 4.4
+        },
+        {
+          "label": "16:00",
+          "value": 4.1
+        },
+        {
+          "label": "18:00",
+          "value": 3.4
+        },
+        {
+          "label": "20:00",
+          "value": 3.3
+        },
+        {
+          "label": "22:00",
+          "value": 5.1
+        },
+        {
+          "label": "00:00",
+          "value": 30.7
+        },
+        {
+          "label": "02:00",
+          "value": 46.1
+        },
+        {
+          "label": "04:00",
+          "value": 57.7
+        },
+        {
+          "label": "06:00",
+          "value": 67.6
+        },
+        {
+          "label": "08:00",
+          "value": 76.3
+        },
+        {
+          "label": "10:00",
+          "value": 84.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "威力彩2億獎落誰家？12/21最新開獎號碼出爐，今彩539、3星彩、4星彩一次看| 下班經濟學| 財經",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95Qi1QYVBJaG5ZNVVZako0VUpDcXNpdkpBSzIxdmoyNmh6WjFEUzVrdkhUaFluYkZ1NnFHVVRIZnlaVzZhNGJwUU9CQnRadw?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-21 21:07",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95Qi1QYVBJaG5ZNVVZako0VUpDcXNpdkpBSzIxdmoyNmh6WjFEUzVrdkhUaFluYkZ1NnFHVVRIZnlaVzZhNGJwUU9CQnRadw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "12/23 今彩539頭獎開2注！800萬獎落台北、台中",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laWtvdjFhNkRBZzJTRGhxSGdQVmxTc3loY2xkV010aFNWZko0ejZ0VkxlcjJ5Q0JCWWNpbGJicmdlQVBIenBVX0tXdXY3ZFRhcXZvZ3RjUVhRWTlpMUl6RUFXWHh6cG9F0gFuQVVfeXFMTzZrSHgyRWZubXk0dUlROUl2TWhjdVV1WGp6T2paX3pkTndqWWJNeEh1SlE2TnhuX0J4T1k0RTNSYnNZSTRVeXE2Ym9mbW4wRER0ZG4yVFN5OXg4WHVPTWdKeTNYNzBfSXZlZ0NWdUE?oc=5",
+          "source": "自由時報",
+          "platform": "新闻参考",
+          "published_at": "12-23 22:10",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laWtvdjFhNkRBZzJTRGhxSGdQVmxTc3loY2xkV010aFNWZko0ejZ0VkxlcjJ5Q0JCWWNpbGJicmdlQVBIenBVX0tXdXY3ZFRhcXZvZ3RjUVhRWTlpMUl6RUFXWHh6cG9F0gFuQVVfeXFMTzZrSHgyRWZubXk0dUlROUl2TWhjdVV1WGp6T2paX3pkTndqWWJNeEh1SlE2TnhuX0J4T1k0RTNSYnNZSTRVeXE2Ym9mbW4wRER0ZG4yVFN5OXg4WHVPTWdKeTNYNzBfSXZlZ0NWdUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "大樂透12/22頭獎1億元獎號出爐！今彩539、3星彩、4星彩完整中獎號碼一次看| 下班經濟學| 財經",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLWHR2b0QtQnlqU2tyZzVOVWRVRTB3YWs5MVY1aTdjSTVYcExUTF96Yl94ZFdWWHNUaDliV0NjVTQ0WlN2b0R4dHM0TWE2QQ?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-22 20:58",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLWHR2b0QtQnlqU2tyZzVOVWRVRTB3YWs5MVY1aTdjSTVYcExUTF96Yl94ZFdWWHNUaDliV0NjVTQ0WlN2b0R4dHM0TWE2QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%9112%E6%9C%8826%E6%97%A5%E5%8F%B0%E7%81%A3%E5%BD%A9%E5%88%B8%E4%BB%8A%E5%BD%A9539%E3%80%813%E6%98%9F%E5%BD%A9%E5%8F%8A4%E6%98%9F%E5%BD%A9%E7%9A%84%E5%AE%8C%E6%95%B4%E9%96%8B%E7%8D%8E%E8%99%9F%E7%A2%BC%E8%88%87%E4%B8%AD%E7%8D%8E%E8%B3%87%E8%A8%8A%E3%80%82",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%9112%E6%9C%8826%E6%97%A5%E5%8F%B0%E7%81%A3%E5%BD%A9%E5%88%B8%E4%BB%8A%E5%BD%A9539%E3%80%813%E6%98%9F%E5%BD%A9%E5%8F%8A4%E6%98%9F%E5%BD%A9%E7%9A%84%E5%AE%8C%E6%95%B4%E9%96%8B%E7%8D%8E%E8%99%9F%E7%A2%BC%E8%88%87%E4%B8%AD%E7%8D%8E%E8%B3%87%E8%A8%8A%E3%80%82",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%9112%E6%9C%8826%E6%97%A5%E5%8F%B0%E7%81%A3%E5%BD%A9%E5%88%B8%E4%BB%8A%E5%BD%A9539%E3%80%813%E6%98%9F%E5%BD%A9%E5%8F%8A4%E6%98%9F%E5%BD%A9%E7%9A%84%E5%AE%8C%E6%95%B4%E9%96%8B%E7%8D%8E%E8%99%9F%E7%A2%BC%E8%88%87%E4%B8%AD%E7%8D%8E%E8%B3%87%E8%A8%8A%E3%80%82"
+    },
+    {
+      "rank": 8,
+      "keyword": "投資",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 78.1,
+      "is_active": true,
+      "category_id": "finance",
+      "category_name": "理财职场",
+      "category_color": "#FFB454",
+      "related_queries": [],
+      "started_at": "2026-12-27T09:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.5
+        },
+        {
+          "label": "14:00",
+          "value": 4.1
+        },
+        {
+          "label": "16:00",
+          "value": 3.8
+        },
+        {
+          "label": "18:00",
+          "value": 3.1
+        },
+        {
+          "label": "20:00",
+          "value": 3.0
+        },
+        {
+          "label": "22:00",
+          "value": 3.6
+        },
+        {
+          "label": "00:00",
+          "value": 4.1
+        },
+        {
+          "label": "02:00",
+          "value": 3.7
+        },
+        {
+          "label": "04:00",
+          "value": 3.0
+        },
+        {
+          "label": "06:00",
+          "value": 3.1
+        },
+        {
+          "label": "08:00",
+          "value": 4.7
+        },
+        {
+          "label": "10:00",
+          "value": 78.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "AI投資ブーム下の半導体好況、2027年まで持続…2028年は楽観論と調整論が拮抗",
+          "url": "https://finance.biggo.jp/news/2281070b-deaa-4a3d-aed1-a6d5bcef644d",
+          "source": "BigGo ファイナンス",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://finance.biggo.jp/news/2281070b-deaa-4a3d-aed1-a6d5bcef644d",
+            "domain": "finance.biggo.jp",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "大韓貿易投資振興公社「来年はAI・電力網・造船・防衛産業が有望」…グローバル戦略報告書を発刊",
+          "url": "https://www.mk.co.kr/jp/business/12239197",
+          "source": "매일경제",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.mk.co.kr/jp/business/12239197",
+            "domain": "mk.co.kr",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "「AI革命、今後9年続く…来年の主導株も断然半導体」",
+          "url": "https://www.chosun.com/jp/economy-jp/2026/12/22/DS3UTHES2FHSDDVHADC6GOMLTE/",
+          "source": "조선일보",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.chosun.com/jp/economy-jp/2026/12/22/DS3UTHES2FHSDDVHADC6GOMLTE/",
+            "domain": "chosun.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E6%8A%95%E8%B3%87",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%8A%95%E8%B3%87",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E6%8A%95%E8%B3%87"
+    },
+    {
+      "rank": 9,
+      "keyword": "台大 醫院 住院 醫師",
+      "volume": 5000,
+      "growth_pct": 1000,
+      "composite_score": 77.7,
+      "is_active": true,
+      "category_id": "social",
+      "category_name": "社会时事",
+      "category_color": "#FF6B6B",
+      "related_queries": [
+        "台大住院醫師輕生",
+        "台大 住院 醫師",
+        "意外事故",
+        "台大",
+        "住院醫師",
+        "台大醫院"
+      ],
+      "started_at": "2026-12-26T22:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.5
+        },
+        {
+          "label": "14:00",
+          "value": 4.0
+        },
+        {
+          "label": "16:00",
+          "value": 3.8
+        },
+        {
+          "label": "18:00",
+          "value": 3.1
+        },
+        {
+          "label": "20:00",
+          "value": 3.0
+        },
+        {
+          "label": "22:00",
+          "value": 16.8
+        },
+        {
+          "label": "00:00",
+          "value": 34.7
+        },
+        {
+          "label": "02:00",
+          "value": 46.2
+        },
+        {
+          "label": "04:00",
+          "value": 55.6
+        },
+        {
+          "label": "06:00",
+          "value": 63.7
+        },
+        {
+          "label": "08:00",
+          "value": 71.0
+        },
+        {
+          "label": "10:00",
+          "value": 77.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "台大住院醫師傳搶救3天不治 院方回應了",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESmdSa2dPOGpUQ0dLMUNNVDVmS2FBWVVoSEpHUFRzdG9mYkxpV01zbGxBQ1U1aC1FMGVaTUxqSHhrVnZoanpsQkw1MWFJMzRN0gFWQVVfeXFMTkpBdkZFVGIxUV9OMF8tZEhSUHdya1BPM0hpaktNelpieFM2Szh4WEVMQlpuSVpfUDVlMF90SnNEYlhIaXBmR3hpUzRFTmFZTFFkWmFISnc?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-26 11:38",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESmdSa2dPOGpUQ0dLMUNNVDVmS2FBWVVoSEpHUFRzdG9mYkxpV01zbGxBQ1U1aC1FMGVaTUxqSHhrVnZoanpsQkw1MWFJMzRN0gFWQVVfeXFMTkpBdkZFVGIxUV9OMF8tZEhSUHdya1BPM0hpaktNelpieFM2Szh4WEVMQlpuSVpfUDVlMF90SnNEYlhIaXBmR3hpUzRFTmFZTFFkWmFISnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "台大年輕住院醫師「搶救3天不治」！學長點名2人嗆：人命500字檢討換？",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMmdhX1RHdE5LXzBBZ19Lcm9JRlpReDdKOEEweUtFT1dVS29RQ1VwZ1BYbTk2eVV5YmR4T1Y2X1RNTVp6REZ5YdIBTEFVX3lxTFBJNHFwVHlCUjlRZ0tQWUljbVVLUkxfc0V4YS1EU0thSmc0RmZocHlpTEdUZFM2dEp0SjRTSC1EbHNhaEd6MDkzWDFhc1Y?oc=5",
+          "source": "三立新聞",
+          "platform": "新闻参考",
+          "published_at": "12-27 07:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMmdhX1RHdE5LXzBBZ19Lcm9JRlpReDdKOEEweUtFT1dVS29RQ1VwZ1BYbTk2eVV5YmR4T1Y2X1RNTVp6REZ5YdIBTEFVX3lxTFBJNHFwVHlCUjlRZ0tQWUljbVVLUkxfc0V4YS1EU0thSmc0RmZocHlpTEdUZFM2dEp0SjRTSC1EbHNhaEd6MDkzWDFhc1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "年輕醫師宿舍內不幸離世 台大醫院：積極了解、審慎釐清事發經過",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Uld2T2FGY2s4c0hkRmp0RzFVRzlxZm85Z0ZkckxMOUVJSmlROHNYc1pGTTFfYTc4aEFrdnhrOTV5bUNRRDNPRmdhTm52MjJu0gFWQVVfeXFMTnBUaWItY2lvVzVtN2Zpbllka2stc0NNYmpOaklOZGNJcWtWY2xkMlJsN1cxZ3B6SDNOdzEyX3BZSmw5TF92dWc0U3dvQUl6dGx1M2M3MWc?oc=5",
+          "source": "UDN",
+          "platform": "新闻参考",
+          "published_at": "12-26 18:34",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Uld2T2FGY2s4c0hkRmp0RzFVRzlxZm85Z0ZkckxMOUVJSmlROHNYc1pGTTFfYTc4aEFrdnhrOTV5bUNRRDNPRmdhTm52MjJu0gFWQVVfeXFMTnBUaWItY2lvVzVtN2Zpbllka2stc0NNYmpOaklOZGNJcWtWY2xkMlJsN1cxZ3B6SDNOdzEyX3BZSmw5TF92dWc0U3dvQUl6dGx1M2M3MWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E5%A4%A7%20%E9%86%AB%E9%99%A2%20%E4%BD%8F%E9%99%A2%20%E9%86%AB%E5%B8%AB",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E5%A4%A7%20%E9%86%AB%E9%99%A2%20%E4%BD%8F%E9%99%A2%20%E9%86%AB%E5%B8%AB",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E5%8F%B0%E5%A4%A7%20%E9%86%AB%E9%99%A2%20%E4%BD%8F%E9%99%A2%20%E9%86%AB%E5%B8%AB"
+    },
+    {
+      "rank": 10,
+      "keyword": "網友抵制101改到新光三越刷34萬,賈永婕對此有什麼最新回應",
+      "volume": 2000,
+      "growth_pct": 1000,
+      "composite_score": 76.8,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "賈永婕"
+      ],
+      "started_at": "2026-12-27T10:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.5
+        },
+        {
+          "label": "14:00",
+          "value": 4.0
+        },
+        {
+          "label": "16:00",
+          "value": 3.7
+        },
+        {
+          "label": "18:00",
+          "value": 3.1
+        },
+        {
+          "label": "20:00",
+          "value": 3.0
+        },
+        {
+          "label": "22:00",
+          "value": 3.6
+        },
+        {
+          "label": "00:00",
+          "value": 4.0
+        },
+        {
+          "label": "02:00",
+          "value": 3.6
+        },
+        {
+          "label": "04:00",
+          "value": 3.0
+        },
+        {
+          "label": "06:00",
+          "value": 3.0
+        },
+        {
+          "label": "08:00",
+          "value": 4.6
+        },
+        {
+          "label": "10:00",
+          "value": 76.8
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "賈永婕被嗆「一塊都不想讓台北101賺」！網友轉單新光三越刷34萬 她大方回應了",
+          "url": "https://ent.ltn.com.tw/news/breakingnews/5684814",
+          "source": "自由娛樂",
+          "platform": "新闻热议",
+          "published_at": "12-27 10:20",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 403,
+            "final_url": "https://ent.ltn.com.tw/news/breakingnews/5684814",
+            "domain": "ent.ltn.com.tw",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "網友砸34萬喊「抵制101」！賈永婕大器暖回：別抵制快樂、消費留台灣都好",
+          "url": "https://tw.news.yahoo.com/%E7%B6%B2%E5%8F%8B%E7%A0%B834%E8%90%AC%E5%96%8A-%E6%8A%B5%E5%88%B6101-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%A4%A7%E5%99%A8%E6%9A%96%E5%9B%9E-%E5%88%A5%E6%8A%B5%E5%88%B6%E5%BF%AB%E6%A8%82-%E6%B6%88%E8%B2%BB%E7%95%99%E5%8F%B0%E7%81%A3%E9%83%BD%E5%A5%BD-011551236.html",
+          "source": "Yahoo新聞",
+          "platform": "新闻热议",
+          "published_at": "12-27 10:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://tw.news.yahoo.com/%E7%B6%B2%E5%8F%8B%E7%A0%B834%E8%90%AC%E5%96%8A-%E6%8A%B5%E5%88%B6101-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%A4%A7%E5%99%A8%E6%9A%96%E5%9B%9E-%E5%88%A5%E6%8A%B5%E5%88%B6%E5%BF%AB%E6%A8%82-%E6%B6%88%E8%B2%BB%E7%95%99%E5%8F%B0%E7%81%A3%E9%83%BD%E5%A5%BD-011551236.html",
+            "domain": "tw.news.yahoo.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "她刷34萬轉單新光三越！嗆「一塊都不想讓台北101賺」　賈永婕高EQ回應",
+          "url": "https://star.setn.com/news/1962165",
+          "source": "娛樂星聞",
+          "platform": "新闻热议",
+          "published_at": "12-27 10:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://star.setn.com/news/1962165",
+            "domain": "star.setn.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%B6%B2%E5%8F%8B%E6%8A%B5%E5%88%B6101%E6%94%B9%E5%88%B0%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%88%B734%E8%90%AC%2C%E8%B3%88%E6%B0%B8%E5%A9%95%E5%B0%8D%E6%AD%A4%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B6%B2%E5%8F%8B%E6%8A%B5%E5%88%B6101%E6%94%B9%E5%88%B0%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%88%B734%E8%90%AC%2C%E8%B3%88%E6%B0%B8%E5%A9%95%E5%B0%8D%E6%AD%A4%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%B6%B2%E5%8F%8B%E6%8A%B5%E5%88%B6101%E6%94%B9%E5%88%B0%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%88%B734%E8%90%AC%2C%E8%B3%88%E6%B0%B8%E5%A9%95%E5%B0%8D%E6%AD%A4%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89"
+    },
+    {
+      "rank": 11,
+      "keyword": "陽明山",
+      "volume": 5000,
+      "growth_pct": 500,
+      "composite_score": 75.7,
+      "is_active": true,
+      "category_id": "life",
+      "category_name": "美食生活",
+      "category_color": "#FF85A1",
+      "related_queries": [
+        "太平山與拉拉山最新下雪狀況與交通管制措施為何",
+        "陽明山天氣",
+        "拉拉山",
+        "拉拉山下雪",
+        "宜蘭太平山"
+      ],
+      "started_at": "2026-12-26T13:40:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 12.1
+        },
+        {
+          "label": "14:00",
+          "value": 19.3
+        },
+        {
+          "label": "16:00",
+          "value": 27.0
+        },
+        {
+          "label": "18:00",
+          "value": 33.6
+        },
+        {
+          "label": "20:00",
+          "value": 39.7
+        },
+        {
+          "label": "22:00",
+          "value": 45.4
+        },
+        {
+          "label": "00:00",
+          "value": 50.9
+        },
+        {
+          "label": "02:00",
+          "value": 56.2
+        },
+        {
+          "label": "04:00",
+          "value": 61.2
+        },
+        {
+          "label": "06:00",
+          "value": 66.2
+        },
+        {
+          "label": "08:00",
+          "value": 71.0
+        },
+        {
+          "label": "10:00",
+          "value": 75.7
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "陽明山有望降雪！北市警曝「3階段交管」未掛雪鏈禁行",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbDE4Uml3R2MtOUdEX281RTltcVlOYThXTm1hamJ5cmFxMllIbE1Ib3JPWDV6NHFjd1pjMGllY2U2VVFuRk5ycnpLSU44R1UtR1M2NQ?oc=5",
+          "source": "東森新聞",
+          "platform": "新闻参考",
+          "published_at": "12-26 13:11",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbDE4Uml3R2MtOUdEX281RTltcVlOYThXTm1hamJ5cmFxMllIbE1Ib3JPWDV6NHFjd1pjMGllY2U2VVFuRk5ycnpLSU44R1UtR1M2NQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "寒流「斷崖式急凍」下探6℃　陽明山降雪機率曝",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMHFFbnlLY1JIclVtLUtUbFBhWlYtQVNEcFNaZU5XY1k0c3JOYXJPdXp2LU5JejZqMkdOZU1oblRyaF9sQzdaRlhwN0ptQmtUMDVHb3RiTDJRYndCZUHSAUtBVV95cUxPT1dvSlpYVzlqZUg1UEs4X1ZVbWtCYWJpd1Jsa1JtUVdCRG13UmdSRXdnRmtzRm96YllBUU9LdDljWnBfLVlDTEdzbmM?oc=5",
+          "source": "ETtoday新聞雲",
+          "platform": "新闻参考",
+          "published_at": "12-25 05:48",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMHFFbnlLY1JIclVtLUtUbFBhWlYtQVNEcFNaZU5XY1k0c3JOYXJPdXp2LU5JejZqMkdOZU1oblRyaF9sQzdaRlhwN0ptQmtUMDVHb3RiTDJRYndCZUHSAUtBVV95cUxPT1dvSlpYVzlqZUg1UEs4X1ZVbWtCYWJpd1Jsa1JtUVdCRG13UmdSRXdnRmtzRm96YllBUU9LdDljWnBfLVlDTEdzbmM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "追雪別只衝陽明山、太平山！專家點名「這4地區」降雪機會大，上山前必看5 件事",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZUNOT2pfUHRTc01fUHhTX0JYSXc1ZEhwQnFXUlBKSlFDTkdpSXZadVMxVGxPc1p6UFQwQkpCOXZKR28tWkxOS1hiUl9UNzl5?oc=5",
+          "source": "風傳媒",
+          "platform": "新闻参考",
+          "published_at": "12-26 19:05",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZUNOT2pfUHRTc01fUHhTX0JYSXc1ZEhwQnFXUlBKSlFDTkdpSXZadVMxVGxPc1p6UFQwQkpCOXZKR28tWkxOS1hiUl9UNzl5?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%99%BD%E6%98%8E%E5%B1%B1",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%BD%E6%98%8E%E5%B1%B1",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%99%BD%E6%98%8E%E5%B1%B1"
+    },
+    {
+      "rank": 12,
+      "keyword": "5566 演唱會",
+      "volume": 2000,
+      "growth_pct": 400,
+      "composite_score": 75.2,
+      "is_active": true,
+      "category_id": "ent",
+      "category_name": "娱乐追星",
+      "category_color": "#C77DFF",
+      "related_queries": [
+        "kktix",
+        "5566"
+      ],
+      "started_at": "2026-12-26T21:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 9.0
+        },
+        {
+          "label": "14:00",
+          "value": 10.4
+        },
+        {
+          "label": "16:00",
+          "value": 9.8
+        },
+        {
+          "label": "18:00",
+          "value": 8.0
+        },
+        {
+          "label": "20:00",
+          "value": 12.0
+        },
+        {
+          "label": "22:00",
+          "value": 23.3
+        },
+        {
+          "label": "00:00",
+          "value": 34.0
+        },
+        {
+          "label": "02:00",
+          "value": 43.3
+        },
+        {
+          "label": "04:00",
+          "value": 51.9
+        },
+        {
+          "label": "06:00",
+          "value": 60.0
+        },
+        {
+          "label": "08:00",
+          "value": 67.8
+        },
+        {
+          "label": "10:00",
+          "value": 75.2
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "5566明年2/20小巨蛋開唱！門票12/27開賣 KKTIX、全家攻略一次看 | 音樂 | 娛樂",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GN0YyOG1KdC1sOVR6TC0tNy1LQXpoWVVXYnlrQ3UzZldXd2FHdm9LMVNGeURlMEVkbVR5RGR2VlphbEx3bUZqTWRHZ0I?oc=5",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻参考",
+          "published_at": "12-27 06:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GN0YyOG1KdC1sOVR6TC0tNy1LQXpoWVVXYnlrQ3UzZldXd2FHdm9LMVNGeURlMEVkbVR5RGR2VlphbEx3bUZqTWRHZ0I?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "2027 5566 小巨蛋演唱會 12/27 中午 12 點開賣！2/20 下午 5:56 開演，票價、KKTIX 與全家搶票攻略",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OajU2VTdpQ2Rxb1IxaF9xQXhkZm1MVWJGNUZHdmRWZkozbldXRHdzR1hQTGF4UHlpWjF3RWlvcUZ5QXBBTzczYmRGb1Y?oc=5",
+          "source": "蘋果仁",
+          "platform": "新闻参考",
+          "published_at": "12-27 10:46",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OajU2VTdpQ2Rxb1IxaF9xQXhkZm1MVWJGNUZHdmRWZkozbldXRHdzR1hQTGF4UHlpWjF3RWlvcUZ5QXBBTzczYmRGb1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "5566、徐佳瑩2027接力攻蛋演唱會售票時間出爐| 娛樂",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tb2lfMkhHRzBaUEFnMURLX2dKSDNWSEFJNUc4UG40Nk1aSjRqdHNWR1pVTm9vVExlOGtORlFLclRBeTdlcnZZRFQ3UkVURVg5YW9xcmRmWllhSF85UUVV?oc=5",
+          "source": "中央社 CNA",
+          "platform": "新闻参考",
+          "published_at": "12-21 14:52",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tb2lfMkhHRzBaUEFnMURLX2dKSDNWSEFJNUc4UG40Nk1aSjRqdHNWR1pVTm9vVExlOGtORlFLclRBeTdlcnZZRFQ3UkVURVg5YW9xcmRmWllhSF85UUVV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=5566%20%E6%BC%94%E5%94%B1%E6%9C%83",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=5566%20%E6%BC%94%E5%94%B1%E6%9C%83",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=5566%20%E6%BC%94%E5%94%B1%E6%9C%83"
+    },
+    {
+      "rank": 13,
+      "keyword": "籃網 對 鵜鶘",
+      "volume": 1000,
+      "growth_pct": 1000,
+      "composite_score": 68.8,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [
+        "联合新闻网"
+      ],
+      "started_at": "2026-12-27T07:20:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.1
+        },
+        {
+          "label": "14:00",
+          "value": 3.6
+        },
+        {
+          "label": "16:00",
+          "value": 3.4
+        },
+        {
+          "label": "18:00",
+          "value": 2.8
+        },
+        {
+          "label": "20:00",
+          "value": 2.7
+        },
+        {
+          "label": "22:00",
+          "value": 3.2
+        },
+        {
+          "label": "00:00",
+          "value": 3.6
+        },
+        {
+          "label": "02:00",
+          "value": 3.3
+        },
+        {
+          "label": "04:00",
+          "value": 2.7
+        },
+        {
+          "label": "06:00",
+          "value": 4.1
+        },
+        {
+          "label": "08:00",
+          "value": 45.9
+        },
+        {
+          "label": "10:00",
+          "value": 68.8
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "NBA》被籃網閃電交易到鵜鶘！ MPJ坦言錯愕：心中沒有任何怨恨",
+          "url": "https://tw.sports.yahoo.com/news/nba-%E8%A2%AB%E7%B1%83%E7%B6%B2%E9%96%83%E9%9B%BB%E4%BA%A4%E6%98%93%E5%88%B0%E9%B5%9C%E9%B6%98-mpj%E5%9D%A6%E8%A8%80%E9%8C%AF%E6%84%95-%E5%BF%83%E4%B8%AD%E6%B2%92%E6%9C%89%E4%BB%BB%E4%BD%95%E6%80%A8%E6%81%A8-012856395.html",
+          "source": "Yahoo運動",
+          "platform": "新闻热议",
+          "published_at": "12-27 07:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://tw.sports.yahoo.com/news/nba-%E8%A2%AB%E7%B1%83%E7%B6%B2%E9%96%83%E9%9B%BB%E4%BA%A4%E6%98%93%E5%88%B0%E9%B5%9C%E9%B6%98-mpj%E5%9D%A6%E8%A8%80%E9%8C%AF%E6%84%95-%E5%BF%83%E4%B8%AD%E6%B2%92%E6%9C%89%E4%BB%BB%E4%BD%95%E6%80%A8%E6%81%A8-012856395.html",
+            "domain": "tw.sports.yahoo.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "[2026/12/27 鵜鶘 @ 籃網] Julius Randle 轟下33分 籃網主場險勝鵜鶘",
+          "url": "https://www.juksy.com/article/161183",
+          "source": "JUKSY 街星",
+          "platform": "新闻热议",
+          "published_at": "12-27 07:20",
+          "link_audit": {
+            "status": "restricted",
+            "http_status": 403,
+            "final_url": "https://www.juksy.com/article/161183",
+            "domain": "juksy.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "NBA／波特遭籃網交易「嚇了一跳」 墨菲首戰老東家轟27分談贏球關鍵",
+          "url": "https://udn.com/news/story/7002/9964236",
+          "source": "UDN",
+          "platform": "新闻热议",
+          "published_at": "12-27 07:20",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://udn.com/news/story/7002/9964236",
+            "domain": "udn.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98"
+    },
+    {
+      "rank": 14,
+      "keyword": "獨行俠 對 太陽",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 67.1,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-27T09:00:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.0
+        },
+        {
+          "label": "14:00",
+          "value": 3.5
+        },
+        {
+          "label": "16:00",
+          "value": 3.3
+        },
+        {
+          "label": "18:00",
+          "value": 2.7
+        },
+        {
+          "label": "20:00",
+          "value": 2.6
+        },
+        {
+          "label": "22:00",
+          "value": 3.1
+        },
+        {
+          "label": "00:00",
+          "value": 3.5
+        },
+        {
+          "label": "02:00",
+          "value": 3.2
+        },
+        {
+          "label": "04:00",
+          "value": 2.6
+        },
+        {
+          "label": "06:00",
+          "value": 2.7
+        },
+        {
+          "label": "08:00",
+          "value": 4.0
+        },
+        {
+          "label": "10:00",
+          "value": 67.1
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "NBA》Flagg本月飆破場均30分！ 獨行俠迎戰太陽拚4連勝",
+          "url": "https://tw.sports.yahoo.com/news/nba-flagg%E6%9C%AC%E6%9C%88%E9%A3%86%E7%A0%B4%E5%A0%B4%E5%9D%8730%E5%88%86-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%A4%AA%E9%99%BD%E6%8B%9A4%E9%80%A3%E5%8B%9D-093826825.html",
+          "source": "Yahoo運動",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://tw.sports.yahoo.com/news/nba-flagg%E6%9C%AC%E6%9C%88%E9%A3%86%E7%A0%B4%E5%A0%B4%E5%9D%8730%E5%88%86-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%A4%AA%E9%99%BD%E6%8B%9A4%E9%80%A3%E5%8B%9D-093826825.html",
+            "domain": "tw.sports.yahoo.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "【NBA2026-27】完成20歲以前的籃球之旅，Cooper Flagg從失敗中學習當領袖 - NBA - 籃球",
+          "url": "https://www.sportsv.net/articles/129953",
+          "source": "運動視界Sports Vision",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.sportsv.net/articles/129953",
+            "domain": "sportsv.net",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        },
+        {
+          "title": "弗拉格歡慶20歲在泳池和女友鬥牛！後仰跳投美如畫 網友全被閃瞎 | NBA | 運動",
+          "url": "https://www.nownews.com/news/6903519",
+          "source": "NOWnews今日新聞",
+          "platform": "新闻热议",
+          "published_at": "12-27 09:00",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://www.nownews.com/news/6903519",
+            "domain": "nownews.com",
+            "source_type": "publisher",
+            "checked_at": "2026-12-27T02:58:37+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E7%8D%A8%E8%A1%8C%E4%BF%A0%20%E5%B0%8D%20%E5%A4%AA%E9%99%BD",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%8D%A8%E8%A1%8C%E4%BF%A0%20%E5%B0%8D%20%E5%A4%AA%E9%99%BD",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E7%8D%A8%E8%A1%8C%E4%BF%A0%20%E5%B0%8D%20%E5%A4%AA%E9%99%BD"
+    },
+    {
+      "rank": 15,
+      "keyword": "魔術 對 暴龍",
+      "volume": 500,
+      "growth_pct": 1000,
+      "composite_score": 64.6,
+      "is_active": true,
+      "category_id": "sport",
+      "category_name": "运动休闲",
+      "category_color": "#3DDC97",
+      "related_queries": [],
+      "started_at": "2026-12-27T08:30:00+08:00",
+      "trend_curve": [
+        {
+          "label": "12:00",
+          "value": 3.0
+        },
+        {
+          "label": "14:00",
+          "value": 3.5
+        },
+        {
+          "label": "16:00",
+          "value": 3.2
+        },
+        {
+          "label": "18:00",
+          "value": 2.7
+        },
+        {
+          "label": "20:00",
+          "value": 2.6
+        },
+        {
+          "label": "22:00",
+          "value": 3.1
+        },
+        {
+          "label": "00:00",
+          "value": 3.5
+        },
+        {
+          "label": "02:00",
+          "value": 3.2
+        },
+        {
+          "label": "04:00",
+          "value": 2.6
+        },
+        {
+          "label": "06:00",
+          "value": 2.6
+        },
+        {
+          "label": "08:00",
+          "value": 28.5
+        },
+        {
+          "label": "10:00",
+          "value": 64.6
+        }
+      ],
+      "top_posts": [
+        {
+          "title": "[2026/12/27 暴龍 @ 魔術] Desmond Bane 轟下29分 魔術主場逆轉擊敗暴龍",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1V2ZMWTF0VXBfZmIwbElocTZCNEY3cXA0QnYzU21rMGUzbmVnWVgxc3ZaX2JSWFFIVVNEQUV6Q1hxZFBfVXI3Y3BNWm4?oc=5",
+          "source": "JUKSY 街星",
+          "platform": "新闻参考",
+          "published_at": "12-27 10:31",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1V2ZMWTF0VXBfZmIwbElocTZCNEY3cXA0QnYzU21rMGUzbmVnWVgxc3ZaX2JSWFFIVVNEQUV6Q1hxZFBfVXI3Y3BNWm4?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "多倫多 暴龍 @ 奧蘭多 魔術：即時賽事更新、統計資料、逐球紀錄",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUFY5Y2xyZGZOWXVRMHFweXVRRl8zMlA1R0RiTDlqc0dETWFxWF9nOGxZT052UmFwcXlHbjZyZXc0bDRlSXI1NmVUazVBc2VyMmlKV1dhc0dpUmFQazkwaFNHMVczSHR1VHgzQTdDeHktUmN5cEZUQVdHV3R6dw?oc=5",
+          "source": "Yahoo運動",
+          "platform": "新闻参考",
+          "published_at": "12-25 11:03",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUFY5Y2xyZGZOWXVRMHFweXVRRl8zMlA1R0RiTDlqc0dETWFxWF9nOGxZT052UmFwcXlHbjZyZXc0bDRlSXI1NmVUazVBc2VyMmlKV1dhc0dpUmFQazkwaFNHMVczSHR1VHgzQTdDeHktUmN5cEZUQVdHV3R6dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        },
+        {
+          "title": "NBA 文字直播 暴龍 和 魔術 在 2026-12-27 的 play by play",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1BCWmtmSVVqdkV3d215a2xQNlljSURYOXVPN2U3ekRnX2NndW1XS3VLellZT2NUZ0tjOGFIM2FXWFAtNlBVbTdOUzRTTUFLYVViQ2cwdVpJanhnWEhRcVBUcXpUV0NVV2wya21Rb1dxTy1CYldhMHptMWlrNjBNRTFR?oc=5",
+          "source": "udn NBA",
+          "platform": "新闻参考",
+          "published_at": "12-27 08:32",
+          "link_audit": {
+            "status": "ok",
+            "http_status": 200,
+            "final_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1BCWmtmSVVqdkV3d215a2xQNlljSURYOXVPN2U3ekRnX2NndW1XS3VLellZT2NUZ0tjOGFIM2FXWFAtNlBVbTdOUzRTTUFLYVViQ2cwdVpJanhnWEhRcVBUcXpUV0NVV2wya21Rb1dxTy1CYldhMHptMWlrNjBNRTFR?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "domain": "news.google.com",
+            "source_type": "aggregator",
+            "checked_at": "2026-12-27T02:58:36+00:00"
+          }
+        }
+      ],
+      "threads_url": "https://www.threads.net/search?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E6%9A%B4%E9%BE%8D",
+      "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E6%9A%B4%E9%BE%8D",
+      "trends_url": "https://trends.google.com/trends/explore?geo=TW&q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E6%9A%B4%E9%BE%8D"
+    }
+  ],
+  "representative_posts": {
+    "threads_live_updated": "2026-12-27T10:35:00+08:00",
+    "threads_live_snapshots": 48,
+    "threads_hot": [
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "徐永明宣布加入民眾黨",
+        "summary": "受黃國昌邀請加入民眾黨，徐永明表示未來將以推動司法改革為首要目標",
+        "keyword": "徐永明宣布加入民眾黨",
+        "url": "https://www.threads.net/search?q=%E5%BE%90%E6%B0%B8%E6%98%8E%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BE%90%E6%B0%B8%E6%98%8E%E5%AE%A3%E5%B8%83%E5%8A%A0%E5%85%A5%E6%B0%91%E7%9C%BE%E9%BB%A8",
+        "peak_posts": 3000,
+        "appears": 11,
+        "weighted": 25.5,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-26 16:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "賈永婕回應抵制台北101",
+        "summary": "面對民眾抵制台北101，董事長賈永婕發文表示消費不分立場且留在台灣都很好",
+        "keyword": "賈永婕回應抵制台北101",
+        "url": "https://www.threads.net/search?q=%E8%B3%88%E6%B0%B8%E5%A9%95%E5%9B%9E%E6%87%89%E6%8A%B5%E5%88%B6%E5%8F%B0%E5%8C%97101",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%B3%88%E6%B0%B8%E5%A9%95%E5%9B%9E%E6%87%89%E6%8A%B5%E5%88%B6%E5%8F%B0%E5%8C%97101",
+        "peak_posts": 1000,
+        "appears": 11,
+        "weighted": 24.3,
+        "best_rank": 2,
+        "trend": "new",
+        "last_seen": "12-27 05:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "鳥屎直播模仿馬英九",
+        "summary": "實況團隊LNG成員鳥屎在配音直播中，生動揣摩馬英九語氣與招牌咳嗽聲",
+        "keyword": "鳥屎直播模仿馬英九",
+        "url": "https://www.threads.net/search?q=%E9%B3%A5%E5%B1%8E%E7%9B%B4%E6%92%AD%E6%A8%A1%E4%BB%BF%E9%A6%AC%E8%8B%B1%E4%B9%9D",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%B3%A5%E5%B1%8E%E7%9B%B4%E6%92%AD%E6%A8%A1%E4%BB%BF%E9%A6%AC%E8%8B%B1%E4%B9%9D",
+        "peak_posts": 519,
+        "appears": 11,
+        "weighted": 24.1,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-27 10:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "白川鄉合掌村降下大雪",
+        "summary": "日本白川鄉合掌村一夜化為銀白世界，茅草屋頂覆上厚雪展現冬日景色",
+        "keyword": "白川鄉合掌村降下大雪",
+        "url": "https://www.threads.net/search?q=%E7%99%BD%E5%B7%9D%E9%84%89%E5%90%88%E6%8E%8C%E6%9D%91%E9%99%8D%E4%B8%8B%E5%A4%A7%E9%9B%AA",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%99%BD%E5%B7%9D%E9%84%89%E5%90%88%E6%8E%8C%E6%9D%91%E9%99%8D%E4%B8%8B%E5%A4%A7%E9%9B%AA",
+        "peak_posts": 111,
+        "appears": 8,
+        "weighted": 18.2,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-26 19:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "劉世芳稱陳其邁政績罄竹難書",
+        "summary": "內政部長劉世芳在公開場合以成語「罄竹難書」形容高雄市長陳其邁的政績",
+        "keyword": "劉世芳稱陳其邁政績罄竹難書",
+        "url": "https://www.threads.net/search?q=%E5%8A%89%E4%B8%96%E8%8A%B3%E7%A8%B1%E9%99%B3%E5%85%B6%E9%82%81%E6%94%BF%E7%B8%BE%E7%BD%84%E7%AB%B9%E9%9B%A3%E6%9B%B8",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8A%89%E4%B8%96%E8%8A%B3%E7%A8%B1%E9%99%B3%E5%85%B6%E9%82%81%E6%94%BF%E7%B8%BE%E7%BD%84%E7%AB%B9%E9%9B%A3%E6%9B%B8",
+        "peak_posts": 1000,
+        "appears": 7,
+        "weighted": 16.2,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-26 14:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台大住院醫師宿舍受傷不治",
+        "summary": "台大醫院一名25歲醫師於宿舍受傷送醫，經搶救後宣告不治，警方初步排除外力介入",
+        "keyword": "台大住院醫師宿舍受傷不治",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E5%A4%A7%E4%BD%8F%E9%99%A2%E9%86%AB%E5%B8%AB%E5%AE%BF%E8%88%8D%E5%8F%97%E5%82%B7%E4%B8%8D%E6%B2%BB",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E5%A4%A7%E4%BD%8F%E9%99%A2%E9%86%AB%E5%B8%AB%E5%AE%BF%E8%88%8D%E5%8F%97%E5%82%B7%E4%B8%8D%E6%B2%BB",
+        "peak_posts": 748,
+        "appears": 7,
+        "weighted": 15.6,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-26 20:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "新自強號台南柳營出軌撞月台",
+        "summary": "台鐵132次新自強號於柳營站出軌撞擊月台，造成一名乘客受傷並啟動接駁搶修",
+        "keyword": "新自強號台南柳營出軌撞月台",
+        "url": "https://www.threads.net/search?q=%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%8F%B0%E5%8D%97%E6%9F%B3%E7%87%9F%E5%87%BA%E8%BB%8C%E6%92%9E%E6%9C%88%E5%8F%B0",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E5%8F%B0%E5%8D%97%E6%9F%B3%E7%87%9F%E5%87%BA%E8%BB%8C%E6%92%9E%E6%9C%88%E5%8F%B0",
+        "peak_posts": 761,
+        "appears": 5,
+        "weighted": 11.1,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-26 21:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台鋼雄鷹簽下日籍投手阿部翔太",
+        "summary": "前日職歐力士投手阿部翔太加盟台鋼雄鷹，新賽季將披上87號戰袍出戰",
+        "keyword": "台鋼雄鷹簽下日籍投手阿部翔太",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E9%8B%BC%E9%9B%84%E9%B7%B9%E7%B0%BD%E4%B8%8B%E6%97%A5%E7%B1%8D%E6%8A%95%E6%89%8B%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E9%8B%BC%E9%9B%84%E9%B7%B9%E7%B0%BD%E4%B8%8B%E6%97%A5%E7%B1%8D%E6%8A%95%E6%89%8B%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+        "peak_posts": 332,
+        "appears": 5,
+        "weighted": 10.7,
+        "best_rank": 3,
+        "trend": "new",
+        "last_seen": "12-27 06:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台鐵新自強號發生出軌",
+        "summary": "台鐵新自強號發生出軌，立委黃國昌過去曾提案刪減軌道結構安全預算",
+        "keyword": "台鐵新自強號發生出軌",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E7%99%BC%E7%94%9F%E5%87%BA%E8%BB%8C",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E9%90%B5%E6%96%B0%E8%87%AA%E5%BC%B7%E8%99%9F%E7%99%BC%E7%94%9F%E5%87%BA%E8%BB%8C",
+        "peak_posts": 2000,
+        "appears": 5,
+        "weighted": 10.3,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-27 04:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "《艾蜜莉在巴黎》加百列發福",
+        "summary": "《艾蜜莉在巴黎》第6季上線，觀眾對比第1季指出角色加百列身形圓潤發福",
+        "keyword": "《艾蜜莉在巴黎》加百列發福",
+        "url": "https://www.threads.net/search?q=%E3%80%8A%E8%89%BE%E8%9C%9C%E8%8E%89%E5%9C%A8%E5%B7%B4%E9%BB%8E%E3%80%8B%E5%8A%A0%E7%99%BE%E5%88%97%E7%99%BC%E7%A6%8F",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E3%80%8A%E8%89%BE%E8%9C%9C%E8%8E%89%E5%9C%A8%E5%B7%B4%E9%BB%8E%E3%80%8B%E5%8A%A0%E7%99%BE%E5%88%97%E7%99%BC%E7%A6%8F",
+        "peak_posts": 458,
+        "appears": 4,
+        "weighted": 10.1,
+        "best_rank": 2,
+        "trend": "flat",
+        "last_seen": "12-26 12:30"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "觀眾不滿《復仇者聯盟：末日崛起》",
+        "summary": "漫威電影《復仇者聯盟：末日崛起》上映，部分觀眾對多重宇宙劇情編排與角色塑造表達失望",
+        "keyword": "觀眾不滿《復仇者聯盟：末日崛起》",
+        "url": "https://www.threads.net/search?q=%E8%A7%80%E7%9C%BE%E4%B8%8D%E6%BB%BF%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%A7%80%E7%9C%BE%E4%B8%8D%E6%BB%BF%E3%80%8A%E5%BE%A9%E4%BB%87%E8%80%85%E8%81%AF%E7%9B%9F%EF%BC%9A%E6%9C%AB%E6%97%A5%E5%B4%9B%E8%B5%B7%E3%80%8B",
+        "peak_posts": 1000,
+        "appears": 4,
+        "weighted": 10.0,
+        "best_rank": 1,
+        "trend": "new",
+        "last_seen": "12-27 01:00"
+      },
+      {
+        "platform": "第三方 Threads 话题榜",
+        "title": "台大醫院住院醫師宿舍意外不治",
+        "summary": "台大醫院一名25歲住院醫師於宿舍發生意外，經搶救後於25日深夜宣告不治",
+        "keyword": "台大醫院住院醫師宿舍意外不治",
+        "url": "https://www.threads.net/search?q=%E5%8F%B0%E5%A4%A7%E9%86%AB%E9%99%A2%E4%BD%8F%E9%99%A2%E9%86%AB%E5%B8%AB%E5%AE%BF%E8%88%8D%E6%84%8F%E5%A4%96%E4%B8%8D%E6%B2%BB",
+        "source_url": "https://tools.ccea.tw/threadscount/data/live_24h.json",
+        "source_type": "third_party_topic",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E5%A4%A7%E9%86%AB%E9%99%A2%E4%BD%8F%E9%99%A2%E9%86%AB%E5%B8%AB%E5%AE%BF%E8%88%8D%E6%84%8F%E5%A4%96%E4%B8%8D%E6%B2%BB",
+        "peak_posts": 357,
+        "appears": 4,
+        "weighted": 9.3,
+        "best_rank": 1,
+        "trend": "flat",
+        "last_seen": "12-26 16:30"
+      }
+    ],
+    "collector_posts": [],
+    "collector_statuses": {
+      "threads_private_api": "已预留接口（配置 molkex/threads-private-api 启用）",
+      "threads_scraper": "已预留接口（配置 omkarcloud/threads-scraper 启用）",
+      "instaloader": "未安装 instaloader（pip install instaloader 即可启用）",
+      "brightdata": "未配置 BRIGHTDATA_API_KEY（按需启用）"
+    },
+    "trends_featured": [
+      {
+        "rank": 1,
+        "keyword": "張晨光",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 20000,
+        "growth_pct": 1000,
+        "composite_score": 96.9,
+        "threads_url": "https://www.threads.net/search?q=%E5%BC%B5%E6%99%A8%E5%85%89",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%BC%B5%E6%99%A8%E5%85%89",
+        "posts": [
+          {
+            "title": "70歲張晨光昔遭刑事起訴！一度被反鎖攝影棚 官司結局竟改寫影帝人生",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FOWtLTDNBQ1Z0SVdLWktPZWRRZ0xTZ2ZNdTB6YUhaN0lLYWllYWRwZ3RBQ1VCbW0tYzBwc2ZRc1c2bHhIYmVCUGdmU1QwaVlHUXFn?oc=5",
+            "source": "鏡報",
+            "platform": "新闻参考",
+            "published_at": "12-27 08:51",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FOWtLTDNBQ1Z0SVdLWktPZWRRZ0xTZ2ZNdTB6YUhaN0lLYWllYWRwZ3RBQ1VCbW0tYzBwc2ZRc1c2bHhIYmVCUGdmU1QwaVlHUXFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "張晨光曾被反鎖攝影棚！陳剛信揭「檢察官突襲搜證」告到底反捧出金鐘影帝",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDVZNVQtWmt5UWYwajVIeGhfUFQ5V1owbC0yczlfMVZJWUhQd2ZuMk9xd3lzRlRtX3A5amhpZ3BzYjNhbVFmSlIwNTBBTHIwNFZ1ZWJZUjNxb0ZsanhDNmxZd1RNQkM4alhWSUVWY0lYM0NRUFlfeDV4a2xIUjMtLVZFbURZWEJiTXc?oc=5",
+            "source": "壹蘋新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-26 18:55",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDVZNVQtWmt5UWYwajVIeGhfUFQ5V1owbC0yczlfMVZJWUhQd2ZuMk9xd3lzRlRtX3A5amhpZ3BzYjNhbVFmSlIwNTBBTHIwNFZ1ZWJZUjNxb0ZsanhDNmxZd1RNQkM4alhWSUVWY0lYM0NRUFlfeDV4a2xIUjMtLVZFbURZWEJiTXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "台男星曾遭刑事起訴 檢察官搜索中視 結局竟成就金鐘影帝",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ODd4Q2hTSWloUVhzYWlDZy1MZF9BMVE1bHlwRjktb2dxMzBaenlyVnJncmE2SC1kejFubUNIUlNXNjJ4T25ZaXJ4dmlsNXFYSFlsclAyNVZMRmxzWFcxMjRB0gFnQVVfeXFMTnI1di10MGNjd2hNUVFzQ3k4VDk3c3FhakxxRmtCb2ZacmhMWGtnTmVfZEhqeG8yOENNMS0yUzBxSVcxSzluc25aTEM5b0R2WjIzOVQ5a192RnkxZmFPRkNYc3JMSUhSaw?oc=5",
+            "source": "世界新聞網",
+            "platform": "新闻参考",
+            "published_at": "12-26 22:28",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ODd4Q2hTSWloUVhzYWlDZy1MZF9BMVE1bHlwRjktb2dxMzBaenlyVnJncmE2SC1kejFubUNIUlNXNjJ4T25ZaXJ4dmlsNXFYSFlsclAyNVZMRmxzWFcxMjRB0gFnQVVfeXFMTnI1di10MGNjd2hNUVFzQ3k4VDk3c3FhakxxRmtCb2ZacmhMWGtnTmVfZEhqeG8yOENNMS0yUzBxSVcxSzluc25aTEM5b0R2WjIzOVQ5a192RnkxZmFPRkNYc3JMSUhSaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "keyword": "陽明山下雪",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 50000,
+        "growth_pct": 1000,
+        "composite_score": 96.1,
+        "threads_url": "https://www.threads.net/search?q=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%8B%E9%9B%AA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%BD%E6%98%8E%E5%B1%B1%E4%B8%8B%E9%9B%AA",
+        "posts": [
+          {
+            "title": "陽明山追雪注意！26日晚間起可能降雪，北市3階段交管、過管制點須掛雪鏈！",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mLVZoTlNaeV9iU2EtVjB2UnhMZUJuOEc2Y2F0Z3FpbjFDUkZOaUZUdHhCNFVFemEzVV9vZHRRbk1aOHZXVVp1U09FN00?oc=5",
+            "source": "JUKSY 街星",
+            "platform": "新闻参考",
+            "published_at": "12-26 14:35",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mLVZoTlNaeV9iU2EtVjB2UnhMZUJuOEc2Y2F0Z3FpbjFDUkZOaUZUdHhCNFVFemEzVV9vZHRRbk1aOHZXVVp1U09FN00?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "寒流追雪去》陽明山會下雪嗎？太平山、合歡山急交管 最新雪況一次看",
+            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNSFBzVGRXa0tBVi04RjlJaWw5cExHbjBad2lhZ1dEcUFOQU14TmtHR3d6OG5oUHh1MERqWFRScGxJM3ZPbnBRTXRMc0xjQmpUZ09SaTI0aF9YWHhKd3RjR1JyUFpqSER4cHQ0TDc1cUZFRzY1MERfN0F2dWx6dW1iSUdickdwQ195eWQ4cURvQkRuTzRiQjdXR2k5YndPZWp4cmxpNUNkUDktVVcxR1RKTVRLRGNEdFNJa2RDV1YtQWx0YzZ3NngtTzNobkUxWGlZa0NiMDdqZHExVTBvd1FFazFGTXdjNHppUk5heGR6cmFZajhCWTEtY3k4M0t1Yjc5MGY2c1dWQVlpb3QySkJNd1NxN2M3SWlUQ01sRDlEQkNIU1ZncWFNS1c2X3JHcmJnMm9jMHRSN1BzZ2k3NTdRRXZnVmVqZWROQXlhOUtySHN4SEE3MzZWeFcxMjUtZXpIajJ4OTNlbG9aaEJTcDZXenlsT29qd2JFRUpPejhQVHhmekJD?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-26 17:09",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNSFBzVGRXa0tBVi04RjlJaWw5cExHbjBad2lhZ1dEcUFOQU14TmtHR3d6OG5oUHh1MERqWFRScGxJM3ZPbnBRTXRMc0xjQmpUZ09SaTI0aF9YWHhKd3RjR1JyUFpqSER4cHQ0TDc1cUZFRzY1MERfN0F2dWx6dW1iSUdickdwQ195eWQ4cURvQkRuTzRiQjdXR2k5YndPZWp4cmxpNUNkUDktVVcxR1RKTVRLRGNEdFNJa2RDV1YtQWx0YzZ3NngtTzNobkUxWGlZa0NiMDdqZHExVTBvd1FFazFGTXdjNHppUk5heGR6cmFZajhCWTEtY3k4M0t1Yjc5MGY2c1dWQVlpb3QySkJNd1NxN2M3SWlUQ01sRDlEQkNIU1ZncWFNS1c2X3JHcmJnMm9jMHRSN1BzZ2k3NTdRRXZnVmVqZWROQXlhOUtySHN4SEE3MzZWeFcxMjUtZXpIajJ4OTNlbG9aaEJTcDZXenlsT29qd2JFRUpPejhQVHhmekJD?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "急凍！陽明山體感逼近0度 北市可望「降雪」須掛雪鏈",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iWWpEZ1dablRwQ255a1Bwc1Y4cVFGVllmdWVUeVFaQlFTUklLOVhKQlVXUHd2Qk1FTFdpNG9Fc2hPOGxHNlgzRmloTG9pMnBpelIzag?oc=5",
+            "source": "東森新聞",
+            "platform": "新闻参考",
+            "published_at": "12-26 19:44",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iWWpEZ1dablRwQ255a1Bwc1Y4cVFGVllmdWVUeVFaQlFTUklLOVhKQlVXUHd2Qk1FTFdpNG9Fc2hPOGxHNlgzRmloTG9pMnBpelIzag?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "keyword": "line 綁 定",
+        "category_name": "科技数码",
+        "category_color": "#34E5FF",
+        "volume": 10000,
+        "growth_pct": 1000,
+        "composite_score": 93.1,
+        "threads_url": "https://www.threads.net/search?q=line%20%E7%B6%81%20%E5%AE%9A",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=line%20%E7%B6%81%20%E5%AE%9A",
+        "posts": [
+          {
+            "title": "LINE不能用了！官方宣布1/1起「帳號直接刪除」無法傳訊息打電話，1 類人服務全面終止",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uMGNDaXM4V0FleGZRUkJMeTEzajlnOGZfbGo0Z2g5UE50MnRFeS0xdjJodUhKTTcwRW9ITHhFdTN0SHl1X2V0djRmbXlwWkd0?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-26 14:58",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uMGNDaXM4V0FleGZRUkJMeTEzajlnOGZfbGo0Z2g5UE50MnRFeS0xdjJodUhKTTcwRW9ITHhFdTN0SHl1X2V0djRmbXlwWkd0?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "小心Line帳號被砍掉！你綁定電話了嗎？ 自救3步驟一次看- 生活",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbmZJbWJSQTNsbW1Fck5ERENZdGY3YjFmYmVTQUhkdXU3VmxQTUJMR3o0SV9pR0lJZ0lHOHpfRTFmMC14QmpFZjl6eXp2XzlENU9semlmQWZ6S1ZGU3hr?oc=5",
+            "source": "工商時報",
+            "platform": "新闻参考",
+            "published_at": "12-22 15:08",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YbmZJbWJSQTNsbW1Fck5ERENZdGY3YjFmYmVTQUhkdXU3VmxQTUJMR3o0SV9pR0lJZ0lHOHpfRTFmMC14QmpFZjl6eXp2XzlENU9semlmQWZ6S1ZGU3hr?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "LINE帳號沒綁定手機1/1秒被砍？3步驟自保，沒門號、換過電話怎辦？手機號碼已綁也要防2地雷",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R2xELXZzZmJZQTRHZjE2bnBrY3hMNTM4OHh4MW9GZWx4Ym14aUV4M1psUm9CcVJPOTZyMmY4N29ZQ2Y5bjBOV3RJTk1EVkE?oc=5",
+            "source": "城市學",
+            "platform": "新闻参考",
+            "published_at": "12-27 00:43",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6R2xELXZzZmJZQTRHZjE2bnBrY3hMNTM4OHh4MW9GZWx4Ym14aUV4M1psUm9CcVJPOTZyMmY4N29ZQ2Y5bjBOV3RJTk1EVkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "keyword": "阿部翔太",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 86.7,
+        "threads_url": "https://www.threads.net/search?q=%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%98%BF%E9%83%A8%E7%BF%94%E5%A4%AA",
+        "posts": [
+          {
+            "title": "中職／台鋼罕見凌晨發重大消息！官宣簽下阿部翔太",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMnlXc0lQMlh6VWdJTW8wOHRhdkIyUFZhMWdKSXF4WEFEWmZYb1hFMUZFS3diMno2SVVOVExvbld3Y2c2WFROT2VsaDdmaDJYUFlv?oc=5",
+            "source": "東森新聞",
+            "platform": "新闻参考",
+            "published_at": "12-27 08:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMnlXc0lQMlh6VWdJTW8wOHRhdkIyUFZhMWdKSXF4WEFEWmZYb1hFMUZFS3diMno2SVVOVExvbld3Y2c2WFROT2VsaDdmaDJYUFlv?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "台鋼半夜宣布重磅補強！阿部翔太確定加盟 洪一中早給3字暗示",
+            "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQUkFqUXVZOEM0b0N1M1BWLXdzalNtS25zWEdUOU4wUkJwczhpQ1NjSjJwc0dKMU10eHNhSnFoWk1fVThxcnI5bFN5eFJjUWlGbDdocmFZWUdzZjdqZmZCVkp6Mm5WLW9kTDBDSGpRdWxTb1ZFeUF5NHhlSmVVZmN6Xzk0XzRETV9OeENNZW5qWDlnRDdRakdNamFoVDJ5MmdCb3BFbjhFVTVRd2kzRmhHZ3FXOW5kdzZWVlVfRGE2bEpCLUxYXy1nOTRpZXJnamR2MzQycnFUQkE2dWVBbEVyQlpmdjFMY1RWQ1dyYVBqc3hNUVRLcEotdVZtNlBWUm5tdHRWZ1ZHQUNoTGx6RlhmWGZXQjIxYTc0ZS1Tak5SOTJweEZ5WUpNMmRMLUF2c2VOVm9RX1N4R1pZOTVnS2dkNGNBTmt1aUFQQ2I5cEx6RWhQNFJMNVFwcmZVWG9nV1UyV1I3ck5xRktwYk4wRnROV0lWblpKU3NMci12bU5HYlNETEZK?oc=5",
+            "source": "Yahoo新聞",
+            "platform": "新闻参考",
+            "published_at": "12-27 05:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQUkFqUXVZOEM0b0N1M1BWLXdzalNtS25zWEdUOU4wUkJwczhpQ1NjSjJwc0dKMU10eHNhSnFoWk1fVThxcnI5bFN5eFJjUWlGbDdocmFZWUdzZjdqZmZCVkp6Mm5WLW9kTDBDSGpRdWxTb1ZFeUF5NHhlSmVVZmN6Xzk0XzRETV9OeENNZW5qWDlnRDdRakdNamFoVDJ5MmdCb3BFbjhFVTVRd2kzRmhHZ3FXOW5kdzZWVlVfRGE2bEpCLUxYXy1nOTRpZXJnamR2MzQycnFUQkE2dWVBbEVyQlpmdjFMY1RWQ1dyYVBqc3hNUVRLcEotdVZtNlBWUm5tdHRWZ1ZHQUNoTGx6RlhmWGZXQjIxYTc0ZS1Tak5SOTJweEZ5WUpNMmRMLUF2c2VOVm9RX1N4R1pZOTVnS2dkNGNBTmt1aUFQQ2I5cEx6RWhQNFJMNVFwcmZVWG9nV1UyV1I3ck5xRktwYk4wRnROV0lWblpKU3NMci12bU5HYlNETEZK?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "愛爾達體育家族. . 11月台捷交流賽首戰，阿部翔太先發3局\n讓捷克打線9上9下，飆出7次三振\n當時洪一中總教練一句「明年見」如今成真\n2027球季阿部翔太將披上台鋼雄鷹87號戰袍！\n-\n立刻訂閱收看\n➠ https://eltaott.tv/purchase/\n手機/行動/智慧電視一次滿足\n-\n#CPBL38 #CPBLonELTA",
+            "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHRoQllhUGVYRVFobGZPcjB0Z2VwYVI3eGNQNVZnRXZHQ0pLQ1Z3bnhxRm1SMHJEZFREclY5MTZhOEJuZ00zMnZpcGZDSHUyR3VwTG5WZUgxNHh3S3drcUdVR1U4dVU1YVpNZTlwcVpMLXltMko1RWhTLWdkaDlJM3loWHo1Q2gzMnFHdW9naWVPbzc4a0o4b1lWWG9LR2FXZTNQbTFQeGpQVS1ZdVVDd0dOano4WHhlQWp3X0NWWXU0ckNobUVpdHc3enQ0R092bHNCSjR3X09aYmk5UTRUX0tCZ0xhVEFTLUdXWUtqbXEyRDJCc2ozNDlrYmhwTFVNVDlUN20zaUdGcEN4dDVxV2hFRkdPR00ySVFDQXR0N1ZiT1Y0eERyOEIyVTZtZVdKaUE?oc=5",
+            "source": "Facebook",
+            "platform": "新闻参考",
+            "published_at": "12-27 08:51",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNNHRoQllhUGVYRVFobGZPcjB0Z2VwYVI3eGNQNVZnRXZHQ0pLQ1Z3bnhxRm1SMHJEZFREclY5MTZhOEJuZ00zMnZpcGZDSHUyR3VwTG5WZUgxNHh3S3drcUdVR1U4dVU1YVpNZTlwcVpMLXltMko1RWhTLWdkaDlJM3loWHo1Q2gzMnFHdW9naWVPbzc4a0o4b1lWWG9LR2FXZTNQbTFQeGpQVS1ZdVVDd0dOano4WHhlQWp3X0NWWXU0ckNobUVpdHc3enQ0R092bHNCSjR3X09aYmk5UTRUX0tCZ0xhVEFTLUdXWUtqbXEyRDJCc2ozNDlrYmhwTFVNVDlUN20zaUdGcEN4dDVxV2hFRkdPR00ySVFDQXR0N1ZiT1Y0eERyOEIyVTZtZVdKaUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "keyword": "台鐵",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 20000,
+        "growth_pct": 200,
+        "composite_score": 85.8,
+        "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E9%90%B5",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E9%90%B5",
+        "posts": [
+          {
+            "title": "台鐵新自強號柳營站昨出軌 今上午7時14分恢復單線雙向通車",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZDdLNXE3OFVkSy1vZlI1elRSRG5BVkhLaWR4WkpEWHRFRG82YnF6Y1NjT19GUTBDTGZZUmhhTWM3OE9tTld4NWhrLTBfekpj0gFWQVVfeXFMTnpzS3BNTFdBN1Q4dndsaDRyc2IxYVU3QjZGMkljdlZ0NFNyY3pkMHQ5TExWMWRQeWdWSkJJTXpabUVYOTFJWUg3SkhtbEsyVVNkcktvRnc?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-27 08:32",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RZDdLNXE3OFVkSy1vZlI1elRSRG5BVkhLaWR4WkpEWHRFRG82YnF6Y1NjT19GUTBDTGZZUmhhTWM3OE9tTld4NWhrLTBfekpj0gFWQVVfeXFMTnpzS3BNTFdBN1Q4dndsaDRyc2IxYVU3QjZGMkljdlZ0NFNyY3pkMHQ5TExWMWRQeWdWSkJJTXpabUVYOTFJWUg3SkhtbEsyVVNkcktvRnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "台鐵重要新制「1/12全國同步實施」！火車票價錢不同了， 優惠資格方式一文看",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HREVycGd0Njc2djcyQ2EybmlUN3NQVFhWc3NUZ2JxSXJfc3BuaFVqT0oxZ3FKcTlLcGx0d0p0MEdzcHRsYjVIZ2QxdGlOcVRp?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-27 10:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HREVycGd0Njc2djcyQ2EybmlUN3NQVFhWc3NUZ2JxSXJfc3BuaFVqT0oxZ3FKcTlLcGx0d0p0MEdzcHRsYjVIZ2QxdGlOcVRp?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "【快訊／台鐵150次自強號凌晨故障！「中壢=七堵」路段停駛】\n（#起啵）",
+            "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQa3RGenY3S0Vqc1ViS0RjaFhkdk9aLTNQOU9GUjdzcWN1SDlrTjh3NWpJWjVFZHNXNFJrVlRwZnJvUGR1YWxmbk9XSENoRWFJYjhFbDZLRGpBbHJ3OU96S3NOVTN0U2xtcVBEX2gxbWo5N0hrM2hGN3Awc3hXVEpiWjRQWmlRcFZ0SmhOc2JMd0ZfRzZJMm9RSkRfRm0xdEw5dWxleGtaT2tmaUlMbHVjYzZ3MUI1ZGRFRVJ5WlRYRGF0MDFwUkEyeWItN1NHZmo2SDd6aTVmRk5RVGJEb1oxSi1ER0tfUUxFUzZZbjRRek5KcTZydlhkUldlekpOM1ZGUlZtZTR3LXEtVXFocGozd3JRLVltZmg2T3E3ZWtvMWRuMlpNQWxnRDdwS3oxdmcxZEJMTDhxTVVFQkZxY1JmZnZQTE0zWHhla0ZsWFRPWUFmTG9xM1J2Z0RXb053Q1BhekdCVzcwYmxGT3RKc054N0VXdmJRVXc?oc=5",
+            "source": "Facebook",
+            "platform": "新闻参考",
+            "published_at": "12-27 07:39",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQa3RGenY3S0Vqc1ViS0RjaFhkdk9aLTNQOU9GUjdzcWN1SDlrTjh3NWpJWjVFZHNXNFJrVlRwZnJvUGR1YWxmbk9XSENoRWFJYjhFbDZLRGpBbHJ3OU96S3NOVTN0U2xtcVBEX2gxbWo5N0hrM2hGN3Awc3hXVEpiWjRQWmlRcFZ0SmhOc2JMd0ZfRzZJMm9RSkRfRm0xdEw5dWxleGtaT2tmaUlMbHVjYzZ3MUI1ZGRFRVJ5WlRYRGF0MDFwUkEyeWItN1NHZmo2SDd6aTVmRk5RVGJEb1oxSi1ER0tfUUxFUzZZbjRRek5KcTZydlhkUldlekpOM1ZGUlZtZTR3LXEtVXFocGozd3JRLVltZmg2T3E3ZWtvMWRuMlpNQWxnRDdwS3oxdmcxZEJMTDhxTVVFQkZxY1JmZnZQTE0zWHhla0ZsWFRPWUFmTG9xM1J2Z0RXb053Q1BhekdCVzcwYmxGT3RKc054N0VXdmJRVXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "keyword": "股災",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 85.4,
+        "threads_url": "https://www.threads.net/search?q=%E8%82%A1%E7%81%BD",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%82%A1%E7%81%BD",
+        "posts": [
+          {
+            "title": "杜金龍股災攻略1／股災敢買到99.9％滿倉！揭明年退場劇本 這檔擬出清",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TEgyR1pHcjdFY2FQeVFPNjdXUnY0czhReEpFaTc3a3hfMFozTEx1eHJocjJzTml5andsTjI4dWdfS2xpSE5NWjdhdVk0cHk2QXJhTDVIN083MUdZUGRYQXN6dWs?oc=5",
+            "source": "鏡週刊Mirror Media",
+            "platform": "新闻参考",
+            "published_at": "12-24 07:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44TEgyR1pHcjdFY2FQeVFPNjdXUnY0czhReEpFaTc3a3hfMFozTEx1eHJocjJzTml5andsTjI4dWdfS2xpSE5NWjdhdVk0cHk2QXJhTDVIN083MUdZUGRYQXN6dWs?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "手握現金等2027年股災抄底恐吃大虧？專家揭美股歷史數據：恐錯過90%漲幅",
+            "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPSVMxYll1bW9RMHZoNWpBYkxGck1iQkdCRkZzV2Qzb29yWVRSaERhdHBadml4VUtRcURZUUp6UkJDaC1zUzVfdkZnMVpiX0diWVlJMy0zR29JVDNjMURKaGFxVWtJUWpmWjQ4VUlwYnRaeWRlaFhuckszc3k3aDRBN0czbktWZXJGWUtIVkFkMFRNM3dpUFd6V0pTUjdPZ3FRYm9YNmZiYnFBMTRaUTljUmEtaHQ3TFNtNzVZRE16SDBGQklGenZGdTlKWW1pckZsSmY1YWR5TzJEU2hkWlU2ZDNGQktSRWFITExKaUNzUVpLX1VRS1RvalZrczBWa2JCQ0xNY202ME9BbVRHWWhIRFJ2WkE5RG9uUU9Zb21ON2taLUxrNFR1U0FKZG5kU0ZqTmhkZ1F6V0RPSlRLY1dwYU5LVDVJb2JnSXloXzFEWlVxb3NPWnpPaEpWNzV1UERGT29tWmN5S3dpT2dsTGVWMG15S3hSdG1SUExaa0w3RVkwdl9SdGdySnB2SkM4dzYzOTFzZVJGa20yX3E2b3ZNUkZBaUF4MlN0NjRTODI2RmdCUjd6T09j?oc=5",
+            "source": "Yahoo股市",
+            "platform": "新闻参考",
+            "published_at": "12-26 22:50",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPSVMxYll1bW9RMHZoNWpBYkxGck1iQkdCRkZzV2Qzb29yWVRSaERhdHBadml4VUtRcURZUUp6UkJDaC1zUzVfdkZnMVpiX0diWVlJMy0zR29JVDNjMURKaGFxVWtJUWpmWjQ4VUlwYnRaeWRlaFhuckszc3k3aDRBN0czbktWZXJGWUtIVkFkMFRNM3dpUFd6V0pTUjdPZ3FRYm9YNmZiYnFBMTRaUTljUmEtaHQ3TFNtNzVZRE16SDBGQklGenZGdTlKWW1pckZsSmY1YWR5TzJEU2hkWlU2ZDNGQktSRWFITExKaUNzUVpLX1VRS1RvalZrczBWa2JCQ0xNY202ME9BbVRHWWhIRFJ2WkE5RG9uUU9Zb21ON2taLUxrNFR1U0FKZG5kU0ZqTmhkZ1F6V0RPSlRLY1dwYU5LVDVJb2JnSXloXzFEWlVxb3NPWnpPaEpWNzV1UERGT29tWmN5S3dpT2dsTGVWMG15S3hSdG1SUExaa0w3RVkwdl9SdGdySnB2SkM4dzYzOTFzZVJGa20yX3E2b3ZNUkZBaUF4MlN0NjRTODI2RmdCUjd6T09j?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "股災與經濟衰退警報響？ 避險錢流急搶貴金屬真相曝光",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FUHpYZlVGWDRmSHphRTFWbWpac3Q0UmJfdWpGVGQ3bFV4Y1NQMWltajVtMDhkVU5aRUpuSllKcHFVWTJYUkQyN1ZKTQ?oc=5",
+            "source": "三立新聞",
+            "platform": "新闻参考",
+            "published_at": "12-26 12:11",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FUHpYZlVGWDRmSHphRTFWbWpac3Q0UmJfdWpGVGQ3bFV4Y1NQMWltajVtMDhkVU5aRUpuSllKcHFVWTJYUkQyN1ZKTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "keyword": "請告訴我12月26日台灣彩券今彩539、3星彩及4星彩的完整開獎號碼與中獎資訊。",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 84.2,
+        "threads_url": "https://www.threads.net/search?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%9112%E6%9C%8826%E6%97%A5%E5%8F%B0%E7%81%A3%E5%BD%A9%E5%88%B8%E4%BB%8A%E5%BD%A9539%E3%80%813%E6%98%9F%E5%BD%A9%E5%8F%8A4%E6%98%9F%E5%BD%A9%E7%9A%84%E5%AE%8C%E6%95%B4%E9%96%8B%E7%8D%8E%E8%99%9F%E7%A2%BC%E8%88%87%E4%B8%AD%E7%8D%8E%E8%B3%87%E8%A8%8A%E3%80%82",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E8%AB%8B%E5%91%8A%E8%A8%B4%E6%88%9112%E6%9C%8826%E6%97%A5%E5%8F%B0%E7%81%A3%E5%BD%A9%E5%88%B8%E4%BB%8A%E5%BD%A9539%E3%80%813%E6%98%9F%E5%BD%A9%E5%8F%8A4%E6%98%9F%E5%BD%A9%E7%9A%84%E5%AE%8C%E6%95%B4%E9%96%8B%E7%8D%8E%E8%99%9F%E7%A2%BC%E8%88%87%E4%B8%AD%E7%8D%8E%E8%B3%87%E8%A8%8A%E3%80%82",
+        "posts": [
+          {
+            "title": "威力彩2億獎落誰家？12/21最新開獎號碼出爐，今彩539、3星彩、4星彩一次看| 下班經濟學| 財經",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95Qi1QYVBJaG5ZNVVZako0VUpDcXNpdkpBSzIxdmoyNmh6WjFEUzVrdkhUaFluYkZ1NnFHVVRIZnlaVzZhNGJwUU9CQnRadw?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-21 21:07",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95Qi1QYVBJaG5ZNVVZako0VUpDcXNpdkpBSzIxdmoyNmh6WjFEUzVrdkhUaFluYkZ1NnFHVVRIZnlaVzZhNGJwUU9CQnRadw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "12/23 今彩539頭獎開2注！800萬獎落台北、台中",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laWtvdjFhNkRBZzJTRGhxSGdQVmxTc3loY2xkV010aFNWZko0ejZ0VkxlcjJ5Q0JCWWNpbGJicmdlQVBIenBVX0tXdXY3ZFRhcXZvZ3RjUVhRWTlpMUl6RUFXWHh6cG9F0gFuQVVfeXFMTzZrSHgyRWZubXk0dUlROUl2TWhjdVV1WGp6T2paX3pkTndqWWJNeEh1SlE2TnhuX0J4T1k0RTNSYnNZSTRVeXE2Ym9mbW4wRER0ZG4yVFN5OXg4WHVPTWdKeTNYNzBfSXZlZ0NWdUE?oc=5",
+            "source": "自由時報",
+            "platform": "新闻参考",
+            "published_at": "12-23 22:10",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laWtvdjFhNkRBZzJTRGhxSGdQVmxTc3loY2xkV010aFNWZko0ejZ0VkxlcjJ5Q0JCWWNpbGJicmdlQVBIenBVX0tXdXY3ZFRhcXZvZ3RjUVhRWTlpMUl6RUFXWHh6cG9F0gFuQVVfeXFMTzZrSHgyRWZubXk0dUlROUl2TWhjdVV1WGp6T2paX3pkTndqWWJNeEh1SlE2TnhuX0J4T1k0RTNSYnNZSTRVeXE2Ym9mbW4wRER0ZG4yVFN5OXg4WHVPTWdKeTNYNzBfSXZlZ0NWdUE?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "大樂透12/22頭獎1億元獎號出爐！今彩539、3星彩、4星彩完整中獎號碼一次看| 下班經濟學| 財經",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLWHR2b0QtQnlqU2tyZzVOVWRVRTB3YWs5MVY1aTdjSTVYcExUTF96Yl94ZFdWWHNUaDliV0NjVTQ0WlN2b0R4dHM0TWE2QQ?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-22 20:58",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLWHR2b0QtQnlqU2tyZzVOVWRVRTB3YWs5MVY1aTdjSTVYcExUTF96Yl94ZFdWWHNUaDliV0NjVTQ0WlN2b0R4dHM0TWE2QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "keyword": "投資",
+        "category_name": "理财职场",
+        "category_color": "#FFB454",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 78.1,
+        "threads_url": "https://www.threads.net/search?q=%E6%8A%95%E8%B3%87",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E6%8A%95%E8%B3%87",
+        "posts": [
+          {
+            "title": "AI投資ブーム下の半導体好況、2027年まで持続…2028年は楽観論と調整論が拮抗",
+            "url": "https://finance.biggo.jp/news/2281070b-deaa-4a3d-aed1-a6d5bcef644d",
+            "source": "BigGo ファイナンス",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://finance.biggo.jp/news/2281070b-deaa-4a3d-aed1-a6d5bcef644d",
+              "domain": "finance.biggo.jp",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "大韓貿易投資振興公社「来年はAI・電力網・造船・防衛産業が有望」…グローバル戦略報告書を発刊",
+            "url": "https://www.mk.co.kr/jp/business/12239197",
+            "source": "매일경제",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://www.mk.co.kr/jp/business/12239197",
+              "domain": "mk.co.kr",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "「AI革命、今後9年続く…来年の主導株も断然半導体」",
+            "url": "https://www.chosun.com/jp/economy-jp/2026/12/22/DS3UTHES2FHSDDVHADC6GOMLTE/",
+            "source": "조선일보",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://www.chosun.com/jp/economy-jp/2026/12/22/DS3UTHES2FHSDDVHADC6GOMLTE/",
+              "domain": "chosun.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "keyword": "台大 醫院 住院 醫師",
+        "category_name": "社会时事",
+        "category_color": "#FF6B6B",
+        "volume": 5000,
+        "growth_pct": 1000,
+        "composite_score": 77.7,
+        "threads_url": "https://www.threads.net/search?q=%E5%8F%B0%E5%A4%A7%20%E9%86%AB%E9%99%A2%20%E4%BD%8F%E9%99%A2%20%E9%86%AB%E5%B8%AB",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E5%8F%B0%E5%A4%A7%20%E9%86%AB%E9%99%A2%20%E4%BD%8F%E9%99%A2%20%E9%86%AB%E5%B8%AB",
+        "posts": [
+          {
+            "title": "台大住院醫師傳搶救3天不治 院方回應了",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESmdSa2dPOGpUQ0dLMUNNVDVmS2FBWVVoSEpHUFRzdG9mYkxpV01zbGxBQ1U1aC1FMGVaTUxqSHhrVnZoanpsQkw1MWFJMzRN0gFWQVVfeXFMTkpBdkZFVGIxUV9OMF8tZEhSUHdya1BPM0hpaktNelpieFM2Szh4WEVMQlpuSVpfUDVlMF90SnNEYlhIaXBmR3hpUzRFTmFZTFFkWmFISnc?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-26 11:38",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ESmdSa2dPOGpUQ0dLMUNNVDVmS2FBWVVoSEpHUFRzdG9mYkxpV01zbGxBQ1U1aC1FMGVaTUxqSHhrVnZoanpsQkw1MWFJMzRN0gFWQVVfeXFMTkpBdkZFVGIxUV9OMF8tZEhSUHdya1BPM0hpaktNelpieFM2Szh4WEVMQlpuSVpfUDVlMF90SnNEYlhIaXBmR3hpUzRFTmFZTFFkWmFISnc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "台大年輕住院醫師「搶救3天不治」！學長點名2人嗆：人命500字檢討換？",
+            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMmdhX1RHdE5LXzBBZ19Lcm9JRlpReDdKOEEweUtFT1dVS29RQ1VwZ1BYbTk2eVV5YmR4T1Y2X1RNTVp6REZ5YdIBTEFVX3lxTFBJNHFwVHlCUjlRZ0tQWUljbVVLUkxfc0V4YS1EU0thSmc0RmZocHlpTEdUZFM2dEp0SjRTSC1EbHNhaEd6MDkzWDFhc1Y?oc=5",
+            "source": "三立新聞",
+            "platform": "新闻参考",
+            "published_at": "12-27 07:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hMmdhX1RHdE5LXzBBZ19Lcm9JRlpReDdKOEEweUtFT1dVS29RQ1VwZ1BYbTk2eVV5YmR4T1Y2X1RNTVp6REZ5YdIBTEFVX3lxTFBJNHFwVHlCUjlRZ0tQWUljbVVLUkxfc0V4YS1EU0thSmc0RmZocHlpTEdUZFM2dEp0SjRTSC1EbHNhaEd6MDkzWDFhc1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "年輕醫師宿舍內不幸離世 台大醫院：積極了解、審慎釐清事發經過",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Uld2T2FGY2s4c0hkRmp0RzFVRzlxZm85Z0ZkckxMOUVJSmlROHNYc1pGTTFfYTc4aEFrdnhrOTV5bUNRRDNPRmdhTm52MjJu0gFWQVVfeXFMTnBUaWItY2lvVzVtN2Zpbllka2stc0NNYmpOaklOZGNJcWtWY2xkMlJsN1cxZ3B6SDNOdzEyX3BZSmw5TF92dWc0U3dvQUl6dGx1M2M3MWc?oc=5",
+            "source": "UDN",
+            "platform": "新闻参考",
+            "published_at": "12-26 18:34",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92Uld2T2FGY2s4c0hkRmp0RzFVRzlxZm85Z0ZkckxMOUVJSmlROHNYc1pGTTFfYTc4aEFrdnhrOTV5bUNRRDNPRmdhTm52MjJu0gFWQVVfeXFMTnBUaWItY2lvVzVtN2Zpbllka2stc0NNYmpOaklOZGNJcWtWY2xkMlJsN1cxZ3B6SDNOdzEyX3BZSmw5TF92dWc0U3dvQUl6dGx1M2M3MWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "keyword": "網友抵制101改到新光三越刷34萬,賈永婕對此有什麼最新回應",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 2000,
+        "growth_pct": 1000,
+        "composite_score": 76.8,
+        "threads_url": "https://www.threads.net/search?q=%E7%B6%B2%E5%8F%8B%E6%8A%B5%E5%88%B6101%E6%94%B9%E5%88%B0%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%88%B734%E8%90%AC%2C%E8%B3%88%E6%B0%B8%E5%A9%95%E5%B0%8D%E6%AD%A4%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B6%B2%E5%8F%8B%E6%8A%B5%E5%88%B6101%E6%94%B9%E5%88%B0%E6%96%B0%E5%85%89%E4%B8%89%E8%B6%8A%E5%88%B734%E8%90%AC%2C%E8%B3%88%E6%B0%B8%E5%A9%95%E5%B0%8D%E6%AD%A4%E6%9C%89%E4%BB%80%E9%BA%BC%E6%9C%80%E6%96%B0%E5%9B%9E%E6%87%89",
+        "posts": [
+          {
+            "title": "賈永婕被嗆「一塊都不想讓台北101賺」！網友轉單新光三越刷34萬 她大方回應了",
+            "url": "https://ent.ltn.com.tw/news/breakingnews/5684814",
+            "source": "自由娛樂",
+            "platform": "新闻热议",
+            "published_at": "12-27 10:20",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 403,
+              "final_url": "https://ent.ltn.com.tw/news/breakingnews/5684814",
+              "domain": "ent.ltn.com.tw",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "網友砸34萬喊「抵制101」！賈永婕大器暖回：別抵制快樂、消費留台灣都好",
+            "url": "https://tw.news.yahoo.com/%E7%B6%B2%E5%8F%8B%E7%A0%B834%E8%90%AC%E5%96%8A-%E6%8A%B5%E5%88%B6101-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%A4%A7%E5%99%A8%E6%9A%96%E5%9B%9E-%E5%88%A5%E6%8A%B5%E5%88%B6%E5%BF%AB%E6%A8%82-%E6%B6%88%E8%B2%BB%E7%95%99%E5%8F%B0%E7%81%A3%E9%83%BD%E5%A5%BD-011551236.html",
+            "source": "Yahoo新聞",
+            "platform": "新闻热议",
+            "published_at": "12-27 10:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://tw.news.yahoo.com/%E7%B6%B2%E5%8F%8B%E7%A0%B834%E8%90%AC%E5%96%8A-%E6%8A%B5%E5%88%B6101-%E8%B3%88%E6%B0%B8%E5%A9%95%E5%A4%A7%E5%99%A8%E6%9A%96%E5%9B%9E-%E5%88%A5%E6%8A%B5%E5%88%B6%E5%BF%AB%E6%A8%82-%E6%B6%88%E8%B2%BB%E7%95%99%E5%8F%B0%E7%81%A3%E9%83%BD%E5%A5%BD-011551236.html",
+              "domain": "tw.news.yahoo.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "她刷34萬轉單新光三越！嗆「一塊都不想讓台北101賺」　賈永婕高EQ回應",
+            "url": "https://star.setn.com/news/1962165",
+            "source": "娛樂星聞",
+            "platform": "新闻热议",
+            "published_at": "12-27 10:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://star.setn.com/news/1962165",
+              "domain": "star.setn.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "keyword": "陽明山",
+        "category_name": "美食生活",
+        "category_color": "#FF85A1",
+        "volume": 5000,
+        "growth_pct": 500,
+        "composite_score": 75.7,
+        "threads_url": "https://www.threads.net/search?q=%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%99%BD%E6%98%8E%E5%B1%B1",
+        "posts": [
+          {
+            "title": "陽明山有望降雪！北市警曝「3階段交管」未掛雪鏈禁行",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbDE4Uml3R2MtOUdEX281RTltcVlOYThXTm1hamJ5cmFxMllIbE1Ib3JPWDV6NHFjd1pjMGllY2U2VVFuRk5ycnpLSU44R1UtR1M2NQ?oc=5",
+            "source": "東森新聞",
+            "platform": "新闻参考",
+            "published_at": "12-26 13:11",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbDE4Uml3R2MtOUdEX281RTltcVlOYThXTm1hamJ5cmFxMllIbE1Ib3JPWDV6NHFjd1pjMGllY2U2VVFuRk5ycnpLSU44R1UtR1M2NQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "寒流「斷崖式急凍」下探6℃　陽明山降雪機率曝",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMHFFbnlLY1JIclVtLUtUbFBhWlYtQVNEcFNaZU5XY1k0c3JOYXJPdXp2LU5JejZqMkdOZU1oblRyaF9sQzdaRlhwN0ptQmtUMDVHb3RiTDJRYndCZUHSAUtBVV95cUxPT1dvSlpYVzlqZUg1UEs4X1ZVbWtCYWJpd1Jsa1JtUVdCRG13UmdSRXdnRmtzRm96YllBUU9LdDljWnBfLVlDTEdzbmM?oc=5",
+            "source": "ETtoday新聞雲",
+            "platform": "新闻参考",
+            "published_at": "12-25 05:48",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMHFFbnlLY1JIclVtLUtUbFBhWlYtQVNEcFNaZU5XY1k0c3JOYXJPdXp2LU5JejZqMkdOZU1oblRyaF9sQzdaRlhwN0ptQmtUMDVHb3RiTDJRYndCZUHSAUtBVV95cUxPT1dvSlpYVzlqZUg1UEs4X1ZVbWtCYWJpd1Jsa1JtUVdCRG13UmdSRXdnRmtzRm96YllBUU9LdDljWnBfLVlDTEdzbmM?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "追雪別只衝陽明山、太平山！專家點名「這4地區」降雪機會大，上山前必看5 件事",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZUNOT2pfUHRTc01fUHhTX0JYSXc1ZEhwQnFXUlBKSlFDTkdpSXZadVMxVGxPc1p6UFQwQkpCOXZKR28tWkxOS1hiUl9UNzl5?oc=5",
+            "source": "風傳媒",
+            "platform": "新闻参考",
+            "published_at": "12-26 19:05",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZUNOT2pfUHRTc01fUHhTX0JYSXc1ZEhwQnFXUlBKSlFDTkdpSXZadVMxVGxPc1p6UFQwQkpCOXZKR28tWkxOS1hiUl9UNzl5?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "keyword": "5566 演唱會",
+        "category_name": "娱乐追星",
+        "category_color": "#C77DFF",
+        "volume": 2000,
+        "growth_pct": 400,
+        "composite_score": 75.2,
+        "threads_url": "https://www.threads.net/search?q=5566%20%E6%BC%94%E5%94%B1%E6%9C%83",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=5566%20%E6%BC%94%E5%94%B1%E6%9C%83",
+        "posts": [
+          {
+            "title": "5566明年2/20小巨蛋開唱！門票12/27開賣 KKTIX、全家攻略一次看 | 音樂 | 娛樂",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GN0YyOG1KdC1sOVR6TC0tNy1LQXpoWVVXYnlrQ3UzZldXd2FHdm9LMVNGeURlMEVkbVR5RGR2VlphbEx3bUZqTWRHZ0I?oc=5",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻参考",
+            "published_at": "12-27 06:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GN0YyOG1KdC1sOVR6TC0tNy1LQXpoWVVXYnlrQ3UzZldXd2FHdm9LMVNGeURlMEVkbVR5RGR2VlphbEx3bUZqTWRHZ0I?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "2027 5566 小巨蛋演唱會 12/27 中午 12 點開賣！2/20 下午 5:56 開演，票價、KKTIX 與全家搶票攻略",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OajU2VTdpQ2Rxb1IxaF9xQXhkZm1MVWJGNUZHdmRWZkozbldXRHdzR1hQTGF4UHlpWjF3RWlvcUZ5QXBBTzczYmRGb1Y?oc=5",
+            "source": "蘋果仁",
+            "platform": "新闻参考",
+            "published_at": "12-27 10:46",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OajU2VTdpQ2Rxb1IxaF9xQXhkZm1MVWJGNUZHdmRWZkozbldXRHdzR1hQTGF4UHlpWjF3RWlvcUZ5QXBBTzczYmRGb1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "5566、徐佳瑩2027接力攻蛋演唱會售票時間出爐| 娛樂",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tb2lfMkhHRzBaUEFnMURLX2dKSDNWSEFJNUc4UG40Nk1aSjRqdHNWR1pVTm9vVExlOGtORlFLclRBeTdlcnZZRFQ3UkVURVg5YW9xcmRmWllhSF85UUVV?oc=5",
+            "source": "中央社 CNA",
+            "platform": "新闻参考",
+            "published_at": "12-21 14:52",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tb2lfMkhHRzBaUEFnMURLX2dKSDNWSEFJNUc4UG40Nk1aSjRqdHNWR1pVTm9vVExlOGtORlFLclRBeTdlcnZZRFQ3UkVURVg5YW9xcmRmWllhSF85UUVV?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "keyword": "籃網 對 鵜鶘",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 1000,
+        "growth_pct": 1000,
+        "composite_score": 68.8,
+        "threads_url": "https://www.threads.net/search?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%B1%83%E7%B6%B2%20%E5%B0%8D%20%E9%B5%9C%E9%B6%98",
+        "posts": [
+          {
+            "title": "NBA》被籃網閃電交易到鵜鶘！ MPJ坦言錯愕：心中沒有任何怨恨",
+            "url": "https://tw.sports.yahoo.com/news/nba-%E8%A2%AB%E7%B1%83%E7%B6%B2%E9%96%83%E9%9B%BB%E4%BA%A4%E6%98%93%E5%88%B0%E9%B5%9C%E9%B6%98-mpj%E5%9D%A6%E8%A8%80%E9%8C%AF%E6%84%95-%E5%BF%83%E4%B8%AD%E6%B2%92%E6%9C%89%E4%BB%BB%E4%BD%95%E6%80%A8%E6%81%A8-012856395.html",
+            "source": "Yahoo運動",
+            "platform": "新闻热议",
+            "published_at": "12-27 07:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://tw.sports.yahoo.com/news/nba-%E8%A2%AB%E7%B1%83%E7%B6%B2%E9%96%83%E9%9B%BB%E4%BA%A4%E6%98%93%E5%88%B0%E9%B5%9C%E9%B6%98-mpj%E5%9D%A6%E8%A8%80%E9%8C%AF%E6%84%95-%E5%BF%83%E4%B8%AD%E6%B2%92%E6%9C%89%E4%BB%BB%E4%BD%95%E6%80%A8%E6%81%A8-012856395.html",
+              "domain": "tw.sports.yahoo.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "[2026/12/27 鵜鶘 @ 籃網] Julius Randle 轟下33分 籃網主場險勝鵜鶘",
+            "url": "https://www.juksy.com/article/161183",
+            "source": "JUKSY 街星",
+            "platform": "新闻热议",
+            "published_at": "12-27 07:20",
+            "link_audit": {
+              "status": "restricted",
+              "http_status": 403,
+              "final_url": "https://www.juksy.com/article/161183",
+              "domain": "juksy.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "NBA／波特遭籃網交易「嚇了一跳」 墨菲首戰老東家轟27分談贏球關鍵",
+            "url": "https://udn.com/news/story/7002/9964236",
+            "source": "UDN",
+            "platform": "新闻热议",
+            "published_at": "12-27 07:20",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://udn.com/news/story/7002/9964236",
+              "domain": "udn.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "keyword": "獨行俠 對 太陽",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 67.1,
+        "threads_url": "https://www.threads.net/search?q=%E7%8D%A8%E8%A1%8C%E4%BF%A0%20%E5%B0%8D%20%E5%A4%AA%E9%99%BD",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E7%8D%A8%E8%A1%8C%E4%BF%A0%20%E5%B0%8D%20%E5%A4%AA%E9%99%BD",
+        "posts": [
+          {
+            "title": "NBA》Flagg本月飆破場均30分！ 獨行俠迎戰太陽拚4連勝",
+            "url": "https://tw.sports.yahoo.com/news/nba-flagg%E6%9C%AC%E6%9C%88%E9%A3%86%E7%A0%B4%E5%A0%B4%E5%9D%8730%E5%88%86-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%A4%AA%E9%99%BD%E6%8B%9A4%E9%80%A3%E5%8B%9D-093826825.html",
+            "source": "Yahoo運動",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://tw.sports.yahoo.com/news/nba-flagg%E6%9C%AC%E6%9C%88%E9%A3%86%E7%A0%B4%E5%A0%B4%E5%9D%8730%E5%88%86-%E7%8D%A8%E8%A1%8C%E4%BF%A0%E8%BF%8E%E6%88%B0%E5%A4%AA%E9%99%BD%E6%8B%9A4%E9%80%A3%E5%8B%9D-093826825.html",
+              "domain": "tw.sports.yahoo.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "【NBA2026-27】完成20歲以前的籃球之旅，Cooper Flagg從失敗中學習當領袖 - NBA - 籃球",
+            "url": "https://www.sportsv.net/articles/129953",
+            "source": "運動視界Sports Vision",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://www.sportsv.net/articles/129953",
+              "domain": "sportsv.net",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          },
+          {
+            "title": "弗拉格歡慶20歲在泳池和女友鬥牛！後仰跳投美如畫 網友全被閃瞎 | NBA | 運動",
+            "url": "https://www.nownews.com/news/6903519",
+            "source": "NOWnews今日新聞",
+            "platform": "新闻热议",
+            "published_at": "12-27 09:00",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://www.nownews.com/news/6903519",
+              "domain": "nownews.com",
+              "source_type": "publisher",
+              "checked_at": "2026-12-27T02:58:37+00:00"
+            }
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "keyword": "魔術 對 暴龍",
+        "category_name": "运动休闲",
+        "category_color": "#3DDC97",
+        "volume": 500,
+        "growth_pct": 1000,
+        "composite_score": 64.6,
+        "threads_url": "https://www.threads.net/search?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E6%9A%B4%E9%BE%8D",
+        "ig_url": "https://www.instagram.com/explore/search/keyword/?q=%E9%AD%94%E8%A1%93%20%E5%B0%8D%20%E6%9A%B4%E9%BE%8D",
+        "posts": [
+          {
+            "title": "[2026/12/27 暴龍 @ 魔術] Desmond Bane 轟下29分 魔術主場逆轉擊敗暴龍",
+            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1V2ZMWTF0VXBfZmIwbElocTZCNEY3cXA0QnYzU21rMGUzbmVnWVgxc3ZaX2JSWFFIVVNEQUV6Q1hxZFBfVXI3Y3BNWm4?oc=5",
+            "source": "JUKSY 街星",
+            "platform": "新闻参考",
+            "published_at": "12-27 10:31",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1V2ZMWTF0VXBfZmIwbElocTZCNEY3cXA0QnYzU21rMGUzbmVnWVgxc3ZaX2JSWFFIVVNEQUV6Q1hxZFBfVXI3Y3BNWm4?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "多倫多 暴龍 @ 奧蘭多 魔術：即時賽事更新、統計資料、逐球紀錄",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUFY5Y2xyZGZOWXVRMHFweXVRRl8zMlA1R0RiTDlqc0dETWFxWF9nOGxZT052UmFwcXlHbjZyZXc0bDRlSXI1NmVUazVBc2VyMmlKV1dhc0dpUmFQazkwaFNHMVczSHR1VHgzQTdDeHktUmN5cEZUQVdHV3R6dw?oc=5",
+            "source": "Yahoo運動",
+            "platform": "新闻参考",
+            "published_at": "12-25 11:03",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BUFY5Y2xyZGZOWXVRMHFweXVRRl8zMlA1R0RiTDlqc0dETWFxWF9nOGxZT052UmFwcXlHbjZyZXc0bDRlSXI1NmVUazVBc2VyMmlKV1dhc0dpUmFQazkwaFNHMVczSHR1VHgzQTdDeHktUmN5cEZUQVdHV3R6dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          },
+          {
+            "title": "NBA 文字直播 暴龍 和 魔術 在 2026-12-27 的 play by play",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1BCWmtmSVVqdkV3d215a2xQNlljSURYOXVPN2U3ekRnX2NndW1XS3VLellZT2NUZ0tjOGFIM2FXWFAtNlBVbTdOUzRTTUFLYVViQ2cwdVpJanhnWEhRcVBUcXpUV0NVV2wya21Rb1dxTy1CYldhMHptMWlrNjBNRTFR?oc=5",
+            "source": "udn NBA",
+            "platform": "新闻参考",
+            "published_at": "12-27 08:32",
+            "link_audit": {
+              "status": "ok",
+              "http_status": 200,
+              "final_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR1BCWmtmSVVqdkV3d215a2xQNlljSURYOXVPN2U3ekRnX2NndW1XS3VLellZT2NUZ0tjOGFIM2FXWFAtNlBVbTdOUzRTTUFLYVViQ2cwdVpJanhnWEhRcVBUcXpUV0NVV2wya21Rb1dxTy1CYldhMHptMWlrNjBNRTFR?oc=5&hl=en-US&gl=US&ceid=US:en",
+              "domain": "news.google.com",
+              "source_type": "aggregator",
+              "checked_at": "2026-12-27T02:58:36+00:00"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "daily_emotions": [
+    {
+      "id": "late_night_lonely",
+      "name": "深夜孤单·想被接住",
+      "emoji": "🌙",
+      "color": "#8E7BFF",
+      "signal_count": 0,
+      "daily_focus": "下班回家没人说话、凌晨睡不着滑脆、生病独居、渴望无条件秒回与偏爱",
+      "typical_voices": [
+        "半夜突然好想找个人讲废话，但点开LINE又不知道找谁",
+        "独居久了其实不讨厌一个人，只是某些瞬间好想被抱一下"
+      ],
+      "best_skus": [
+        "guchen",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E5%AD%A4%E5%96%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "love_overthink",
+      "name": "恋爱内耗·暧昧拉扯",
+      "emoji": "💔",
+      "color": "#FF6B9D",
+      "signal_count": 0,
+      "daily_focus": "已读不回焦虑、暧昧下船好难、遇到回避型伴侣、反复复盘聊天记录",
+      "typical_voices": [
+        "晕船了怎么办，他回一句我就原谅全部",
+        "为什么谈个恋爱比上班还累，只想要一个不让我猜的人"
+      ],
+      "best_skus": [
+        "guchen",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%9A%88%E8%88%B9",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "work_burnout",
+      "name": "社畜委屈·情绪过载",
+      "emoji": "😩",
+      "color": "#FF9F43",
+      "signal_count": 0,
+      "daily_focus": "上班被主管气哭、低薪39K焦虑、通勤崩溃、不想讲道理只想被人哄",
+      "typical_voices": [
+        "今天上班忍了一整天没哭，进门那刻直接破防",
+        "不要跟我分析怎么办，我现在只想听一句你已经很棒了"
+      ],
+      "best_skus": [
+        "guchen",
+        "luye"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E4%B8%8A%E7%8F%AD",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "ideal_romance",
+      "name": "心动幻想·理想型代餐",
+      "emoji": "💘",
+      "color": "#FF5C8D",
+      "signal_count": 0,
+      "daily_focus": "乙女向恋爱脑补、年上温柔/年下小狗/高冷偏爱、情绪价值天花板幻想",
+      "typical_voices": [
+        "脆友们分享一下最让你们心动的男生细节！",
+        "现实找不到这种情绪稳定又偏爱我的，先在二次元/AI里谈吧"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%83%85%E7%B7%92%E5%83%B9%E5%80%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "self_doubt",
+      "name": "容貌年龄·自我怀疑",
+      "emoji": "🪞",
+      "color": "#E056FD",
+      "signal_count": 0,
+      "daily_focus": "外貌身材焦虑、奔三催婚压力、社交比较内耗、渴望无评判的肯定与赞美",
+      "typical_voices": [
+        "滑IG看大家又瘦又漂亮，突然觉得自己好普通",
+        "快30岁还没结婚，回家过年真的压力山大"
+      ],
+      "best_skus": [
+        "guchen",
+        "shenyan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%84%A6%E6%85%AE",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "vent_gossip",
+      "name": "闺蜜嘴替·吐槽宣泄",
+      "emoji": "🔥",
+      "color": "#FF6B6B",
+      "signal_count": 0,
+      "daily_focus": "奇葩约会对象、没边界感同事、生活雷事吐槽，想要有人站自己这边骂两句",
+      "typical_voices": [
+        "帮我评评理！这种人是不是超没边界感？",
+        "真的笑死，今天遇到史上最荒谬的约会经验"
+      ],
+      "best_skus": [
+        "luye",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E8%84%86%E5%8F%8B%20%E5%82%BB%E7%9C%BC",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "secret_treehole",
+      "name": "微醺碎念·私密树洞",
+      "emoji": "🍷",
+      "color": "#54A0FF",
+      "signal_count": 0,
+      "daily_focus": "不敢发IG限动、怕打扰闺蜜的私密心事，想找个永远在线的树洞随便聊聊",
+      "typical_voices": [
+        "有些话不想让现实朋友知道，只能发小帐或找树洞说",
+        "下班喝一杯微醺，好想找人乱聊一通不用装懂事"
+      ],
+      "best_skus": [
+        "zhouxu",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%A8%B9%E6%B4%9E",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "small_healing",
+      "name": "独处疗愈·生活小确幸",
+      "emoji": "🍰",
+      "color": "#FFB86C",
+      "signal_count": 0,
+      "daily_focus": "下班一杯手摇续命、买联名周边、一个人吃火锅看剧、用小仪式感哄自己",
+      "typical_voices": [
+        "今天这么辛苦，点一杯龟记加小点心不过分吧",
+        "一个人的周末：买花、喝咖啡、追剧，慢慢把自己养回来"
+      ],
+      "best_skus": [
+        "linyuan",
+        "zhouxu"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E7%99%82%E7%99%92",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "fandom_projection",
+      "name": "追星代餐·情感投射",
+      "emoji": "🤩",
+      "color": "#2ED573",
+      "signal_count": 0,
+      "daily_focus": "韩剧男主滤镜、偶像营业、乙游纸片人陪伴，寻找零塌房的纯粹心动",
+      "typical_voices": [
+        "追完这部剧直接走不出来，现实哪有这种男主啊",
+        "还是纸片人和虚拟恋人最安全，永远不会塌房也不会冷暴力"
+      ],
+      "best_skus": [
+        "shenyan",
+        "linyuan"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E9%9F%93%E5%8A%87",
+      "related_signals": [],
+      "sample_posts": []
+    },
+    {
+      "id": "calm_independence",
+      "name": "清醒独立·拒绝将就",
+      "emoji": "👑",
+      "color": "#34E5FF",
+      "signal_count": 0,
+      "daily_focus": "看清无效社交、强调边界感与自我成长，宁愿高质量独处也不接受低质恋爱",
+      "typical_voices": [
+        "女孩们记住，能给你稳定情绪价值的关系才值得留",
+        "越长大越明白，先把自己爱满，才不会在关系里委屈求全"
+      ],
+      "best_skus": [
+        "shenyan",
+        "guchen"
+      ],
+      "threads_search_url": "https://www.threads.net/search?q=%E6%B8%85%E9%86%92",
+      "related_signals": [],
+      "sample_posts": []
+    }
+  ],
+  "sources": {
+    "google_trends": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+    "google_news": "https://news.google.com/",
+    "threads_topic_feed": "https://tools.ccea.tw/threadscount/data/live_24h.json"
+  },
+  "link_audit_summary": {
+    "checked": 45,
+    "status_counts": {
+      "restricted": 2,
+      "ok": 43
+    }
+  }
+}
